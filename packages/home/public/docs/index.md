@@ -269,5 +269,18 @@ footer
 ::::
 
 
+<!-- math-openai -->
+:::: tp-card { data-type="multi-pages" data-markup="latex" data-category="math" style="min-width:0;text-align:center;" }
+header
+: #### Math OpenAI
+
+main
+: A complete research paper on four-state Potts reconstruction on trees, with MathJax equations, numbered theorems, references and a documented LaTeX adaptation.
+
+footer
+: :tp-button:Read the paper{href="https://tp-web-lab.github.io/tp-examples/math-openai/" variant="brand" size="xxl"}
+::::
+
+
 :::
 :::::::::

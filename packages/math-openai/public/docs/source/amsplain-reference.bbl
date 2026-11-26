@@ -1,0 +1,49 @@
+% Reference output generated with BibTeX 0.99d and the official amsplain.bst (TeX Live 2025).
+\begin{thebibliography}{1}
+
+\bibitem{EKPS00}
+William Evans, Claire Kenyon, Yuval Peres, and Leonard~J. Schulman,
+  \emph{Broadcasting on trees and the {Ising} model}, Annals of Applied
+  Probability \textbf{10} (2000), no.~2, 410--433.
+
+\bibitem{JM04}
+Svante Janson and Elchanan Mossel, \emph{Robust reconstruction on trees is
+  determined by the second eigenvalue}, Annals of Probability \textbf{32}
+  (2004), no.~3B, 2630--2649.
+
+\bibitem{KS66}
+Harry Kesten and Bernt~P. Stigum, \emph{Additional limit theorems for
+  indecomposable multidimensional {Galton--Watson} processes}, Annals of
+  Mathematical Statistics \textbf{37} (1966), no.~6, 1463--1481.
+
+\bibitem{MM06}
+Marc M{\'e}zard and Andrea Montanari, \emph{Reconstruction on trees and spin
+  glass transition}, Journal of Statistical Physics \textbf{124} (2006), no.~6,
+  1317--1350.
+
+\bibitem{MP03}
+Elchanan Mossel and Yuval Peres, \emph{Information flow on trees}, Annals of
+  Applied Probability \textbf{13} (2003), no.~3, 817--844.
+
+\bibitem{MSS25}
+Elchanan Mossel, Allan Sly, and Youngtak Sohn, \emph{Exact phase transitions
+  for stochastic block models and reconstruction on trees}, Annals of
+  Probability \textbf{53} (2025), no.~3, 967--1018, Author preprint:
+  arXiv:2212.03362.
+
+\bibitem{OpenAI26Potts}
+{OpenAI}, \emph{{The Reconstruction Threshold for the Ferromagnetic Four-State
+  Potts Model}}, OpenAI Math Release preprint
+  \href{https://github.com/openai/math/blob/main/preprints/The-Reconstruction-Threshold-for-the-Ferromagnetic-Four-State-Potts-Model-October-5-2026/four-state-potts.pdf}{OAI:The-Reconstruction-Threshold-for-the-Ferromagnetic-Four-State-Potts-Model-October-5-2026},
+  2026.
+
+\bibitem{PP10}
+Robin Pemantle and Yuval Peres, \emph{The critical {Ising} model on trees,
+  concave recursions and nonlinear capacity}, Annals of Probability \textbf{38}
+  (2010), no.~1, 184--206.
+
+\bibitem{Sly11}
+Allan Sly, \emph{Reconstruction for the {Potts} model}, Annals of Probability
+  \textbf{39} (2011), no.~4, 1365--1406.
+
+\end{thebibliography}

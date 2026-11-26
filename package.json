@@ -18,7 +18,8 @@
     "dev:jazz": "pnpm --filter @tp/example-jazz dev",
     "dev:tikz": "pnpm --filter @tp/example-tikz dev",
     "dev:dynamic-programming": "pnpm --filter @tp/example-dynamic-programming dev",
-    "dev:latex-paper": "pnpm --filter @tp/example-latex-paper dev"
+    "dev:latex-paper": "pnpm --filter @tp/example-latex-paper dev",
+    "dev:math-openai": "pnpm --filter @tp/example-math-openai dev"
   },
   "devDependencies": {
     "@mathjax/src": "4.1.3",

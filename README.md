@@ -160,3 +160,5 @@ Run `pnpm dev:dynamic-programming` (port 4332) for the economics course.
 See [its README](packages/dynamic-programming/README.md) for the original source, license and reproducible adaptation.
 
 Run `pnpm dev:latex-paper` (port 4334) for the [academic paper template](packages/latex-paper/README.md).
+
+Run `pnpm dev:math-openai` (port 4336) for the [complete OpenAI mathematics paper](packages/math-openai/README.md), including its conversion notes.

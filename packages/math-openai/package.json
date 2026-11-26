@@ -1,0 +1,24 @@
+{
+  "name": "@tp/example-math-openai",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "adapt": "node --experimental-strip-types scripts/adapt.mjs",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "@tp/tp-components": "link:../../../tp-components"
+  },
+  "devDependencies": {
+    "vite": "8.1.5",
+    "vite-plugin-static-copy": "4.1.1"
+  }
+}

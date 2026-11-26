@@ -245,4 +245,17 @@ footer
 ::::
 
 
+<!-- math-openai -->
+:::: tp-card { data-type="multi-pages" data-markup="latex" data-category="math" style="min-width:0;text-align:center;" }
+header
+: #### Math OpenAI
+
+main
+: Un article complet sur la reconstruction du modèle de Potts à quatre états sur les arbres, avec équations MathJax, théorèmes numérotés, références et présentation des adaptations LaTeX.
+
+footer
+: :tp-button:Lire l’article{href="https://tp-web-lab.github.io/tp-examples/math-openai/" variant="brand" size="xxl"}
+::::
+
+
 :::

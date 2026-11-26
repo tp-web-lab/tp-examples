@@ -50,6 +50,9 @@ jobs:
           pnpm --filter @tp/example-tcf build
           pnpm --filter @tp/example-jazz test
           pnpm --filter @tp/example-jazz build
+          pnpm --filter @tp/example-math-openai build
+          mkdir -p packages/home/.pages/math-openai
+          cp -R packages/math-openai/dist/. packages/home/.pages/math-openai/
           pnpm --filter @tp/example-latex-paper build
           mkdir -p packages/home/.pages/latex-paper
           cp -R packages/latex-paper/dist/. packages/home/.pages/latex-paper/
