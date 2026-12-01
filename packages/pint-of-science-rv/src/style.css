@@ -1,7 +1,7 @@
 /* Editorial typography for this conference; shared slide styling lives in the library. */
 tp-asciidoc-multi-slides {
-  --tp-slide-font-size: clamp(1rem, 1.6vw, 1.65rem);
-  --tp-slide-title-size: 1.9em;
+  --tp-markup-multi-slides-font-size: clamp(1rem, 1.6vw, 1.65rem);
+  --tp-markup-multi-slides-title-size: 1.9em;
 }
 
 /* Layouts and emphasis specific to the conference content. */

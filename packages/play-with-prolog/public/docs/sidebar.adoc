@@ -1,0 +1,4 @@
+* link:sudoku.adoc[Sudoku]
+** link:sudoku-step-by-step.adoc[Step by step]
+** link:sudoku-create-and-evaluate.adoc[Create and evaluate]
+** link:sudoku-try-prolog.adoc[Try Prolog]

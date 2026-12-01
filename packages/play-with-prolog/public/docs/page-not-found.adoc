@@ -1,0 +1,4 @@
+= Page not found
+:showtitle:
+
+link:#/sudoku.adoc[Return to Sudoku]

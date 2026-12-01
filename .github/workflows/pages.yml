@@ -48,6 +48,9 @@ jobs:
           pnpm --filter @tp/example-jt-vr build
           pnpm --filter @tp/example-pint-of-science-rv build
           pnpm --filter @tp/example-tcf build
+          pnpm --filter @tp/example-play-with-prolog build
+          mkdir -p packages/home/.pages/play-with-prolog
+          cp -R packages/play-with-prolog/dist/. packages/home/.pages/play-with-prolog/
           pnpm --filter @tp/example-jazz test
           pnpm --filter @tp/example-jazz build
           pnpm --filter @tp/example-math-openai build

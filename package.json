@@ -19,7 +19,8 @@
     "dev:tikz": "pnpm --filter @tp/example-tikz dev",
     "dev:dynamic-programming": "pnpm --filter @tp/example-dynamic-programming dev",
     "dev:latex-paper": "pnpm --filter @tp/example-latex-paper dev",
-    "dev:math-openai": "pnpm --filter @tp/example-math-openai dev"
+    "dev:math-openai": "pnpm --filter @tp/example-math-openai dev",
+    "dev:play-with-prolog": "pnpm --filter @tp/example-play-with-prolog dev"
   },
   "devDependencies": {
     "@mathjax/src": "4.1.3",

@@ -258,4 +258,15 @@ footer
 ::::
 
 
+:::: tp-card { data-type="multi-pages" data-markup="asciidoc" data-category="programming" style="min-width:0;text-align:center;" }
+header
+: #### Play with Prolog
+
+main
+: Résolvez le sudoku proposé par Prolog, puis confiez-lui votre propre grille.
+
+footer
+: :tp-button:Jouer{href="https://tp-web-lab.github.io/tp-examples/play-with-prolog/" variant="brand" size="xxl"}
+::::
+
 :::

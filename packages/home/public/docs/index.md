@@ -282,5 +282,16 @@ footer
 ::::
 
 
+:::: tp-card { data-type="multi-pages" data-markup="asciidoc" data-category="programming" style="min-width:0;text-align:center;" }
+header
+: #### Play with Prolog
+
+main
+: Solve a Sudoku set by Prolog, then give Prolog your own grid to solve.
+
+footer
+: :tp-button:Play{href="https://tp-web-lab.github.io/tp-examples/play-with-prolog/" variant="brand" size="xxl"}
+::::
+
 :::
 :::::::::

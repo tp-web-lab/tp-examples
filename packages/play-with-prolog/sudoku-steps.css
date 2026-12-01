@@ -1,0 +1,134 @@
+#step-description {
+	display: block;
+}
+sudoku-step-board {
+	display: block;
+}
+:is(sudoku-step-board, sudoku-walkthrough) .tp-sudoku-status {
+	display: none;
+}
+:is(sudoku-step-board, sudoku-walkthrough)
+	.tp-game-header
+	.tp-game-chronometer
+	> tp-icon-button {
+	display: inline-flex;
+}
+sudoku-step-board .tp-sudoku-grid {
+	pointer-events: none;
+}
+sudoku-step-board .tp-sudoku-notes {
+	color: var(--tp-text-body);
+}
+sudoku-step-board .step-witness {
+	outline: 3px solid var(--tp-brand-fill-mid, #4385bc);
+	outline-offset: -3px;
+	z-index: 1;
+}
+sudoku-step-board .step-target {
+	border-bottom: 3px dashed currentColor;
+}
+sudoku-step-board .step-remove {
+	text-decoration: line-through;
+	color: var(--tp-danger-text, #b22);
+}
+sudoku-step-board .tp-sudoku-cell:has(.color-a) {
+	background-color: var(--tp-info-fill-soft);
+	--step-color-ink: var(--tp-info-text-on-soft);
+}
+sudoku-step-board .tp-sudoku-cell:has(.color-b) {
+	background-color: var(--tp-warning-fill-soft);
+	--step-color-ink: var(--tp-warning-text-on-soft);
+}
+sudoku-step-board .color-a,
+sudoku-step-board .color-b {
+	color: var(--step-color-ink);
+	font-weight: bold;
+	outline: 2px solid currentColor;
+	outline-offset: -2px;
+}
+sudoku-step-board .color-b {
+	outline-style: dashed;
+}
+sudoku-step-board .tp-sudoku-cell:has(.color-a, .color-b) .tp-sudoku-input {
+	background: transparent;
+}
+
+:is(#step-workspace, #walk-workspace):fullscreen {
+	display: flex;
+	flex-direction: column;
+	box-sizing: border-box;
+	overflow: auto;
+	padding: 1rem;
+	background: var(--tp-paper-color);
+	color: var(--tp-text-body);
+}
+:is(#step-workspace, #walk-workspace):fullscreen
+	> :not(sudoku-step-board, sudoku-walkthrough) {
+	flex: none;
+}
+:is(#step-workspace, #walk-workspace):fullscreen
+	:is(sudoku-step-board, sudoku-walkthrough) {
+	flex: 1;
+	min-block-size: 18rem;
+	container-type: size;
+}
+:is(#step-workspace, #walk-workspace):fullscreen tp-sudoku {
+	block-size: 100%;
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+:is(#step-workspace, #walk-workspace):fullscreen .tp-sudoku-container {
+	block-size: 100%;
+	display: grid;
+	grid-template-rows: auto minmax(0, 1fr);
+}
+:is(#step-workspace, #walk-workspace):fullscreen .tp-game-entry-board {
+	display: grid;
+	grid-template-rows: auto minmax(0, 1fr);
+	justify-items: center;
+	inline-size: 100%;
+	container-type: inline-size;
+}
+:is(#step-workspace, #walk-workspace):fullscreen .tp-sudoku-grid {
+	block-size: min(100%, 100cqi);
+	inline-size: auto;
+	aspect-ratio: 1;
+	grid-template: repeat(9, minmax(0, 1fr)) / repeat(9, minmax(0, 1fr));
+}
+:is(#step-workspace, #walk-workspace):fullscreen .tp-sudoku-cell {
+	aspect-ratio: auto;
+	align-self: stretch;
+}
+:is(#step-workspace, #walk-workspace):fullscreen .tp-sudoku-input {
+	font-size: 55cqi;
+}
+:is(#step-workspace, #walk-workspace):fullscreen > select {
+	align-self: flex-start;
+}
+
+#walk-speed {
+	inline-size: 4.5rem;
+}
+sudoku-walkthrough {
+	display: block;
+}
+sudoku-walkthrough .walk-target {
+	outline: 3px solid var(--tp-brand-fill-mid, #4385bc);
+	outline-offset: -3px;
+	z-index: 1;
+}
+sudoku-walkthrough .tp-sudoku-notes {
+	color: var(--tp-text-body);
+}
+sudoku-walkthrough .tp-sudoku-cell.walk-target .tp-sudoku-input {
+	background: #ffeda3;
+	color: #342600;
+}
+sudoku-walkthrough .walk-target .tp-sudoku-notes {
+	color: #342600;
+}
+sudoku-walkthrough .walk-candidate {
+	outline: 1px solid currentColor;
+	font-weight: bold;
+}

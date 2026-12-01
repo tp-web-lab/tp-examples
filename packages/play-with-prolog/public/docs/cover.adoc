@@ -1,0 +1,6 @@
+= Play with Prolog
+:showtitle:
+
+Choose a game and swap roles with Prolog. Solve a puzzle it sets, or give it your own puzzle to solve.
+
+* link:#/sudoku.adoc[Play Sudoku]

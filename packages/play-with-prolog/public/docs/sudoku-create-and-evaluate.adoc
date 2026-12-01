@@ -1,0 +1,61 @@
+= Create and evaluate
+:showtitle:
+
+== Create a puzzle with one solution
+
+Choose a target number of clues and an optional difficulty, then click *Generate puzzle*. Prolog starts from a completed grid, shuffles the 81 positions and tries erasing one digit at a time. It keeps an erasure only when the remaining clues still admit exactly one completion. For a low target such as 17, the order of removal matters. If every remaining clue is needed for uniqueness, generation stops and reports the actual count. With a target difficulty, Prolog rates up to six unique puzzles and stops at the first match. If none matches, choose Generate puzzle to try again. The nine rows below can be copied, edited or replaced.
+
+[section%data-sudoku-design]
+=======
+[label,for="design-target"]#Target clues# [output,for="design-target",id="design-target-value"]#34#
+
+17 [input,id="design-target",type="range",min="17",max="81",step="1",value="34"]#Target clues# 81
+
+*Why 17?* Some standard 9×9 Sudoku puzzles have a unique solution with just 17 clues. An exhaustive search ruled out every 16-clue puzzle with a unique solution. Fewer clues cannot suffice either: adding correct digits to a uniquely solvable puzzle would preserve its uniqueness all the way up to 16. At 81 clues the grid is already complete. See https://arxiv.org/abs/1201.0749[the proof by McGuire, Tugemann and Civario].
+
+[label,for="design-difficulty"]#Target difficulty#
+
+[select,id="design-difficulty"]
+=====
+[option%selected,value="any"]#Any difficulty#
+[option,value="basic"]#Basic#
+[option,value="intermediate"]#Intermediate#
+[option,value="advanced"]#Advanced#
+[option,value="expert"]#Expert#
+=====
+
+[tp-button,data-design-action="generate",variant="brand"]#Generate puzzle#
+
+[label,for="design-clues"]#Puzzle to evaluate (dot or zero for an empty cell)#
+
+[textarea,id="design-clues",rows="9",cols="12",spellcheck="false",autocomplete="off"]
+----
+53..7....
+6..195...
+.98....6.
+8...6...3
+4..8.3..1
+7...2...6
+.6....28.
+...419..5
+....8..79
+----
+
+[tp-button,data-design-action="rate"]#Evaluate puzzle#
+
+[output%data-rating,aria-live="polite"]
+====
+====
+
+[div%data-board]
+====
+====
+=======
+
+== Read the difficulty estimate
+
+Click *Evaluate puzzle* to check the nine rows above. Prolog looks for at most two completions. A grid with conflicting clues or several solutions gets a diagnostic. For a unique puzzle, the evaluator starts with the given digits and runs the same deductions as link:#/sudoku-step-by-step.adoc[Step by step], trying the simplest available technique first after every move.
+
+The estimate is the highest technique level used on that path: *Basic* for singles, *Intermediate* for locked candidates and subsets, *Advanced* for fish, wings, coloring and uniqueness patterns, and *Expert* for forcing chains or Nishio. The report counts how often each technique was used. If these rules stall, it reports how many cells remain open. Two puzzles with the same clue count can require different techniques.
+
+To reproduce the generation in link:#/sudoku-try-prolog.adoc[Try Prolog], run `once(generate_puzzle(34, Clues, Solution)).` To inspect the logical path, use `rate_puzzle(Clues, Steps, Remaining)` with the nine concrete rows in the interpreter on link:#/sudoku-step-by-step.adoc[Step by step].
