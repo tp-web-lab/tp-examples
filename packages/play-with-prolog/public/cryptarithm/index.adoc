@@ -1,0 +1,66 @@
+= Cryptarithm
+:showtitle:
+
+Replace each letter with a digit so the addition is correct. Different letters have different digits, and a multi-letter word cannot begin with zero.
+
+== Prolog sets the puzzle
+
+Choose an addition to play. For ONE + ONE = TWO, the board supplies E and N so the remaining letters have a unique assignment.
+
+[section,data-puzzle-game="cryptarithm",data-mode="play",id="cryptarithm-play"]
+=======
+[label,for="cryptarithm-play-addition"]#Addition#
+
+[select%data-addition,id="cryptarithm-play-addition"]
+====
+[option,value="one"]#ONE + ONE = TWO#
+[option,value="eat"]#EAT + THAT = APPLE#
+[option,value="send"]#SEND + MORE = MONEY#
+[option,value="cross"]#CROSS + ROADS = DANGER#
+[option,value="forty"]#FORTY + TEN + TEN = SIXTY#
+====
+
+[tp-button,data-lab-action="generate",variant="brand"]#Play puzzle#
+
+[output,aria-live="polite"]
+====
+====
+
+[prolog-puzzle-lab]
+====
+====
+
+=======
+
+== Prolog solves your puzzle
+
+Enter an addition such as ONE + ONE = TWO or SEND + MORE = MONEY. Use two to four addends, up to six letters per addend and at most ten distinct letters.
+
+[section,data-puzzle-game="cryptarithm",data-mode="solve",id="cryptarithm-solve"]
+=======
+[label,for="cryptarithm-solve-addition"]#Addition#
+
+[select%data-addition,id="cryptarithm-solve-addition"]
+====
+[option,value="one"]#ONE + ONE = TWO#
+[option,value="eat"]#EAT + THAT = APPLE#
+[option,value="send"]#SEND + MORE = MONEY#
+[option,value="cross"]#CROSS + ROADS = DANGER#
+[option,value="forty"]#FORTY + TEN + TEN = SIXTY#
+====
+
+[tp-textfield%multiline%clearable,label="Your puzzle",rows="2",spellcheck="false",autocomplete="off"]
+====
+====
+
+[tp-button,data-lab-action="solve",variant="brand"]#Solve with Prolog#
+
+[output,aria-live="polite"]
+====
+====
+
+[prolog-puzzle-lab]
+====
+====
+
+=======

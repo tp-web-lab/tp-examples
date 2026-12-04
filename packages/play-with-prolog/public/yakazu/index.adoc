@@ -1,0 +1,68 @@
+= Yakazu
+:showtitle:
+
+On this 9 × 9 board, black squares separate runs. Each horizontal or vertical run of two or more cells contains the digits 1 through its length exactly once. A cell alone in one direction can take its digit from the crossing run.
+
+== Prolog sets the puzzle
+
+Choose a difficulty or let Random puzzle pick one of the four levels, then click New puzzle to play as User.
+
+[section,data-puzzle-game="yakazu",data-mode="play",id="yakazu-play"]
+=======
+[label,for="yakazu-play-kind"]#Puzzle#
+
+[select,id="yakazu-play-kind"]
+====
+[option%value]#Random puzzle#
+[option,value="basic"]#Basic#
+[option,value="intermediate"]#Intermediate#
+[option,value="advanced"]#Advanced#
+[option,value="expert"]#Expert#
+====
+
+[tp-button,data-lab-action="generate",variant="brand"]#New puzzle#
+
+[output,aria-live="polite"]
+====
+====
+
+[prolog-puzzle-lab]
+====
+====
+
+=======
+
+== Prolog solves your puzzle
+
+Choose a level to load its clues, or enter your own puzzle. Use the integrated playback controls after clicking Solve with Prolog.
+
+Enter nine rows of nine characters. Keep the black squares (#) in place. Use digits 1–9 for clues and a dot for each empty white cell.
+
+[section,data-puzzle-game="yakazu",data-mode="solve",id="yakazu-solve"]
+=======
+[label,for="yakazu-solve-kind"]#Start from#
+
+[select,id="yakazu-solve-kind"]
+====
+[option%value]#Your own puzzle#
+[option,value="basic"]#Basic#
+[option,value="intermediate"]#Intermediate#
+[option,value="advanced"]#Advanced#
+[option,value="expert"]#Expert#
+====
+
+[tp-textfield%multiline%clearable,label="Your puzzle",rows="9",spellcheck="false",autocomplete="off"]
+====
+====
+
+[tp-button,data-lab-action="solve",variant="brand"]#Solve with Prolog#
+
+[output,aria-live="polite"]
+====
+====
+
+[prolog-puzzle-lab]
+====
+====
+
+=======

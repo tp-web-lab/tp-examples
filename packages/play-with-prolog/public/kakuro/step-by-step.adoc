@@ -1,0 +1,61 @@
+= Step by step
+:showtitle:
+
+== Watch a complete solution
+
+Fill the 36 white cells of the component’s 8 × 8 grid with digits 1–9. Each run must match its total and contain distinct digits. Follow the example as Prolog applies each constraint. The table groups positions that still allow the same values. The last step displays the unique solution.
+
+[section,data-puzzle-game="kakuro",data-mode="walk",id="kakuro-walk"]
+=======
+[tp-toolbar.tp-toolbar-embedded,aria-label="Solution playback"]
+====
+[tp-icon-button,section="start",data-lab-action="restart",name="chevron-left-first",label="Back to beginning",title="Back to beginning"]#Back to beginning#
+[tp-icon-button,section="start",data-lab-action="previous",name="previous",label="Previous",title="Previous"]#Previous#
+[tp-icon-button,section="start",data-lab-action="next",name="next",label="Next",title="Next"]#Next#
+[label,section="start",for="kakuro-speed"]#Speed#
+[input,section="start",id="kakuro-speed",type="range",min="0",max="5",value="1",aria-valuetext="1×",style="width:5rem"]#Playback speed#
+[span,section="start",data-rate=""]#1×#
+[tp-icon-button,section="start",data-lab-action="play",name="play",label="Play",title="Play"]#Play#
+[tp-icon-button,section="start",data-lab-action="pause",name="pause",label="Pause",title="Pause"]#Pause#
+[tp-fullscreen,section="end",anchor="#kakuro-walk"]#Fullscreen#
+====
+
+[output,aria-live="polite"]
+====
+====
+
+[prolog-puzzle-lab]
+====
+====
+
+=======
+
+== Practice individual techniques
+
+Compare two assignments that fit the preceding rules. Choose the one ruled out by the selected constraint.
+
+[section,data-puzzle-game="kakuro",data-mode="practice",id="kakuro-practice"]
+=======
+[label,for="kakuro-rule"]#Constraint#
+
+[select,id="kakuro-rule"]
+====
+[option,value="2"]#Column seven#
+[option,value="3"]#Column eight#
+====
+
+[tp-button,data-lab-action="A",variant="brand"]#Exclude A#
+
+[tp-button,data-lab-action="B",variant="brand"]#Exclude B#
+
+[tp-button,data-lab-action="exercise",variant="brand"]#Try again#
+
+[output,aria-live="polite"]
+====
+====
+
+[prolog-puzzle-lab]
+====
+====
+
+=======

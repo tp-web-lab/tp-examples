@@ -1,3 +1,4 @@
+import { strategyTable } from "./strategy-table.js";
 import "./sudoku-steps.css";
 
 const digits = Array.from({ length: 9 }, (_, i) => i + 1);
@@ -210,38 +211,20 @@ export function strategyName(technique) {
 		.join(" ");
 }
 
-function strategyTable(moves) {
-	const counts = new Map();
-	for (const [technique] of moves) {
-		counts.set(technique, (counts.get(technique) ?? 0) + 1);
-	}
-	const table = document.createElement("table");
-	table.createCaption().textContent = "Strategies used";
-	const header = table.createTHead().insertRow();
-	for (const label of ["Strategy", "Times used"]) {
-		const th = document.createElement("th");
-		th.scope = "col";
-		th.textContent = label;
-		header.append(th);
-	}
-	const body = table.createTBody();
-	for (const [technique, count] of counts) {
-		const row = body.insertRow();
-		row.insertCell().textContent = strategyName(technique);
-		row.insertCell().textContent = String(count);
-	}
-	const total = table.createTFoot().insertRow();
-	total.insertCell().textContent = "Total";
-	total.insertCell().textContent = String(moves.length);
-	return table;
-}
-
 export function registerSudokuLesson(
-	{ readSudokuClues, showSudokuBoard, sudokuExamples },
+	{ readSudokuClues, showSudokuBoard, sudokuExamples, sudokuLevels },
 	loadProgram,
 ) {
-	function showLessonBoard(host, clues) {
-		const board = showSudokuBoard(host, clues);
+	function showLessonBoard(host, clues, level, player) {
+		const board = showSudokuBoard(
+			host,
+			clues,
+			clues,
+			false,
+			level,
+			player,
+			true,
+		);
 		board.querySelector("tp-chronometer")?.stop();
 		for (const control of board.querySelectorAll(
 			"tp-button, tp-icon-button, tp-color, tp-theme, tp-fullscreen",
@@ -266,228 +249,97 @@ export function registerSudokuLesson(
 				const panel = this.closest("[data-sudoku-walkthrough]");
 				const output = panel.querySelector("output");
 				const selector = panel.querySelector("#walk-puzzle");
-				const speed = panel.querySelector("#walk-speed");
-				const speedValue = panel.querySelector("#walk-speed-value");
-				const rates = [0.8, 1, 2, 4, 8, 16];
-				let readingTime = 0;
-				let clues;
-				let values;
-				let candidates;
-				let cells;
 				const controller = new AbortController();
-				let moves;
-				let timer;
-				let frame = 0;
-				let playing = false;
-				let loading = false;
-				let summary;
-				const history = [];
-				const controls = () => {
-					for (const button of panel.querySelectorAll("[data-playback]")) {
-						const action = button.dataset.playback;
-						const atEnd = moves && frame === moves.length * 2;
-						const disabled = {
-							pause: !playing,
-							restart: !frame && !loading,
-							previous: !frame,
-							next: loading || atEnd,
-							play: loading || playing || atEnd,
-						};
-						button.toggleAttribute("disabled", Boolean(disabled[action]));
-					}
-				};
-				const stop = () => {
-					playing = false;
-					readingTime = 0;
-					clearTimeout(timer);
-					controls();
-				};
-				const initialStatus = () =>
-					`${selector.selectedOptions[0].textContent} puzzle. Choose Play or Next frame to begin.`;
-				const reset = () => {
-					revision++;
-					loading = false;
-					frame = 0;
-					summary?.remove();
-					history.length = 0;
-					moves = undefined;
-					stop();
-					clues = readSudokuClues(sudokuExamples[Number(selector.value)]);
-					values = [null, ...clues.flat()];
-					candidates = values.map((value, p) =>
-						value !== 0
-							? []
-							: digits.filter(
-									(d) =>
-										!units.some(
-											(unit) =>
-												unit.includes(p) && unit.some((q) => values[q] === d),
-										),
-								),
-					);
-					const board = showLessonBoard(this, clues);
-					board.querySelector(".tp-sudoku-grid").inert = true;
-					cells = [...board.querySelectorAll("input[data-row][data-col]")];
-					render();
-					output.textContent = initialStatus();
-				};
-				const render = (effects = []) => {
-					for (const [i, input] of cells.entries()) {
-						const p = i + 1;
-						const cell = input.parentElement;
-						cell.classList.toggle(
-							"walk-target",
-							effects.some(([q]) => q === p),
-						);
-						input.value = values[p] || "";
-						cell.querySelector(".tp-sudoku-notes")?.remove();
-						if (values[p]) continue;
-						const notes = document.createElement("span");
-						notes.className = "tp-sudoku-notes";
-						for (const d of digits) {
-							const note = document.createElement("span");
-							if (candidates[p].includes(d)) note.textContent = d;
-							if (effects.some(([q, n]) => p === q && d === n))
-								note.className = "walk-candidate";
-							notes.append(note);
-						}
-						cell.append(notes);
-					}
-				};
-				const advance = () => {
-					const index = Math.floor(frame / 2);
-					const [technique, Index, Target, Witnesses, Effects] = moves[index];
-					// Candidate lists are replaced on each edit, so the outer copy preserves them.
-					history.push({
-						values: values.slice(),
-						candidates: candidates.slice(),
-						status: frame ? output.textContent : initialStatus(),
-					});
-					const applying = frame % 2 === 1;
-					const title = strategyName(technique);
-					let message;
-					if (applying) {
-						for (const [p, d] of Effects) {
-							if (eliminates(technique))
-								candidates[p] = candidates[p].filter((n) => n !== d);
-							else {
-								values[p] = d;
-								candidates[p] = [];
-								for (const unit of units.filter((unit) => unit.includes(p))) {
-									for (const peer of unit)
-										candidates[peer] = candidates[peer].filter((n) => n !== d);
-								}
-							}
-						}
-						message = eliminates(technique)
-							? `Removed ${Effects.map(([p, d]) => `${d} from ${coordinate(p)}`).join(", ")}.`
-							: `Placed ${Effects[0][1]} at ${coordinate(Effects[0][0])}.`;
-					} else
-						message = explain(
-							technique,
-							{ Index, Target, Witnesses, Effects },
-							candidates,
-						);
-					render(Effects);
-					output.textContent = `Step ${index + 1} of ${moves.length}. ${title}. ${message}`;
-					frame++;
-					if (moves && frame === moves.length * 2) {
-						output.textContent += " Puzzle solved.";
-						summary = strategyTable(moves);
-						this.after(summary);
-						stop();
-					} else if (playing) {
-						const wordCount = message.trim().split(/\s+/).length;
-						readingTime = Math.max(applying ? 3000 : 6500, wordCount * 350);
-						scheduleNextFrame();
-					}
-					controls();
-				};
-				const scheduleNextFrame = () => {
-					clearTimeout(timer);
-					timer = setTimeout(advance, readingTime / rates[speed.valueAsNumber]);
-				};
-				speed.addEventListener(
-					"input",
-					() => {
-						const label = `${rates[speed.valueAsNumber]}×`;
-						speedValue.textContent = label;
-						speed.setAttribute("aria-valuetext", label);
-						if (playing && readingTime) scheduleNextFrame();
-					},
-					{ signal: controller.signal },
-				);
 				let revision = 0;
+				let summary;
+				const reset = async () => {
+					const current = ++revision;
+					summary?.remove();
+					const index = Number(selector.value);
+					const clues = readSudokuClues(sudokuExamples[index]);
+					const board = showLessonBoard(
+						this,
+						clues,
+						sudokuLevels[index],
+						"prolog",
+					);
+					output.textContent = "Prolog is finding the deductions…";
+					try {
+						const prolog = await rules();
+						if (current !== revision) return;
+						const [answer] = await prolog.forEach(
+							`once(walkthrough(${JSON.stringify(clues)}, Moves))`,
+						);
+						if (current !== revision) return;
+						if (!answer?.Moves?.length)
+							throw new Error("The rules could not complete this puzzle.");
+						const moves = answer.Moves;
+						const values = [null, ...clues.flat()];
+						const candidates = values.map((value, p) =>
+							value !== 0
+								? []
+								: digits.filter(
+										(d) =>
+											!units.some(
+												(unit) =>
+													unit.includes(p) && unit.some((q) => values[q] === d),
+											),
+									),
+						);
+						const steps = moves.map(
+							([technique, Index, Target, Witnesses, Effects]) => {
+								const name = strategyName(technique);
+								const hint = `${name}. ${explain(technique, { Index, Target, Witnesses, Effects }, candidates)}`;
+								const remove = eliminates(technique);
+								for (const [p, d] of Effects) {
+									if (remove)
+										candidates[p] = candidates[p].filter((n) => n !== d);
+									else {
+										candidates[p] = [];
+										for (const unit of units.filter((unit) => unit.includes(p)))
+											for (const peer of unit)
+												candidates[peer] = candidates[peer].filter(
+													(n) => n !== d,
+												);
+									}
+								}
+								return {
+									move: [technique, remove ? "remove" : "place", Effects],
+									hint,
+									result: `${name}. ${remove ? "Removed" : "Placed"} ${Effects.map(([p, d]) => `${d} ${remove ? "from" : "at"} ${coordinate(p)}`).join(", ")}.`,
+								};
+							},
+						);
+						const table = strategyTable(
+							moves.map(([technique]) => strategyName(technique)),
+						);
+						summary = table;
+						this.after(table);
+						board.showWalkthrough(steps, (frame) => {
+							table.hidden = frame !== steps.length * 2;
+						});
+						for (const control of board.querySelectorAll(
+							".tp-sudoku-menus tp-button,.tp-game-header tp-icon-button,.tp-game-header tp-button,.tp-game-header tp-theme,.tp-game-header tp-color",
+						))
+							control.setAttribute("disabled", "");
+						const fullscreen = document.createElement("tp-fullscreen");
+						fullscreen.setAttribute("section", "end");
+						fullscreen.setAttribute("anchor", "#walk-workspace");
+						board.querySelector(".tp-sudoku-playback").append(fullscreen);
+						output.textContent = "";
+					} catch (error) {
+						if (current === revision) output.textContent = error.message;
+					}
+				};
 				selector.addEventListener("change", reset, {
 					signal: controller.signal,
 				});
-				panel.addEventListener(
-					"click",
-					async (event) => {
-						const action =
-							event.target.closest("[data-playback]")?.dataset.playback;
-						if (!action) return;
-						if (action === "restart" || action === "pause") {
-							revision++;
-							loading = false;
-							if (action === "restart") reset();
-							else stop();
-							return;
-						}
-						if (action === "previous" && frame) {
-							summary?.remove();
-							const prior = history.pop();
-							frame--;
-							stop();
-							values = prior.values;
-							candidates = prior.candidates;
-							render(frame ? moves[Math.floor((frame - 1) / 2)][4] : []);
-							output.textContent = prior.status;
-							return;
-						}
-						if (action !== "play" && action !== "next") return;
-						if (
-							loading ||
-							(playing && action === "play") ||
-							(moves && frame === moves.length * 2)
-						)
-							return;
-						if (playing) stop();
-						revision++;
-						const current = revision;
-						playing = action === "play";
-						try {
-							if (!moves) {
-								loading = true;
-								controls();
-								output.textContent = "Prolog is finding the deductions…";
-								const prolog = await rules();
-								if (current !== revision || controller.signal.aborted) return;
-								const [answer] = await prolog.forEach(
-									`once(walkthrough(${JSON.stringify(clues)}, Moves))`,
-								);
-								if (current !== revision || controller.signal.aborted) return;
-								if (!answer?.Moves.length)
-									throw new Error("The rules could not complete this puzzle.");
-								moves = answer.Moves;
-								loading = false;
-							}
-							advance();
-						} catch (error) {
-							if (current !== revision || controller.signal.aborted) return;
-							loading = false;
-							stop();
-							output.textContent = error.message;
-						}
-					},
-					{ signal: controller.signal },
-				);
 				this.cleanup = () => {
+					revision++;
 					controller.abort();
-					clearTimeout(timer);
 					summary?.remove();
 				};
-				reset();
+				void reset();
 			}
 			disconnectedCallback() {
 				this.cleanup?.();
@@ -530,7 +382,12 @@ export function registerSudokuLesson(
 					}
 				};
 				const draw = () => {
-					const board = showLessonBoard(this, clues);
+					const board = showLessonBoard(
+						this,
+						clues,
+						select.selectedOptions[0].dataset.level,
+						"prolog",
+					);
 					for (const input of board.querySelectorAll(
 						"input[data-row][data-col]",
 					)) {

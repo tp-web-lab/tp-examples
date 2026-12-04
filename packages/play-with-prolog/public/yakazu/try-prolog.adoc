@@ -1,0 +1,36 @@
+= Try Prolog
+:showtitle:
+
+== Try the Prolog program
+
+Select *Run* to see the Basic puzzle alongside its solution. A dot marks an empty cell and `#` marks a black square. Use *Next solution* to compare the Intermediate, Advanced and Expert puzzles in turn. To go straight to one level, try `show_puzzle(expert).`
+
+[tp-prolog,id="yakazu-program",mode="simple",src="./@tp/tp-components/prolog/yakazu/yakazu.pl",preload="./@tp/tp-components/prolog/yakazu/yakazu-steps.pl ./prolog/puzzle-lab.pl",inference-limit="10000000",query="show_puzzle(Level)."]
+====
+====
+
+== Explore the solver
+
+To get the Expert puzzle and its solution as Prolog lists, run
+
+[source,prolog]
+----
+?- example(expert, P), solve(P, S).
+----
+
+`P` contains the starting digits, with zero for each blank. `S` contains the solved digits. Both lists follow the white cells from left to right, row by row, skipping black squares. To process the solution, pass `S` to another predicate in the same query.
+
+The source editor contains `yakazu.pl`. The console also loads the reasoning techniques from `yakazu-steps.pl`.
+
+* `layout(standard, Rows).` returns the board used by `generate(standard, P, S).` Each string is one row. A `#` marks a black square and a dot marks a blank.
+* `layout(Name, Rows).` lists all five layouts. Use `rated_layout(Level, Rows).` to list the four graded examples in increasing difficulty.
+* `example(expert, P), estimate_puzzle(P, Level).` checks the difficulty of the expert example using the deduction rules.
+* `generate(standard, P, S).` returns the standard puzzle with nine clues and its reference solution `S`. Four solutions fit those clues.
+* `generate(extra, P, S).` adds one clue to the standard puzzle so that `S` becomes its only solution. Prolog chooses at random among the four blank cells where revealing the digit from `S` rules out all three other solutions. Each call returns a ten-clue puzzle with the same solution.
+
+== Explore the techniques
+
+* `unit_step(naked_single, [[0,[4]]], Witnesses, Effects).` returns the supporting cells and affected position–digit pairs for one run. Positions count white cells from zero in reading order.
+* `practice_clues(techniques,P), initial_units(P,U), next_step(hidden_pair,U,Index,Witnesses,Effects).` searches the board. To replay the same rule locally, use `step_context(U,Index,Context)` followed by `unit_step(hidden_pair,Context,Witnesses,Effects)` in the same query. X-Wing and isolated-cell counting use contexts spanning both run orientations.
+* `practice_clues(techniques,P), walkthrough(P,Moves).` returns a complete logical solution. Each move contains the technique, source, target, witnesses and effects, in the same order as Sudoku.
+* `example(P), evaluate_puzzle(P,Count,First,Level,Steps,Remaining).` counts up to two completions and rates unique puzzles. Use `estimate_puzzle(P,Level)` for the level alone.

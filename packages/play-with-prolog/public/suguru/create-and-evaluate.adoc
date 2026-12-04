@@ -1,0 +1,34 @@
+= Create and evaluate
+:showtitle:
+
+Choose how many starting digits to reveal. Start with the seven givens from tp-suguru or reveal one more digit from its solution. Edit its givens and check whether one, several or no completions remain.
+
+Keep the seven-row, five-column layout. Enter digits 1–5 and write a dot for each empty cell. The region boundaries are fixed.
+
+[section,data-puzzle-game="suguru",data-mode="design",id="suguru-design"]
+=======
+[label,for="suguru-design-kind"]#Preset#
+
+[select,id="suguru-design-kind"]
+====
+[option,value="standard"]#Component example (seven givens)#
+[option,value="extra"]#One extra clue (eight givens)#
+====
+
+[tp-button,data-lab-action="generate",variant="brand"]#Generate puzzle#
+
+[tp-textfield%multiline%clearable,label="Your puzzle",rows="7",spellcheck="false",autocomplete="off"]
+====
+====
+
+[tp-button,data-lab-action="evaluate",variant="brand"]#Evaluate puzzle#
+
+[output,aria-live="polite"]
+====
+====
+
+[prolog-puzzle-lab]
+====
+====
+
+=======

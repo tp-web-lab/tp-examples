@@ -263,7 +263,7 @@ header
 : #### Play with Prolog
 
 main
-: Résolvez le sudoku proposé par Prolog, puis confiez-lui votre propre grille.
+: Explorez sept jeux de logique. Résolvez une énigme proposée par Prolog, suivez ses déductions ou soumettez-lui vos propres indices.
 
 footer
 : :tp-button:Jouer{href="https://tp-web-lab.github.io/tp-examples/play-with-prolog/" variant="brand" size="xxl"}

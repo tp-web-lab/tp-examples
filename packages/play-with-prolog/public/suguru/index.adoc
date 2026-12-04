@@ -1,0 +1,52 @@
+= Suguru
+:showtitle:
+
+Fill each outlined region with the digits 1 through its size. Equal digits cannot touch, even diagonally. This teaching board has seven rows, five columns and nine regions.
+
+== Prolog sets the puzzle
+
+Play the component example or ask Prolog to reveal one additional starting digit.
+
+[section,data-puzzle-game="suguru",data-mode="play",id="suguru-play"]
+=======
+[label,for="suguru-play-kind"]#Preset#
+
+[select,id="suguru-play-kind"]
+====
+[option,value="standard"]#Component example (seven givens)#
+[option,value="extra"]#One extra clue (eight givens)#
+====
+
+[tp-button,data-lab-action="generate",variant="brand"]#New puzzle#
+
+[output,aria-live="polite"]
+====
+====
+
+[prolog-puzzle-lab]
+====
+====
+
+=======
+
+== Prolog solves your puzzle
+
+Keep the seven-row, five-column layout. Enter digits 1–5 and write a dot for each empty cell. The region boundaries are fixed.
+
+[section,data-puzzle-game="suguru",data-mode="solve",id="suguru-solve"]
+=======
+[tp-textfield%multiline%clearable,label="Your puzzle",rows="7",spellcheck="false",autocomplete="off"]
+====
+====
+
+[tp-button,data-lab-action="solve",variant="brand"]#Solve with Prolog#
+
+[output,aria-live="polite"]
+====
+====
+
+[prolog-puzzle-lab]
+====
+====
+
+=======

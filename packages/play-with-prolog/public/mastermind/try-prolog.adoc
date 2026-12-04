@@ -1,0 +1,10 @@
+= Try Prolog
+:showtitle:
+
+Use 4, 5 or 6 as the first argument to choose the number of pegs. Run the query for the first proposal. Colors 1 to 6 represent red, blue, green, yellow, orange and purple. Each call returns one proposal and the number of compatible codes.
+
+[tp-prolog,id="mastermind-program",mode="simple",src="./@tp/tp-components/prolog/mastermind/mastermind.pl",query="next_guess(4, [], Guess, Count)."]
+====
+====
+
+For the component secret (red, blue, green, yellow), JavaScript scores the first proposal `[1,1,2,2]` as one exact and one misplaced. Request the next proposal with `next_guess(4, [[[1,1,2,2],1,1]], Guess, Count).` Append each new guess and its score to the history to continue.

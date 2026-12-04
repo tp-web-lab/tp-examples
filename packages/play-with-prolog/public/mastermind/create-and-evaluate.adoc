@@ -1,0 +1,42 @@
+= Create and evaluate
+:showtitle:
+
+Choose four, five or six pegs, then enter the colors or generate a combination. Advance one proposal at a time to see how many turns Prolog needs. Changing the combination starts a fresh game.
+
+[section,data-mastermind="design",id="mastermind-design"]
+=======
+[label,for="mastermind-design-size"]#Number of pegs#
+
+[select%data-size,id="mastermind-design-size"]
+====
+[option,value="4"]#4#
+[option,value="5"]#5#
+[option,value="6"]#6#
+====
+
+[tp-textfield%clearable,label="Secret combination",spellcheck="false",autocomplete="off"]
+====
+====
+
+[tp-toolbar.tp-toolbar-embedded,aria-label="Game controls"]
+====
+[tp-icon-button,section="start",data-turn="random",name="refresh",label="Generate a combination",title="Generate a combination"]#Generate a combination#
+[tp-icon-button,section="start",data-turn="reset",name="chevron-left-first",label="Restart",title="Restart"]#Restart#
+[tp-icon-button,section="start",data-turn="back",name="previous",label="Previous proposal",title="Previous proposal"]#Previous proposal#
+[tp-icon-button,section="start",data-turn="next",name="next",label="Next proposal",title="Next proposal"]#Next proposal#
+[tp-fullscreen,section="end",anchor="#mastermind-design"]#Fullscreen#
+====
+
+[tp-mastermind,solution="red blue green yellow",attempts="8"]
+====
+====
+
+[output,aria-live="polite"]
+====
+====
+
+[mastermind-turns]
+====
+====
+
+=======

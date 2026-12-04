@@ -1,0 +1,38 @@
+= Create and evaluate
+:showtitle:
+
+Choose a grid size and how many cells to reveal. Prolog transforms a unique puzzle of that size and adds digits from its solution to reach the target. You can edit the generated clues and check how many solutions still fit.
+
+[section,data-binary="design"]
+=======
+[label,for="binary-design-size"]#Grid size#
+
+[select%data-size,id="binary-design-size"]
+====
+[option,value="6"]#6 × 6#
+[option,value="8"]#8 × 8#
+[option,value="10"]#10 × 10#
+[option,value="12"]#12 × 12#
+====
+
+[label,for="binary-target"]#Number of clues#
+
+[input%data-target,id="binary-target",type="number",min="12",max="36",value="16"]#Clues#
+
+[tp-button,data-action="generate",variant="brand"]#Generate puzzle#
+
+[tp-textfield%multiline%clearable,label="Your puzzle",rows="6",spellcheck="false",autocomplete="off"]
+====
+====
+
+[tp-button,data-action="evaluate",variant="brand"]#Evaluate puzzle#
+
+[output,aria-live="polite"]
+====
+====
+
+[binary-demo]
+====
+====
+
+=======

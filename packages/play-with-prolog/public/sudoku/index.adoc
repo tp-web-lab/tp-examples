@@ -1,0 +1,62 @@
+= Sudoku
+:showtitle:
+
+== Prolog sets the puzzle
+
+Choose a random puzzle or one of the four examples from the tp-sudoku documentation, then fill the empty cells. Random puzzle picks one of the four levels with equal probability. Create shows the chosen level and Player is locked to User. Each row, column and 3 × 3 box must contain the digits 1 through 9 exactly once. The game’s help menu can reveal a cell if you get stuck.
+
+[section,data-sudoku-mode="play"]
+=======
+[label,for="play-puzzle"]#Puzzle#
+
+[select%data-puzzle,id="play-puzzle"]
+=====
+[option%value]#Random puzzle#
+[option,value="0"]#Basic#
+[option,value="1"]#Intermediate#
+[option,value="2"]#Advanced#
+[option,value="3"]#Expert#
+=====
+
+[tp-button%data-run,variant="brand"]#New puzzle#
+
+[output%data-status,aria-live="polite"]
+====
+====
+
+[div%data-board]
+====
+====
+=======
+
+== Prolog solves your puzzle
+
+Choose a documented puzzle to load its clues, or enter your own nine rows. Use a dot or zero for an empty cell. The board previews your clues. Click Solve with Prolog to prepare the solution. Use the toolbar below the grid to follow each step or play the solution automatically. Create shows the level of a selected example. A custom puzzle is marked Unrated until you click Solve with Prolog. Prolog checks that it has exactly one solution and estimates its difficulty before solving. If either check fails, the clues stay available for editing.
+
+[section,data-sudoku-mode="solve"]
+=======
+[label,for="solve-puzzle"]#Start from#
+
+[select%data-puzzle,id="solve-puzzle"]
+=====
+[option%value]#Your own puzzle#
+[option,value="0"]#Basic#
+[option,value="1"]#Intermediate#
+[option,value="2"]#Advanced#
+[option,value="3"]#Expert#
+=====
+
+[tp-textfield%multiline%clearable,id="sudoku-rows",label="Your puzzle",rows="9",spellcheck="false",autocomplete="off",data-initial-rows="53..7.... 6..195... .98....6. 8...6...3 4..8.3..1 7...2...6 .6....28. ...419..5 ....8..79"]
+====
+====
+
+[tp-button%data-run,variant="brand"]#Solve with Prolog#
+
+[output%data-status,aria-live="polite"]
+====
+====
+
+[sudoku-solver-preview%data-board]
+====
+====
+=======

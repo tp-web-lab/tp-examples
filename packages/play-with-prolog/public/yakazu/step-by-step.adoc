@@ -1,0 +1,71 @@
+= Step by step
+:showtitle:
+
+== Watch a complete solution
+
+Follow the deductions on the component puzzle with one extra clue for uniqueness. Each step places a digit or removes a candidate. The highlighted cell is the target of the deduction. At the final step, the table shows how often Prolog used each technique.
+
+[section,data-puzzle-game="yakazu",data-mode="walk",id="yakazu-walk"]
+=======
+[output,aria-live="polite"]
+====
+====
+
+[prolog-puzzle-lab]
+====
+====
+
+=======
+
+== Practice individual techniques
+
+Choose a practice puzzle and a technique. The technique practice grid offers all seven techniques from its starting clues. Ask for a hint, inspect the deduction, then apply it. Changing technique keeps your progress.
+
+[section,data-puzzle-game="yakazu",data-mode="practice",id="yakazu-practice"]
+=======
+[label,for="yakazu-practice-puzzle"]#Practice puzzle#
+
+[select,id="yakazu-practice-puzzle"]
+====
+[option,value="techniques"]#Technique practice grid#
+[option,value="component"]#Component example#
+====
+
+[label,for="yakazu-rule"]#Technique#
+
+[select,id="yakazu-rule",aria-describedby="yakazu-technique-description"]
+====
+[option,value="naked_single",data-level="basic",data-description="Find a cell with only one remaining candidate."]#Single candidate#
+[option,value="hidden_single",data-level="intermediate",data-description="Look for a digit that has only one possible position in a run."]#Hidden single#
+[option,value="naked_pair",data-level="advanced",data-description="Two cells reserve two digits. Remove those digits from the other cells of their run."]#Naked pair#
+[option,value="naked_triple",data-level="advanced",data-description="Three cells reserve three digits. Remove those digits from the other cells of their run."]#Naked triple#
+[option,value="hidden_pair",data-level="advanced",data-description="Two digits can appear only in the same two cells of a run. Remove other candidates from those cells."]#Hidden pair#
+[option,value="isolated_count",data-level="expert",data-description="Compare how many horizontal and vertical runs require a digit. Use the difference to constrain cells belonging to just one run."]#Isolated-cell counting#
+[option,value="x_wing",data-level="expert",data-description="Find two parallel runs where a digit is confined to the same two crossing runs. Eliminate it elsewhere in the crossing runs."]#X-Wing#
+====
+
+[span,id="yakazu-technique-description",aria-live="polite"]#Technique description#
+
+[tp-toolbar.tp-toolbar-embedded,aria-label="Step actions"]
+====
+[tp-button,section="start",data-lab-action="hint"]#Show hint#
+[tp-button,section="start",data-lab-action="deduction"]#Show deduction#
+[tp-button,section="start",data-lab-action="apply"]#Apply step#
+[tp-button,section="start",data-lab-action="reset"]#Reset example#
+[tp-fullscreen,section="end",anchor="#yakazu-practice"]#Fullscreen#
+====
+
+[output,aria-live="polite"]
+====
+====
+
+[prolog-puzzle-lab]
+====
+====
+=======
+
+Try the deduction in Prolog. After each hint, run the query below to see the supporting cells and the affected [position, digit] pairs. White cells are numbered from zero in reading order.
+
+[tp-prolog,id="yakazu-practice-program",mode="simple",src="./@tp/tp-components/prolog/yakazu/yakazu-steps.pl",preload="./@tp/tp-components/prolog/yakazu/yakazu.pl",query="unit_step(naked_single,[[0,[4]]],Witnesses,Effects)."]
+====
+====

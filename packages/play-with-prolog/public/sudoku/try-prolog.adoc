@@ -1,0 +1,37 @@
+= Try Prolog
+:showtitle:
+
+== How the game talks to Prolog
+
+Both modes exchange nine lists of nine integers. Zero denotes an empty cell. The same data format can be produced by another language. The demo uses the public methods of `tp-sudoku`: `create()` generates a puzzle, `solve()` completes it, and `evaluate()` checks uniqueness and reports the logical steps.
+
+The Prolog program uses finite-domain constraints for rows, columns and boxes. To set a random puzzle it permutes the digits of a known unique puzzle, preserving uniqueness. To solve one it searches for the first assignment satisfying all the clues.
+
+== Try the Prolog program
+
+Run the prefilled query to solve the four examples defined by `challenge_grid/1`. The first answer is Basic. Use *Next solution* to see Intermediate, Advanced and Expert in turn. To generate a unique puzzle with exactly 30 clues, try `generate_puzzle(30, Clues, Solution).`
+
+To estimate the generated puzzle’s difficulty as well, run `generate_puzzle(30, Clues, Solution, Level).` The console loads the teaching strategies from `sudoku-steps.pl` and the rating rules from `sudoku-levels.pl`. The result is `basic`, `intermediate`, `advanced`, `expert`, or `unrated` when the strategies cannot finish. A bound level requests a puzzle of that difficulty. Try `generate_puzzle(30, Clues, Solution, advanced).`, `generate_puzzle(34, Clues, Solution, advanced).` or `generate_puzzle(17, Clues, Solution, expert).` Verified clue patterns cover Basic from 17 to 81 clues, Intermediate to 52, Advanced to 51 and Expert to 59. Above those ranges the generator tries up to six candidates. With 80 or 81 clues only Basic is possible.
+
+In each answer, `Clues` contains the starting grid and `Solution` contains the completed grid.
+
+[tp-prolog,id="sudoku-program",mode="simple",inference-limit="10000000",src="./@tp/tp-components/prolog/sudoku/sudoku.pl",preload="./@tp/tp-components/prolog/sudoku/sudoku-steps.pl ./@tp/tp-components/prolog/sudoku/sudoku-levels.pl",query="challenge(Clues, Solution)."]
+====
+====
+
+[tp-code-comment%open,for="sudoku-program-source-editor"]
+====
+. Load the finite-domain constraint library. In this solver, `ins/2` restricts each cell to 1–9 and `all_different/1` rules out repeated digits in each row, column and box. Once these constraints are in place, `labeling/2` searches for a solution.
+. Walk through the two grids cell by cell. Each given digit is copied into the solution grid, while each zero becomes a fresh variable.
+. Flatten the rows into one list so that every cell can be constrained to an integer from 1 to 9.
+. Require all nine values in each row to differ. With nine cells and nine possible digits, each digit must occur exactly once.
+. Transpose the grid to turn its columns into rows, then apply the same uniqueness rule to each column.
+. Search for a solution after posting all the constraints. The `ff` (first-fail) option chooses a cell with the fewest remaining possibilities.
+. A zero leaves the second argument unbound. The cut prevents Prolog from trying the next clause and treating zero as a given digit.
+. Take three cells from each of three rows to form one box. Constrain its nine values, then recurse on the rest of the rows to check the next box.
+. Select a starting grid. On backtracking, `challenge_grid/1` supplies the next example. Each grid has a unique solution.
+. Apply the same shuffled digit mapping to every clue. Keeping zero at index zero preserves the empty cells, and renaming digits preserves the unique solution.
+. Stop searching after two completions: zero means inconsistent, one means unique, and two means ambiguous.
+. List the empty positions in a seed puzzle that already has a unique solution.
+. Clear randomly selected positions from the completed grid until the requested number of clues remains. All seed clues are retained, so the solution stays unique.
+====

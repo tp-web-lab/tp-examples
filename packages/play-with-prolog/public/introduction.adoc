@@ -1,0 +1,20 @@
+= Introduction
+:showtitle:
+
+In *Play with Prolog*, you and Prolog take turns setting and solving puzzles. Choose a game to explore its rules.
+
+* link:#/binary/index.adoc[Binary] — Balance zeros and ones across rows and columns.
+* link:#/cryptarithm/index.adoc[Cryptarithm] — Assign digits to letters to make an addition true.
+* link:#/kakuro/index.adoc[Kakuro] — Use intersecting sums to place digits without repetition.
+* link:#/mastermind/index.adoc[Mastermind] — Infer a hidden color code from feedback.
+* link:#/sudoku/index.adoc[Sudoku] — Place digits 1–9 using rows, columns and boxes.
+* link:#/suguru/index.adoc[Suguru] — Fill regions while keeping equal digits apart.
+* link:#/yakazu/index.adoc[Yakazu] — Complete consecutive-number runs between black cells.
+
+Each game opens with two ways to play. Ask Prolog to set a puzzle and complete it yourself, or enter your own clues and let Prolog check and solve them.
+
+* *Step by step* lets you follow a complete solution or practice one deduction. Compare the clues before and after each move.
+* *Create and evaluate* lets you generate and edit a puzzle, then test whether it has exactly one solution. In Sudoku you can also request a difficulty and inspect the strategies used.
+* *Try Prolog* opens the program behind the game. Run the prefilled query, inspect the variables in its answer, then change the query yourself.
+
+The input instructions for each game explain how to write its clues. In Binary, zero is a clue just as much as one is.

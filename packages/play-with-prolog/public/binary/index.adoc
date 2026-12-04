@@ -1,0 +1,64 @@
+= Binary
+:showtitle:
+
+Fill each row and column with equal numbers of zeros and ones. Three equal digits may never be consecutive. All completed rows must be different, and all completed columns must be different.
+
+== Prolog sets the puzzle
+
+Generate a unique puzzle, then fill the empty cells in the board. The help menu can reveal a cell or the solution.
+
+[section,data-binary="play"]
+=======
+[label,for="binary-play-size"]#Grid size#
+
+[select%data-size,id="binary-play-size"]
+====
+[option,value="6"]#6 × 6#
+[option,value="8"]#8 × 8#
+[option,value="10"]#10 × 10#
+[option,value="12"]#12 × 12#
+====
+
+[tp-button,data-action="generate",variant="brand"]#New puzzle#
+
+[output,aria-live="polite"]
+====
+====
+
+[binary-demo]
+====
+====
+
+=======
+
+== Prolog solves your puzzle
+
+Choose a grid size and enter one line per row. Use a dot for each unknown cell. Prolog checks whether the clues determine a unique solution before opening the playback controls below the grid. Choose Next frame for one placement or Play for automatic playback.
+
+[section,data-binary="solve"]
+=======
+[label,for="binary-solve-size"]#Grid size#
+
+[select%data-size,id="binary-solve-size"]
+====
+[option,value="6"]#6 × 6#
+[option,value="8"]#8 × 8#
+[option,value="10"]#10 × 10#
+[option,value="12"]#12 × 12#
+====
+
+[tp-textfield%multiline%clearable,label="Your puzzle",rows="6",spellcheck="false",autocomplete="off"]
+====
+====
+
+[tp-button,data-action="solve",variant="brand"]#Solve with Prolog#
+
+[output,aria-live="polite"]
+====
+====
+
+[binary-demo]
+====
+====
+
+=======

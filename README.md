@@ -32,7 +32,7 @@ server with Ctrl+C. Edit the cards in `packages/home/public/docs/index.md`.
 
 | Package | Container | Purpose |
 | --- | --- | --- |
-| `@tp/example-play-with-prolog` | `tp-asciidoc-multi-pages` | Play Sudoku with Prolog or submit your own puzzle. Run `pnpm dev:play-with-prolog` (port 4337). |
+| `@tp/example-play-with-prolog` | `tp-asciidoc-multi-pages` | Play seven logic games with Prolog, follow solutions and test your own puzzles. Run `pnpm dev:play-with-prolog` (port 4337). |
 | `@tp/example-latex-paper` | `tp-latex-single-page` | An academic paper template with TP notes, bibliography and generated placeholder text. |
 | `@tp/example-dynamic-programming` | `tp-latex-multi-pages` | Pascal Michaillat’s complete Dynamic Programming notes, adapted under CC BY 4.0. |
 | `@tp/example-pint-of-science-rv` | `tp-asciidoc-multi-slides` | Jacques Tisseau’s 2018 Pint of Science talk, with progressive reveals and speaker notes. |

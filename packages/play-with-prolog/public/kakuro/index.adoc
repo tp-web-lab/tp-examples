@@ -1,0 +1,52 @@
+= Kakuro
+:showtitle:
+
+Fill the 36 white cells of the component’s 8 × 8 grid with digits 1–9. Each run must match its total and contain distinct digits.
+
+== Prolog sets the puzzle
+
+Choose a preset and ask Prolog for a new puzzle to play.
+
+[section,data-puzzle-game="kakuro",data-mode="play",id="kakuro-play"]
+=======
+[label,for="kakuro-play-kind"]#Preset#
+
+[select,id="kakuro-play-kind"]
+====
+[option,value="standard"]#Component example#
+[option,value="complement"]#Complementary sums#
+====
+
+[tp-button,data-lab-action="generate",variant="brand"]#New puzzle#
+
+[output,aria-live="polite"]
+====
+====
+
+[prolog-puzzle-lab]
+====
+====
+
+=======
+
+== Prolog solves your puzzle
+
+Enter eight rows of eight space-separated cells. Use `#` for a black square, `.` for a white square and `down/across` for a clue. For example, `17/24` requires 17 below and 24 to the right. Zero marks an unused direction.
+
+[section,data-puzzle-game="kakuro",data-mode="solve",id="kakuro-solve"]
+=======
+[tp-textfield%multiline%clearable,label="Your puzzle",rows="8",spellcheck="false",autocomplete="off"]
+====
+====
+
+[tp-button,data-lab-action="solve",variant="brand"]#Solve with Prolog#
+
+[output,aria-live="polite"]
+====
+====
+
+[prolog-puzzle-lab]
+====
+====
+
+=======

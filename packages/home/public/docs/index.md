@@ -287,7 +287,7 @@ header
 : #### Play with Prolog
 
 main
-: Solve a Sudoku set by Prolog, then give Prolog your own grid to solve.
+: Explore seven logic games. Solve a puzzle set by Prolog, follow its deductions or give it your own clues.
 
 footer
 : :tp-button:Play{href="https://tp-web-lab.github.io/tp-examples/play-with-prolog/" variant="brand" size="xxl"}

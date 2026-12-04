@@ -1,0 +1,37 @@
+= Create and evaluate
+:showtitle:
+
+Choose an addition and evaluate its solutions. Edit a word or change an addend to test whether uniqueness survives.
+
+Enter an addition such as ONE + ONE = TWO or SEND + MORE = MONEY. Use two to four addends, up to six letters per addend and at most ten distinct letters.
+
+[section,data-puzzle-game="cryptarithm",data-mode="design",id="cryptarithm-design"]
+=======
+[label,for="cryptarithm-design-addition"]#Addition#
+
+[select%data-addition,id="cryptarithm-design-addition"]
+====
+[option,value="one"]#ONE + ONE = TWO#
+[option,value="eat"]#EAT + THAT = APPLE#
+[option,value="send"]#SEND + MORE = MONEY#
+[option,value="cross"]#CROSS + ROADS = DANGER#
+[option,value="forty"]#FORTY + TEN + TEN = SIXTY#
+====
+
+[tp-button,data-lab-action="generate",variant="brand"]#Load addition#
+
+[tp-textfield%multiline%clearable,label="Your puzzle",rows="2",spellcheck="false",autocomplete="off"]
+====
+====
+
+[tp-button,data-lab-action="evaluate",variant="brand"]#Evaluate puzzle#
+
+[output,aria-live="polite"]
+====
+====
+
+[prolog-puzzle-lab]
+====
+====
+
+=======

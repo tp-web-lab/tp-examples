@@ -1,0 +1,70 @@
+= Step by step
+:showtitle:
+
+== Watch a complete solution
+
+Follow one placement at a time. Prolog uses balance, adjacent pairs and gaps in rows and columns. Previous restores the grid before the last move.
+
+[section,data-binary="walk",id="binary-walk"]
+=======
+[label,for="binary-walk-size"]#Grid size#
+
+[select%data-size,id="binary-walk-size"]
+====
+[option,value="6"]#6 × 6#
+[option,value="8"]#8 × 8#
+[option,value="10"]#10 × 10#
+[option,value="12"]#12 × 12#
+====
+
+[tp-toolbar.tp-toolbar-embedded,aria-label="Solution playback"]
+====
+[tp-fullscreen,section="end",anchor="#binary-walk"]#Fullscreen#
+====
+
+[output,aria-live="polite"]
+====
+====
+
+[binary-demo]
+====
+====
+
+=======
+
+== Practice individual techniques
+
+Each exercise starts from the same clues. Choose a rule and ask Prolog to apply it once. The explanation identifies the digit, row and column of the new clue.
+
+[section,data-binary="practice"]
+=======
+[label,for="binary-practice-size"]#Grid size#
+
+[select%data-size,id="binary-practice-size"]
+====
+[option,value="6"]#6 × 6#
+[option,value="8"]#8 × 8#
+[option,value="10"]#10 × 10#
+[option,value="12"]#12 × 12#
+====
+
+[label,for="binary-rule"]#Technique#
+
+[select%data-rule,id="binary-rule"]
+====
+[option,value="balance"]#Balance#
+[option,value="pair"]#Adjacent pair#
+[option,value="gap"]#Fill a gap#
+====
+
+[tp-button,data-action="practice",variant="brand"]#Apply technique#
+
+[output,aria-live="polite"]
+====
+====
+
+[binary-demo]
+====
+====
+
+=======

@@ -1,0 +1,83 @@
+= Step by step
+:showtitle:
+
+== Watch a complete solution
+
+Replace each letter with a digit so the addition is correct. Different letters have different digits, and a multi-letter word cannot begin with zero. Follow the example as Prolog applies each constraint. The table groups positions that still allow the same values. The last step displays one valid solution.
+
+[section,data-puzzle-game="cryptarithm",data-mode="walk",id="cryptarithm-walk"]
+=======
+[label,for="cryptarithm-walk-addition"]#Addition#
+
+[select%data-addition,id="cryptarithm-walk-addition"]
+====
+[option,value="one"]#ONE + ONE = TWO#
+[option,value="eat"]#EAT + THAT = APPLE#
+[option,value="send"]#SEND + MORE = MONEY#
+[option,value="cross"]#CROSS + ROADS = DANGER#
+[option,value="forty"]#FORTY + TEN + TEN = SIXTY#
+====
+
+[tp-toolbar.tp-toolbar-embedded,aria-label="Solution playback"]
+====
+[tp-icon-button,section="start",data-lab-action="restart",name="chevron-left-first",label="Back to beginning",title="Back to beginning"]#Back to beginning#
+[tp-icon-button,section="start",data-lab-action="previous",name="previous",label="Previous",title="Previous"]#Previous#
+[tp-icon-button,section="start",data-lab-action="next",name="next",label="Next",title="Next"]#Next#
+[label,section="start",for="cryptarithm-speed"]#Speed#
+[input,section="start",id="cryptarithm-speed",type="range",min="0",max="5",value="1",aria-valuetext="1×",style="width:5rem"]#Playback speed#
+[span,section="start",data-rate=""]#1×#
+[tp-icon-button,section="start",data-lab-action="play",name="play",label="Play",title="Play"]#Play#
+[tp-icon-button,section="start",data-lab-action="pause",name="pause",label="Pause",title="Pause"]#Pause#
+[tp-fullscreen,section="end",anchor="#cryptarithm-walk"]#Fullscreen#
+====
+
+[output,aria-live="polite"]
+====
+====
+
+[prolog-puzzle-lab]
+====
+====
+
+=======
+
+== Practice individual techniques
+
+Compare two assignments that fit the preceding rules. Choose the one ruled out by the selected constraint.
+
+[section,data-puzzle-game="cryptarithm",data-mode="practice",id="cryptarithm-practice"]
+=======
+[label,for="cryptarithm-practice-addition"]#Addition#
+
+[select%data-addition,id="cryptarithm-practice-addition"]
+====
+[option,value="one"]#ONE + ONE = TWO#
+[option,value="eat"]#EAT + THAT = APPLE#
+[option,value="send"]#SEND + MORE = MONEY#
+[option,value="cross"]#CROSS + ROADS = DANGER#
+[option,value="forty"]#FORTY + TEN + TEN = SIXTY#
+====
+
+[label,for="cryptarithm-rule"]#Constraint#
+
+[select,id="cryptarithm-rule"]
+====
+[option,value="2"]#Units column#
+[option,value="3"]#Whole addition#
+====
+
+[tp-button,data-lab-action="A",variant="brand"]#Exclude A#
+
+[tp-button,data-lab-action="B",variant="brand"]#Exclude B#
+
+[tp-button,data-lab-action="exercise",variant="brand"]#Try again#
+
+[output,aria-live="polite"]
+====
+====
+
+[prolog-puzzle-lab]
+====
+====
+
+=======

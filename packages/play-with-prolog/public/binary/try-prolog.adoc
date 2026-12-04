@@ -1,0 +1,17 @@
+= Try Prolog
+:showtitle:
+
+== Try the Prolog program
+
+Run the prefilled query to see the starting clues and a completed grid. Here Prolog uses `-1` for an empty cell. In the editable grids the same cell is written as a dot.
+
+[tp-prolog,id="binary-program",mode="simple",src="./@tp/tp-components/prolog/binary/binary.pl",query="example(6, Clues), solve(Clues, Solution)."]
+====
+====
+
+Choose 6, 8, 10 or 12 as the first argument of `example(Size, Clues)`.
+
+* `generate_puzzle(8, 40, Clues, Solution).` generates an 8 × 8 puzzle with exactly 40 clues and one solution.
+* `example(8, G), step(G, gap, R, C, D, Axis).` finds a gap to fill. Use *Next solution* to inspect other deductions.
+* `example(10, G), walkthrough(G, Moves).` returns the ordered placements. Each move contains the rule, row, column, digit and axis.
+* `example(12, G), evaluate(G, Count, First).` counts up to two completions. Zero means inconsistent clues, one means unique, and two means ambiguous.

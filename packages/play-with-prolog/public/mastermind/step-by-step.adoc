@@ -1,0 +1,76 @@
+= Step by step
+:showtitle:
+
+== Watch a complete solution
+
+Choose *Next proposal* to advance one turn. Prolog knows the palette and the previous scores. JavaScript compares each proposal with the secret and reports exact and misplaced pegs. The count beneath the board shows how many codes were possible before that proposal.
+
+[section,data-mastermind="walk",id="mastermind-walk"]
+=======
+[label,for="mastermind-walk-size"]#Number of pegs#
+
+[select%data-size,id="mastermind-walk-size"]
+====
+[option,value="4"]#4#
+[option,value="5"]#5#
+[option,value="6"]#6#
+====
+
+[tp-toolbar.tp-toolbar-embedded,aria-label="Game controls"]
+====
+[tp-icon-button,section="start",data-turn="reset",name="chevron-left-first",label="Restart",title="Restart"]#Restart#
+[tp-icon-button,section="start",data-turn="back",name="previous",label="Previous proposal",title="Previous proposal"]#Previous proposal#
+[tp-icon-button,section="start",data-turn="next",name="next",label="Next proposal",title="Next proposal"]#Next proposal#
+[tp-fullscreen,section="end",anchor="#mastermind-walk"]#Fullscreen#
+====
+
+[tp-mastermind,solution="red blue green yellow",attempts="8"]
+====
+====
+
+[output,aria-live="polite"]
+====
+====
+
+[mastermind-turns]
+====
+====
+
+=======
+
+== Practice individual techniques
+
+This example contains repeated colors. Before advancing, predict the feedback. Score exact matches first. Each remaining peg of the secret can contribute at most one misplaced match.
+
+[section,data-mastermind="practice",id="mastermind-practice"]
+=======
+[label,for="mastermind-practice-size"]#Number of pegs#
+
+[select%data-size,id="mastermind-practice-size"]
+====
+[option,value="4"]#4#
+[option,value="5"]#5#
+[option,value="6"]#6#
+====
+
+[tp-toolbar.tp-toolbar-embedded,aria-label="Game controls"]
+====
+[tp-icon-button,section="start",data-turn="reset",name="chevron-left-first",label="Restart",title="Restart"]#Restart#
+[tp-icon-button,section="start",data-turn="back",name="previous",label="Previous proposal",title="Previous proposal"]#Previous proposal#
+[tp-icon-button,section="start",data-turn="next",name="next",label="Next proposal",title="Next proposal"]#Next proposal#
+[tp-fullscreen,section="end",anchor="#mastermind-practice"]#Fullscreen#
+====
+
+[tp-mastermind,solution="red blue red blue",attempts="8"]
+====
+====
+
+[output,aria-live="polite"]
+====
+====
+
+[mastermind-turns]
+====
+====
+
+=======

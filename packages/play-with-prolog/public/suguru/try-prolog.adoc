@@ -1,0 +1,14 @@
+= Try Prolog
+:showtitle:
+
+== Try the Prolog program
+
+P lists the 35 cells in reading order, with zeros for blanks. S gives the completed cells in the same order. Run the prefilled query to solve the example.
+
+[tp-prolog,id="suguru-program",mode="simple",src="./@tp/tp-components/prolog/suguru/suguru.pl",preload="./prolog/puzzle-lab.pl",inference-limit="10000000",query="example(P), solve(P, S)."]
+====
+====
+
+* `generate(standard, P, S).` creates a playable example and returns its solution.
+* `example(P), evaluate(P, Count, First).` counts up to two answers. A count of two means ambiguous.
+* `stage_result(2, Count, Options).` shows how many assignments survive the second teaching constraint and the possible values for each position.

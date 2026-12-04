@@ -1,0 +1,14 @@
+= Try Prolog
+:showtitle:
+
+== Try the Prolog program
+
+P is a list of eight rows. Use -1 for a black square, 0 for a white square and [Down,Across] for a clue. S lists the 36 white-cell digits in reading order. Run the prefilled query to solve the example.
+
+[tp-prolog,id="kakuro-program",mode="simple",src="./@tp/tp-components/prolog/kakuro/kakuro.pl",preload="./prolog/puzzle-lab.pl",inference-limit="10000000",query="example(P), solve(P, S)."]
+====
+====
+
+* `generate(standard, P, S).` creates a playable example and returns its solution.
+* `example(P), evaluate(P, Count, First).` counts up to two answers. A count of two means ambiguous.
+* `stage_result(2, Count, Options).` shows how many assignments survive the second teaching constraint and the possible values for each position.

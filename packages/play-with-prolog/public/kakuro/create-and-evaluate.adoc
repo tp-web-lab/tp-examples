@@ -1,0 +1,34 @@
+= Create and evaluate
+:showtitle:
+
+Use the component example or its complementary sums. The complementary puzzle replaces each solution digit D with 10 − D and recalculates the clues. Change one or more totals and check whether the intersecting runs still agree.
+
+Enter eight rows of eight space-separated cells. Use `#` for a black square, `.` for a white square and `down/across` for a clue. For example, `17/24` requires 17 below and 24 to the right. Zero marks an unused direction.
+
+[section,data-puzzle-game="kakuro",data-mode="design",id="kakuro-design"]
+=======
+[label,for="kakuro-design-kind"]#Preset#
+
+[select,id="kakuro-design-kind"]
+====
+[option,value="standard"]#Component example#
+[option,value="complement"]#Complementary sums#
+====
+
+[tp-button,data-lab-action="generate",variant="brand"]#Generate puzzle#
+
+[tp-textfield%multiline%clearable,label="Your puzzle",rows="8",spellcheck="false",autocomplete="off"]
+====
+====
+
+[tp-button,data-lab-action="evaluate",variant="brand"]#Evaluate puzzle#
+
+[output,aria-live="polite"]
+====
+====
+
+[prolog-puzzle-lab]
+====
+====
+
+=======

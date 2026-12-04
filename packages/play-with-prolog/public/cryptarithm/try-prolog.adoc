@@ -1,0 +1,15 @@
+= Try Prolog
+:showtitle:
+
+== Try the Prolog program
+
+P is a list of words, with the result last. S gives the digits in alphabetical letter order. Run the prefilled query to solve the example.
+
+[tp-prolog,id="cryptarithm-program",mode="simple",src="./@tp/tp-components/prolog/cryptarithm/cryptarithm.pl",preload="./prolog/puzzle-lab.pl",inference-limit="10000000",query="preset(one, P), solve(P, S)."]
+====
+====
+
+Use `one`, `eat`, `send`, `cross` or `forty` to choose the addition by its first word. Choose *Next solution* to enumerate other assignments.
+
+* `preset(eat, P), evaluate(P, Count, First).` counts up to two answers. A count of two means ambiguous.
+* `preset(forty, P), preset_stage(P, 2, Count, Options).` shows the possible digits for each letter after applying the units-column constraint.

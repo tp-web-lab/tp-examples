@@ -1,0 +1,80 @@
+= Mastermind
+:showtitle:
+
+Find the combination of four, five or six pegs in eight attempts. The palette contains red, blue, green, yellow, orange and purple. Colors can repeat.
+
+== Prolog sets the puzzle
+
+Play the component example or generate a secret for a new game.
+
+[section,data-mastermind="human",id="mastermind-human"]
+=======
+[label,for="mastermind-human-size"]#Number of pegs#
+
+[select%data-size,id="mastermind-human-size"]
+====
+[option,value="4"]#4#
+[option,value="5"]#5#
+[option,value="6"]#6#
+====
+
+[tp-toolbar.tp-toolbar-embedded,aria-label="Game controls"]
+====
+[tp-icon-button,section="start",data-turn="random",name="refresh",label="Generate a combination",title="Generate a combination"]#Generate a combination#
+[tp-fullscreen,section="end",anchor="#mastermind-human"]#Fullscreen#
+====
+
+[tp-mastermind,solution="red blue green yellow",attempts="8"]
+====
+====
+
+[output,aria-live="polite"]
+====
+====
+
+[mastermind-turns]
+====
+====
+
+=======
+
+== Prolog solves your puzzle
+
+Choose the number of pegs and enter one color per peg. Choose *Next proposal* for each turn. The board scores the guess and Prolog uses that feedback on its next turn.
+
+[section,data-mastermind="solve",id="mastermind-solve"]
+=======
+[label,for="mastermind-solve-size"]#Number of pegs#
+
+[select%data-size,id="mastermind-solve-size"]
+====
+[option,value="4"]#4#
+[option,value="5"]#5#
+[option,value="6"]#6#
+====
+
+[tp-textfield%clearable,label="Secret combination",spellcheck="false",autocomplete="off"]
+====
+====
+
+[tp-toolbar.tp-toolbar-embedded,aria-label="Game controls"]
+====
+[tp-icon-button,section="start",data-turn="reset",name="chevron-left-first",label="Restart",title="Restart"]#Restart#
+[tp-icon-button,section="start",data-turn="back",name="previous",label="Previous proposal",title="Previous proposal"]#Previous proposal#
+[tp-icon-button,section="start",data-turn="next",name="next",label="Next proposal",title="Next proposal"]#Next proposal#
+[tp-fullscreen,section="end",anchor="#mastermind-solve"]#Fullscreen#
+====
+
+[tp-mastermind,solution="red blue green yellow",attempts="8"]
+====
+====
+
+[output,aria-live="polite"]
+====
+====
+
+[mastermind-turns]
+====
+====
+
+=======

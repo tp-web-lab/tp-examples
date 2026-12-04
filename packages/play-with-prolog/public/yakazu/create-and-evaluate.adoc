@@ -1,0 +1,49 @@
+= Create and evaluate
+:showtitle:
+
+The component example has four completions. The extra-clue preset reveals one digit that singles out the published solution. Add or remove givens in the editable board to see when the horizontal and vertical runs force a unique answer.
+
+Enter nine rows of nine characters. Keep the black squares (#) in place. Use digits 1–9 for clues and a dot for each empty white cell.
+
+[section,data-puzzle-game="yakazu",data-mode="design",id="yakazu-design"]
+=======
+[label,for="yakazu-design-kind"]#Preset#
+
+[select,id="yakazu-design-kind"]
+====
+[option,value="standard"]#Component example (nine givens)#
+[option,value="extra"]#One extra clue (unique solution)#
+====
+
+[tp-button,data-lab-action="generate",variant="brand"]#Generate puzzle#
+
+[tp-textfield%multiline%clearable,label="Your puzzle",rows="9",spellcheck="false",autocomplete="off"]
+====
+====
+
+[tp-button,data-lab-action="evaluate",variant="brand"]#Evaluate puzzle#
+
+[output,aria-live="polite"]
+====
+====
+
+[prolog-puzzle-lab]
+====
+====
+
+=======
+
+== Difficulty levels
+
+Yakazu uses the same four difficulty names as Sudoku. Each level includes the techniques from the preceding levels.
+
+[cols="1,3",options="header"]
+|===
+|Level |Techniques introduced
+|basic |Single candidate in a cell
+|intermediate |Hidden single in a horizontal or vertical run
+|advanced |Naked pair, naked triple, hidden pair
+|expert |Isolated-cell counting, X-Wing
+|===
+
+To rate a puzzle, find the lowest level whose techniques solve it completely. Evaluate puzzle counts solutions up to two. For a unique solution, it reports the estimated difficulty and the number of logical steps. If deduction stalls, it reports how many cells remain open.

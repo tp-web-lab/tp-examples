@@ -1,0 +1,13 @@
+= Play with Prolog
+:showtitle:
+
+Choose a game and swap roles with Prolog. Solve a puzzle it sets, or give it your own puzzle to solve.
+
+* link:#/introduction.adoc[Introduction]
+* link:#/binary/index.adoc[Play Binary]
+* link:#/cryptarithm/index.adoc[Play Cryptarithm]
+* link:#/kakuro/index.adoc[Play Kakuro]
+* link:#/mastermind/index.adoc[Play Mastermind]
+* link:#/sudoku/index.adoc[Play Sudoku]
+* link:#/suguru/index.adoc[Play Suguru]
+* link:#/yakazu/index.adoc[Play Yakazu]
