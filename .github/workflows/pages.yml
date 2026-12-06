@@ -52,7 +52,9 @@ jobs:
           mkdir -p packages/home/.pages/play-with-prolog
           cp -R packages/play-with-prolog/dist/. packages/home/.pages/play-with-prolog/
           pnpm --filter @tp/example-jazz test
+          pnpm --filter @tp/example-abc test
           pnpm --filter @tp/example-jazz build
+          pnpm --filter @tp/example-abc build
           pnpm --filter @tp/example-math-openai build
           mkdir -p packages/home/.pages/math-openai
           cp -R packages/math-openai/dist/. packages/home/.pages/math-openai/
@@ -63,7 +65,9 @@ jobs:
           mkdir -p packages/home/.pages/dynamic-programming
           cp -R packages/dynamic-programming/dist/. packages/home/.pages/dynamic-programming/
           mkdir -p packages/home/.pages/jazz
+          mkdir -p packages/home/.pages/abc
           cp -R packages/jazz/dist/. packages/home/.pages/jazz/
+          cp -R packages/abc/dist/. packages/home/.pages/abc/
           mkdir -p packages/home/.pages/tcf
           cp -R packages/tcf/dist/. packages/home/.pages/tcf/
           mkdir -p packages/home/.pages/pint-of-science-rv

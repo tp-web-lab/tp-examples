@@ -1,0 +1,68 @@
+X:1
+T:Prélude en do majeur
+C:Johann Sebastian Bach
+S:Le Clavier bien tempéré, livre I, BWV 846. Ouverture, quatre mesures, réduction des arpèges.
+M:4/4
+L:1/16
+Q:1/4=72
+K:C
+C E G c e G c e C E G c e G c e | C D A d f A d f C D A d f A d f |
+B, D G d f G d f B, D G d f G d f | C E G c e G c e C E G c e G c e |]
+
+X:2
+T:Ah ! vous dirai-je, maman
+C:Wolfgang Amadeus Mozart (variations sur un air traditionnel)
+S:Douze variations en do majeur, K. 265. Mélodie du thème, version simplifiée.
+M:2/4
+L:1/4
+Q:1/4=96
+K:C
+C C | G G | A A | G2 | F F | E E | D D | C2 |
+G G | F F | E E | D2 | G G | F F | E E | D2 |
+C C | G G | A A | G2 | F F | E E | D D | C2 |]
+
+X:3
+T:Hymne à la joie
+C:Ludwig van Beethoven
+S:Symphonie no 9, op. 125, finale. Thème transposé en do majeur.
+M:4/4
+L:1/4
+Q:1/4=104
+K:C
+E E F G | G F E D | C C D E | E>D D2 |
+E E F G | G F E D | C C D E | D>C C2 |
+D D E C | D E/F/ E C | D E/F/ E D | C D G,2 |
+E E F G | G F E D | C C D E | D>C C2 |]
+
+X:4
+T:Symphonie du Nouveau Monde
+C:Antonín Dvořák
+S:Symphonie no 9, op. 95, Largo. Début du thème du cor anglais, transposé en do majeur.
+M:4/4
+L:1/4
+Q:1/4=52
+K:C
+E>G G2 | E>D C2 | D>E G>E | D4 |
+E>G G2 | E>D C2 | D>E D>C | C4 |]
+
+X:5
+T:Dans l’antre du roi de la montagne
+C:Edvard Grieg
+S:Peer Gynt, suite no 1, op. 46. Incipit du thème en si mineur, réduction mélodique.
+M:4/4
+L:1/8
+Q:1/4=84
+K:Bm
+B, C D E F D F2 | =F D =F2 E C E2 |
+B, C D E F D F B | A F D F A4 |]
+
+X:6
+T:La Surprise
+C:Joseph Haydn
+S:Symphonie no 94, deuxième mouvement. Première phrase du thème, réduction en do majeur.
+M:2/4
+L:1/8
+Q:1/4=84
+K:C
+C C E E | G G E2 | F F D D | B, B, G,2 |
+C C E E | G G E2 | G G ^F F | G4 |]

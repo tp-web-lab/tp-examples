@@ -258,6 +258,18 @@ footer
 ::::
 
 
+:::: tp-card { data-type="multi-pages" data-markup="restructuredtext" data-category="music" style="min-width:0;text-align:center;" }
+header
+: #### Recueils de musique ABC
+
+main
+: Jouez et modifiez des miniatures, des thèmes classiques, des valses, des gigues irlandaises et des berceuses du monde entier.
+
+footer
+: :tp-button:Ouvrir le recueil{href="https://tp-web-lab.github.io/tp-examples/abc/" variant="brand" size="xxl"}
+::::
+
+
 :::: tp-card { data-type="multi-pages" data-markup="asciidoc" data-category="programming" style="min-width:0;text-align:center;" }
 header
 : #### Play with Prolog

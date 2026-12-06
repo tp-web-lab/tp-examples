@@ -1,0 +1,432 @@
+X: 1
+T:Alnwick Castle
+% Nottingham Music Database
+S:Kevin Briggs
+M:3/4
+L:1/4
+K:G
+D|"G"G3/2B/2"D7"A/2F/2|"G"GAB|"C"cde|"D7"d3/2c/2B/2A/2|"G"G3/2B/2"D7"A/2F/2|\
+"Em"GBd|"Am"c2B|
+"D7"A2D|"G"G2"D7"F|"G"GAB|"C"cde|"D"d2(3d/2e/2f/2|"C""Em"g3/2f/2e|"G""Bm"dBd|\
+"D7""Am"cB"""D7"A|
+"G"G2D|"D"F3/2E/2F/2G/2|"D7"AFD|"G"G2"D7"A|"G"B2B|"D"A3/2G/2A/2B/2|"D7"cBA|\
+"G"B2"D7"c|"G"d2g|
+"G"d2g|"G"dcB|"C"cde|"D"A2(3d/2e/2f/2|"C""Em"g3/2f/2e|"G""Bm"dBd|\
+"D7""Am"cB"""D7"A|"G"G2:|
+
+X: 3
+T:Ye Banks and Braes
+% Nottingham Music Database
+S:Kevin Briggs
+M:3/4
+L:1/4
+K:D
+A|"D"d2d|"A7/e"e3/2d/2e|"D/f+"faf|"A7/e"e3/2d/2e|"D"f3/2e/2d|"G"dBA|"Em"ABd|\
+"A7"e2A|
+"D"d2d|"A7/e"e3/2d/2e|"D/f+"faf|"A7/e"e3/2d/2e|"D"f3/2e/2d|"G"dBA|"A7"ABd|\
+"D"d2f||
+"D"a2"G"b|"D"afd|"D"a2"G"b|"D"afd|"D"afd|"D"afd|"Em"ba/2g/2f|"A7"
+P:pause
+e2A|"D"d2d|"A7/e"e3/2d/2e|"D/f+"faf|"A7/e"e3/2d/2e|"D"f3/2e/2d|"G"dBA|"A7"ABd|\
+"D"d2||
+
+X: 4
+T:I Went to Pick Some Blaeberries
+% Nottingham Music Database
+S:Joy
+M:3/4
+L:1/4
+K:A
+E|"A"A2A|"F#m"c2c|"C#m"e2e|"A"c3|"C#m"e2e|"F#m"c3|"A"e3/2d/2c|"E7"B2E|
+"A"A2A|"F#m"c2c|"C#m"e2e|"A"c2E|"A"A2A|"D"B2c|"E7"B2B|"A"A2||
+
+X: 5
+T:Blaenwern
+% Nottingham Music Database
+S:MHB 267 (i)
+M:3/4
+L:1/4
+K:G
+"G"D2D|"C/g"E2E|"G"DGB|"G/d"B2"D"A||"Em"G2"G/b"F|"C"E2"G"D|"D/a"DF"A"E|"D"D3||
+"G"D2D|"C"E2E|"G"DGB|"G/d"B2"D"A||"Em"G2"d"A|"G"B"C"c"C"A|"G/d"G2"D"F|"G"G3||
+"G"B2"D/f+"B|"Em"BG"Em/d"B|"C"c"G/d"B"D"A|"G"B2B||"G/b"d2"D/a"d|"G"dB"D/f+"d|\
+"Em"e"D/a"d"A"^c|"D"d3||
+"C"e2"Am"c|"G/b"d2"G"B|"D/f+"dc"G"B|"G/d"B2"D"A||"G/b"G2"D/a"A|"G"B"C/e"c"C"A|\
+"G/d"G2"D"F|"G"G3||
+
+X: 6
+T:Blodau'r Drain
+% Nottingham Music Database
+P:AAB
+S:TDA II
+M:3/4
+L:1/4
+K:Am
+P:A
+|:E|"Am"A2B|"Am/c"cBA|"Dm"ed/2c/2B/2A/2|"E7"B2E|"Am"AA/2c/2"Dm/a"B/2d/2|"Am"cBA|\
+"E7"^GG/2B/2"Am/e"A/2c/2|"E7"B2:|
+P:B
+B|"Am"c2c|"G/b"d2d|"C"ee"F/c"f|"C"e2"G/b"d|"Am"c/2B/2c/2d/2c|\
+"G7/b"d/2c/2d/2e/2d|
+"C"e/2f/2e/2f/2e/2f/2|"G7"g3/2f/2e/2d/2|"C"c/2B/2c/2d/2e/2c/2|\
+"G"d/2c/2d/2e/2f/2d/2|
+"Am"eea|"E7"^gg/2a/2b/2g/2|"Am"aec|"Dm"fed|"E7"cd/2c/2B/2c/2|"Am"A2||
+
+X: 7
+T:Blow the Wind Southerly
+% Nottingham Music Database
+S:Kevin Briggs
+P:AAB
+M:3/4
+L:1/4
+K:D
+P:A
+|:A|"D"f3/2e/2d|"D"AFA|"G"BGB|"D"AFA|"D"f3/2e/2d|"D"AFA|"Em"Be"A"c|"D"d2:|
+P:B
+|:A|"D"f2a|"A"e2a|"Bm"d3/2e/2d|"A7"cBA|"D"f2a|"A"e2a|"E7"^gfg|"A"a2a|
+  "G"b2b|"D"a2a|"A"ggg|"D"fed|"D"f3/2e/2d|"Em"Bgf|"A7"edc|"D"d2:|
+
+X: 8
+T:Bonnie Dundee
+% Nottingham Music Database
+S:Joy Foxley
+M:3/4
+L:1/4
+K:F
+A/2B/2|"F"c3/2d/2c|"F"c3/2d/2c|"Bb"fed|"F"c2"C7"B|"F"A/2c3/2F|"F"A/2c3/2F|\
+"Gm"G3/2A/2G|"C7"GAB|
+"F"c3/2d/2c|"F"c3/2d/2c|"Bb"fed|"F"c2"C7"B|"F/c"A/2c3/2F|"C7"G/2c3/2C|\
+"F"F3/2G/2"Bb"F|"F"F2C||
+"F"F3/2F/2F|"F"FBA|"C7"GCC|"C7"C2C|"C7"G3/2G/2G|"C7"GAB|"F"BAA|"F"A2F/2G/2|
+"F"A3/2G/2A|"C7/g"B3/2A/2B|"F/a"c3/2B/2c|"Bb"dcB|"F/c"A/2c3/2F|"C7"G/2c3/2C|\
+"F"F3/2G/2"Bb"F|"F"F2||
+
+X: 9
+T:Caerdroea
+% Nottingham Music Database
+P:AAB
+S:JP/AF 85
+M:3/4
+L:1/4
+K:D
+P:A
+d|"D"AA/2B/2A/2G/2|"D"FAD|"Em"GG/2A/2G/2F/2|"A7"E2d|"D"AA/2B/2A/2G/2|"D"FAD|\
+"G"GF"A7"E|"D"D2:|
+P:B
+D|"Bm"F3/2E/2F/2G/2|"F#m"A3/2A/2A|"Bm"F3/2E/2F/2G/2|"F#m"A2A|"Bm"d3/2c/2d/2e/2\
+|"A"c3/2B/2A|"D"dd/2f/2"A"e/2g/2|
+"D"f2"A/c+"e|"Bm"d3/2c/2B/2d/2|"F#m"c3/2B/2A|"Bm"dF"E7"^G|"A7"A2d|\
+"D"AA/2B/2A/2G/2|"D"FAD|"G"GF"A7"E|"D"D2||
+
+X: 10
+T:Cairn on the Moor
+% Nottingham Music Database
+S:CDM
+M:3/4
+L:1/4
+K:G
+G/2A/2|"G"B3/2A/2B|"Em"G3/2F/2G|"D7"A3/2G/2A|"G"B2G|"Em"B3/2A/2B|"G"G3/2F/2G|\
+"C/e"g"d"f"c"e|"G/b"d2"D7/a"c|
+"G"B3/2A/2B|"Em"G3/2F/2G|"D7"A3/2G/2A|"G"B2G|"C"efg|"G"d3/2c/2B|"D7"cBA|\
+"G"G2"D7"D||
+"G"g3/2f/2g|"G/b"gdB|"C"edB|"G"dB"f#"G|"Em"g3/2f/2g|"G"gdB|"C"edB|"D"A3|
+"Em"g3/2f/2g|"G"gdB|"C"edB|"G"dBG|"C"efg|"G"d3/2c/2B|"D7"cBA|"G"G2||
+
+X: 11
+T:Daisy Daisy
+% Nottingham Music Database
+S:
+M:3/4
+L:1/4
+K:D
+f/2g/2|"D"a3|"D"f3|"D"d3|"D"A3|"G"Bcd|"G"B2d|"D"A3-|"D"Ad|"A7"e3|"A7"a3|"D"f3|\
+"Bm"d3|
+"E7"Bcd|"E7"e2f|"A7"e3-|"A7"eef|"A7"gfe|"A7"a2f|"D"ed2-|"D"dde|"D"f2d|"G"B2d|
+"A7"BA2-|"A7"Ac|"D"d2f|"A7"e2A|"D"d2f|"A7"efg|"D"afd|"A7"e2f|"D"d3-|"D"d2:|
+
+X: 12
+T:Down in the Mines
+% Nottingham Music Database
+S:Kevin Briggs
+M:3/4
+L:1/4
+K:G
+B/2A/2|"G"GGG/2A/2|"G"Bdd|"C"egg|"D7"a2g/2a/2|"G"bb3/2a/2|"G"gdd|"C"egg|
+"D7"ed/2c/2B/2A/2|"G"GGG/2A/2|"G"Bdd|"C"egg|"D7"a2g/2a/2|"G"bb3/2a/2|"G"gdd|\
+"C"eg"D7"f|
+"G"gfg|"D"aa3/2g/2|"D"fdd|"C"gge|"G"d2d|"D"aa3/2g/2|"D"fdd|"C"gge|\
+"D7"d3/2c/2B/2A/2|
+"G"GGG/2A/2|"G"Bdd|"C"egg|"D7"a2g/2a/2|"G"bb3/2a/2|"G"gdd|"C"eg"D7"f|"G"g2||
+
+X: 14
+T:All Those Endearing Young Charms
+% Nottingham Music Database
+S:Kevin Briggs
+M:3/4
+L:1/4
+K:G
+B/2A/2|"G"G3/2A/2G|"G7"GBd|"C"ceg|"C"g2f/2e/2|"G"d3/2c/2B|"D7"AGA|"G"BdB|
+"D7"A2B/2A/2|"G"G3/2A/2G|"G7"GBd|"C"ceg|"C"g2f/2e/2|"G"dgB|"D7"A3/2G/2A|"G"G3-\
+|
+"D7"Gdc|"G"Bdg|"G7"g2d|"C"ecg|"C"g2f/2e/2|"G"d3/2c/2B|"D7"AGA|"G"BdB|
+"D7"A2B/2A/2|"G"G3/2A/2G|"G7"GBd|"C"ceg|"C"g2f/2e/2|"G"dgB|"D7"A3/2G/2A|"G"G3-\
+|"G"G2||
+
+X: 15
+T:Ffarwel Ir Marian
+% Nottingham Music Database
+P:AAB
+S:JP/AF 85
+M:3/4
+L:1/4
+K:Dm
+P:A
+A|"Dm"A/2d/2A/2=B/2^c/2d/2|"A"eA2|"Gm"f/2g/2f/2e/2d/2e/2|"A7"^cA2|\
+"Dm"A/2d/2A/2G/2A/2F/2|"Gm"B/2d/2B/2A/2B/2G/2|"Dm/a"F/2A/2F"A7"E|"Dm"D2:|
+P:B
+D|"F"Ac3/2A/2|"C"G"F"A2|"F"Ac3/2d/2|"Am"eA2|"Dm"fg3/2f/2|"Am"fed|"E7"c/2e/2c=B\
+|"Am"A2"A7"A|"Dm"A/2d/2A/2=B/2^c/2d/2|
+"A"eA2|"Gm"f/2g/2f/2e/2d/2e/2|"A7"^cA2|"Dm"A/2d/2A/2G/2A/2F/2|\
+"Gm"B/2d/2B/2A/2B/2G/2|"Dm/a"F/2A/2F"A7"E|"Dm"D2||
+
+X: 16
+T:I Belong to Glasgow
+% Nottingham Music Database
+S:Kevin Briggs
+M:3/4
+L:1/4
+K:G
+d|"G"G2A|"G"B2c|"G"dg2-|"G"g3|"C"g2a|"C"g2e|"G"d3|"D7"cBA|
+"G"GGA|"G"BBc|"G"d2e|"G"f2g|"A7"a2^g|"A7"a2b|"D7"a3|"D7"def|
+"G"gga|"G"bag|"C"a2g|"C"e2d|"C"efg|"G"d2B|"Am"A3-|"D7"Agg|
+"G"ggg|"C"gfe|"G"ded|"E7"Bcd|"Am"efg|"D7"a2f|"G"gdB|"G"G2:|
+
+X: 18
+T:The Greenwood Tree
+% Nottingham Music Database
+S:FTB 1/34
+M:3/4
+L:1/4
+K:D
+A|"D"ffe|"D/f+"d2c/2d/2|"G"B2c/2B/2|"D"AFF/2G/2|"D"AA/2B/2A/2F/2|"Bm"Ade|
+"E7"f3/2e/2d|"A7"e2A|"D"ffe|"D/f+"d2c/2d/2|"G"B2c/2B/2|"D"AFF/2G/2|\
+"D"AA/2B/2A/2F/2|
+"Bm"Ade|"Em"f3/2g/2"A7"e/2c/2|"D"d2F|"Bm"BB"F#7"c|"Bm"d2F|"Bm"d2"E7"c/2B/2|\
+"A7"AFF/2G/2|
+"D"AA/2B/2A/2F/2|"Bm"Ade|"E7"f3/2e/2d|"A7"e2A|"D"ffe|"D/f+"d2c/2d/2|
+"G"B2c/2B/2|"D"AFF/2G/2|"D"AA/2B/2A/2F/2|"Bm"Ade|"Em"f3/2g/2"A7"e/2c/2|"D"d2:|
+
+X: 19
+T:Hector the Hero
+% Nottingham Music Database
+S:Wolfstone
+M:3/4
+L:1/4
+K:Bb
+Bc|"Bb"d3/2c/2B|"Eb"g2f/2d/2|"Bb"f2-f/2g/2|"Bb"f2B/2c/2|"Gm"d2c/2B/2|\
+"Eb"g2f/2d/2|"Cm"c2-c/2d/2|
+"F"c2d/2f/2|"Gm"d3/2c/2B|"Eb"g2f/2d/2|"Bb"f2B|"Eb"b2g|"Bb"f2B/2d/2|"F"c2B|\
+"Bb"B3-|"Bb"BBc||
+"Gm"d3/2c/2B|"Eb"g2f/2d/2|"Bb"f2-f/2g/2|"Bb"f2B/2c/2|"Gm"d2c/2B/2|"Gm"g2f/2d/2\
+|"Cm"c2-c/2d/2|
+"F"c2d/2f/2|"Gm"d3/2c/2B|"Eb"g2f/2d/2|"Bb"f2B|"Eb"b2g|"Bb"f2B/2d/2|"F"c2B|\
+"Bb"B3-|"Bb"Bdf||
+"Eb"g2e/2g/2|"Eb"b2a/2g/2|"Bb"f2-f/2g/2|"Bb"f2d/2f/2|"Gm"g2f/2d/2|"Gm"f2B/2d/2\
+|"Cm"c2-c/2d/2|"F"c2d/2f/2|
+"Eb"g2e/2g/2|"Eb"b2a/2g/2|"Bb"f2e/2d/2|"Eb"b2e|"Bb"d2B/2d/2|"F"c2B|"Bb"B3-|\
+"Bb"Bdf||
+"Eb"g2e/2g/2|"Eb"b2a/2g/2|"Bb"f2-f/2g/2|"Bb"f2d/2f/2|"Gm"g2f/2d/2|"Gm"f2B/2d/2\
+|"Cm"c2-c/2d/2|
+"F"c2d/2f/2|"Gm"d2c/2B/2|"Eb"g2f/2d/2|"Bb"f2B|"Eb"b2g|"Bb"f2B/2d/2|"F"c2B|\
+"Bb"B3-|"Bb"B:|
+
+X: 21
+T:Kelvingrove
+% Nottingham Music Database
+S:Kevin Briggs
+M:3/4
+L:1/4
+K:G
+G/2A/2|"G"B2d|"D/a"A2B|"G/b"G2F|"G"E2D|"C"E3|"A7/c+"A2B|"D7"A3-|"D7"AGA|
+"G"B2d|"D/a"A2B|"G/b"G2F|"G"E2D|"C"E3|"Cm"G2A|"G"G3-|"G"GA"g#"B||
+"Am"c2B|"Am7/g"c2d|"D7/f+"e3-|"D7"eBc|"G"d2"b"B|"A7/c+"A2G|"D7"A3-|"D7"AGA|
+"G"B2d|"D/f+"A2B|"Em"G2F|"Em"E2"d"D|"C"E3|"Cm"G2A|"G"G3-|"G"G2||
+
+X: 22
+T:Logie O'Buchan
+% Nottingham Music Database
+S:Kevin Briggs
+M:3/4
+L:1/4
+K:D
+A/2G/2|"D"F3/2G/2A|"D"Afe|"G"dBB|"G"B2A/2G/2|"D"F3/2G/2A|"A7"Ade|"D"fd"G"d|\
+"D"d2A/2G/2|
+"D"F3/2G/2A|"D"Afe|"G"dBB|"G"B2A/2G/2|"D"F3/2G/2A|"A7"Ade|"D"fd"G"d|\
+"D"d2d/2e/2||
+"D"f3/2e/2f|"A"afe|"Bm"dBc|"D"d2d/2e/2|"Bm"f3/2g/2f|"Em"ede|"F#7"fe/2d/2c/2d/2\
+|"Bm"B2"A7"A/2G/2|
+"D"F3/2G/2A|"D"Afe|"G"dBB|"G"B2A/2G/2|"D"F3/2G/2A|"A7"Ade|"D"fd"G"d|"D"d2||
+
+X: 23
+T:Lord of all Hopefulness
+% Nottingham Music Database
+S:H\&S 552(i)
+M:3/4
+L:1/4
+K:D
+"D"DD"D/f+"E/2D/2|"G"B,"A"A,"A7/g"A,/2B,/2|"D/f+"D"Bm"D"A/e"E|\
+"D"F2"D/f+"A/2F/2|"A"EE"Em"E|"A/c+"E"D"F"D/f+"A|"G"B"D/f+"A"D"F|"A"A2"D/f+"A|
+"G"BB/2c/2d/2c/2|"D"BAF|"A/c+"A"Bm"D"F#m"C|"G"B,2"A7"A,|"D/f+"D"D"F"A/c+"A|\
+"Bm"B/2A/2F"D/f+"D/2F/2|"G"ED"G/b"D|"D"D3|
+
+X: 25
+T:Lullaby
+% Nottingham Music Database
+S:Fred Hamer
+M:3/4
+L:1/4
+K:D
+D/2E/2|"D"FF"c#"F|"Bm"FD3/2"bb"E/2|"A7"FDE|"D"F3|"F#m"A3/2B/2A|"Em"GFE|"A"A3-|\
+"A"A2A|
+"F#m"A3/2B/2A|"Em"G3/2A/2G|"D"FD"c#"E|"Bm"F3|"A"AEF|"A7"GFE|"D"D3-|"D"DFG|
+"D"A2d|"D"F2A|"D"DFB|"A"A2G|"A"CEA|"A"CEA|"A7"BAG|"D"FF"A7"G|
+"D"A2d|"D"F2A|"D"DFB|"A"A2G|"A"CEA|"A"CEA|"A7"GCE|"D"D2||
+
+X: 27
+T:Maid of GlenConnel
+% Nottingham Music Database
+S:FTB1/28
+M:3/4
+L:1/4
+K:D
+d/2e/2|"D"f3/2e/2d|"G"dBA|"D"AFA|"F#m"AFd/2e/2|"D"f3/2e/2d|"D"daf|"E7"fee|
+"A7"e2d/2e/2|"D"f3/2e/2d|"G"dBA|"D"AFA|"F#m"AFA|"D"daf|"A7"e3/2d/2e|\
+"D"f/2e/2d"G"d|
+"D"d2A/2G/2|"D"FAd|"D"dfd|"A7"Ace|"A7"egA/2G/2|"D"FAd|"D"daf|"E7"fee|
+"A7"e2f/2g/2|"D"afd|"D"dfd|"A7"ecA|"A7"A3/2B/2G|"D"FAd|"A7"ede|"D"f/2e/2dd|\
+"D"d2||
+
+X: 28
+T:Merch Megan
+% Nottingham Music Database
+P:AAB
+S:JP/AF 85
+M:3/4
+L:1/4
+K:G
+P:A
+d/2c/2|"G"BG"b"G|"C"e2"b"d|"Am"cBA/2G/2|"D7"FDd/2c/2|"G"BG"b"G|"C"e2"b"d|\
+"D7"cBA|"G"G2:|
+P:B
+d|"G"gg/2a/2g/2a/2|"D"ff/2g/2f/2g/2|"A7"ee/2f/2g/2e/2|"D"fdd|
+"G"gg/2a/2b/2g/2|"D"ff/2g/2a/2f/2|"Em"e/2b/2a/2g/2"A7"f/2e/2|"D7"d2d/2c/2|\
+"G"BG"b"G|
+"C"e2"b"d|"Am"cBA/2G/2|"D7"FDd/2c/2|"G"BG"b"G|"C"e2"b"d|"D7"cBA|"G"G2||
+
+X: 31
+T:My Home
+% Nottingham Music Database
+S:FTB1/28
+M:3/4
+L:1/4
+K:A
+e/2d/2|"A"c3/2B/2A|"A"Ace|"D/f+"a"e"g"d"f|"A/c+"e2"b"e/2d/2|"A"c3/2B/2"g#"c|\
+"F#m"AB"e"c|"Bm/d"d3/2c/2d|
+"E7"B"f#"e"g#"d|"A"c3/2B/2A|"A"Ace|"D/f+"a"e"g"d"f|"A/c+"e2"b"d|"A"c3/2A/2c|\
+"G"B3/2=G/2B|"A"A3/2B/2A|"A"A2"E7"E|
+"A"A3/2B/2c|"A"cBc|"A"e3/2d/2c|"F#m"c2e|"Bm"d3/2c/2d|"E7"Bcd|"A"e3/2c/2A|\
+"A7"Ac/2e/2c/2e/2|
+"D"f3/2d/2f|"D/f+"a"e"g"d"f|"A/c+"e3/2d/2c|"A"a2"E7"d|"A"c3/2A/2c|"G"B3/2=G/2B\
+|"A"A3/2B/2A|"A"A2||
+
+X: 36
+T:Planxty Irwin
+% Nottingham Music Database
+S:O'Neils 1850 p123
+M:3/4
+L:1/4
+K:D
+A|"D"d2c|"G"Bcd|"A7"A2G|"D"FED|"A7"G2E|"D"FGA|"A"C2D|"A7"E2A|
+"D"d2c|"G"Bcd|"A7"A2G|"D"FED|"A7""Em"G2E|"D""Bm"FGA|"A7""Em"D2" ""A7"C|\
+"D"D2"A7"A||
+"D"d2d|"D"dcd|"Em"e2e|"A7"ecA|"D"f2f|"A"e2d|"E7"dcB|"A7"ABc|
+"D"d2c|"G"Bcd|"A7"A2G|"D"FED|"A7""Em"G2E|"D""Bm"FGA|"A7""Em"D2" ""A7"C|\
+"D"D2"A7"A||
+
+X: 38
+T:Road to Dundee
+% Nottingham Music Database
+S:Kevin Briggs
+M:3/4
+L:1/4
+K:G
+d|"G"d3/2c/2B|"G"BAD|"C"GFE|"G"DGB|"C"c3/2d/2e|"G"dBG|"A7"(3G/2A/2G/2FG|
+"D7"A2d|"G"d3/2c/2B|"G"BAD|"C"GFE|"G"DGB|"C"c3/2d/2e|"G"dBG|"D7"cAF|
+"G"G2D|"D7"A2D|"G"B2D|"Am"cAF|"D7"DEF|"G"G3/2B/2d|"G"dBG|"A7"(3G/2A/2G/2FG|
+"D7"A2D|"D7"A2c|"D7"A2D|"G"B2d|"G7"d2G|"C"c3/2d/2e|"G"dBG|"D7"cAF|G2:|
+
+X: 40
+T:Scots Wha Hae
+% Nottingham Music Database
+S:Kevin Briggs
+M:3/4
+L:1/4
+K:F
+C|"F"C2C|"C7"C2D|"F"C2D|"F"F3|"Bb"D2D|"Bb"D2C|"Bb"D2E|"Bb"F2G|"F"A2A|"A7"G2F|
+"Dm"F2G|"A7"A2G|"Dm"F2D|"Bb"D2C|"F"C3-|"C7"C3|"F"A2A|"F"A2G|"F"A2B|"F"c3|\
+"C"G2G|
+"G7"G2F|"C"G2A|"C7"B3|"F"c2A|"A7"G2F|"Dm"F2"A7"G|"Dm"A3|"Bb"F2D|"Bb"D2C|"F"C3-\
+|"F"C2:|
+
+X: 41
+T:Seamus O'Brien
+% Nottingham Music Database
+S:Kevin Briggs
+M:3/4
+L:1/4
+K:G
+d|"G"edB|"G/b"G2A/2B/2|"C"EGE|"D7"D2E/2F/2|"G"GFG|"Em"edB|"Am"A2-"A7"A-|\
+"D7"A2d/2d/2|
+"G"edB|"G/b"GAB|"C"EGc|"C"e2f/2e/2|"G"dBG|"D7"AEF|"G"G3-|"G"G2"f#"d||
+"Em"e3/2d/2e|"Em"gfe|"Bm"f3/2e/2d|"Bm"B2d|"Em"e3/2d/2e|"C"gfe|"Em"g3-|\
+"C"g2g/2f/2|
+"G"edB|"G/b"GAB|"C"EGc|"C"e2f/2e/2|"G"dBG|"D7"AEF|"G"G3-|"G"G2||
+
+X: 43
+T:Shebag Shebong
+% Nottingham Music Database
+S:Kevin Briggs
+M:3/4
+L:1/4
+K:D
+d/2e/2|f2e|d2(3f/2e/2d/2|BBA|F2A|B/2A/2B/2c/2d/2f/2|e2d/2e/2|ffe|
+d2f|B2f|A2e|FFE|D2f|B2e/2c/2|A2d/2c/2|d2d/2c/2|d3/2c/2d/2e/2|
+ff/2e/2d|e/2d/2e/2f/2a|b2a|f2e/2d/2|eea|f2e|d2B|A2B/2d/2|
+FFE|D2f|B2e|A2f/2a/2|b/2a/2g/2f/2e/2d/2|e2d/2c/2|d2d/2c/2|d2:|
+
+X: 48
+T:Twickenham Ferry
+% Nottingham Music Database
+S:by Pat Shuldam-Shaw for Amy Foxley
+M:3/4
+L:1/4
+K:G
+d|"G"g3/2f/2e|"G/b"d3/2c/2B|"C"A3/2B/2G|"D7"FED|"G"G3/2A/2B|"G"d3/2e/2B|\
+"Em"d3/2e/2B|
+"D"d2e/2f/2|"Em"g3/2f/2e|"Bm"d3/2c/2B|"A7"A3/2B/2G|"D7"FED|"G"G3/2E/2"f#"D|\
+"Em"G3/2E/2"d"D|"C"G3/2E/2D|
+"G"G2d|"Em"e3/2f/2e|"Em"B^AB|"Bm"d3/2e/2d|"Bm"dcB|"Em"e3/2f/2e|"Em"B^AB|\
+"Bm"d3/2e/2d|
+"D7"def|"G"g3/2f/2e|"Bm"d3/2c/2B|"A7"A3/2B/2G|"D7"FED|"G"G3/2E/2"f#"D|\
+"Em"G3/2E/2"d"D|"C"G3/2E/2D|"G"G2||
+
+X: 49
+T:Waters of Tyne
+% Nottingham Music Database
+S:NPTB
+M:3/4
+L:1/4
+K:D
+F/2G/2|"D"AFF|"A"AFE|"G"DD3/2D/2|"D"D2E/2F/2|"G"GGF|"A"EFA|"G"BB3/2B/2|
+"A"A2F/2E/2|"D"Dd3/2d/2|"D"def|"D"dA3/2B/2|"G"B2c/2d/2|"D"AFA|"A"A2F/2E/2|\
+"G"DD3/2D/2|"D"D2:|

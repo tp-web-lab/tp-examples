@@ -1,0 +1,365 @@
+X:1
+T:Dernier tram
+R:Swing
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:4/4
+L:1/4
+Q:1/4=148
+K:C
+|: "C"E>G Ac | "C"B2 G>E | "F"F>A d>c | "G7"B3 G |
+"C"e>d c>A | "F"F2 A>c | "G7"d>B G>F | "C"E2 C2 :|
+
+X:2
+T:Vitrine bleue
+R:Swing
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:4/4
+L:1/4
+Q:1/4=154
+K:F
+|: "F"zA c>f | "F"e>c A2 | "Bb"d2 B>A | "C7"G>F E>C |
+"F"F>A c2 | "Bb"B>d g>f | "C7"e>g c>B | "F"A3 F :|
+
+X:3
+T:Boutons de cuivre
+R:Swing
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:4/4
+L:1/4
+Q:1/4=144
+K:G
+|: "G"B2 D>G | "G"A>B d2 | "C"c>e g>e | "D7"d2 A2 |
+"G"B>d f>a | "C"g>e c>A | "D7"F>A c>d | "G"G3 z :|
+
+X:4
+T:Pas de côté
+R:Swing
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:4/4
+L:1/4
+Q:1/4=158
+K:Dm
+|: "Dm"D>F zA | "Dm"c>d A>F | "Gm"G2 B>d | "A7"^c>A E2 |
+"Dm"f>e d>c | "Gm"B>G D>F | "A7"E>G ^c>e | "Dm"d4 :|
+
+X:5
+T:Table pour deux
+R:Swing
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:4/4
+L:1/4
+Q:1/4=142
+K:Bb
+|: "Bb"d>c B>F | "Bb"G2 d2 | "Eb"e>g f>e | "F7"c3 A |
+"Bb"B>d f>a | "Eb"g>f e2 | "F7"c>A F>c | "Bb"B2 z2 :|
+
+X:6
+T:Quai des brumes
+R:Swing
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:4/4
+L:1/4
+Q:1/4=152
+K:Am
+|: "Am"E>A c2 | "Am"zB A>G | "Dm"F>A d>f | "E7"e>d ^G>B |
+"Am"c>e a>g | "Dm"f2 d>A | "E7"B>^G E>D | "Am"C2 A,2 :|
+
+X:7
+T:Semelles rouges
+R:Blues
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:4/4
+L:1/4
+Q:1/4=96
+K:C
+|: "C7"C2 _E=E | "C7"G2 _B2 | "C7"c_B G_E | "C7"C3 z |
+"F7"F2 A2 | "F7"cA GF | "C7"E2 G2 | "C7"_B3 G |
+"G7"d2 BG | "F7"A2 GF | "C7"_E=E GC | "C7"C4 :|
+
+X:8
+T:Bois fumé
+R:Blues
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:4/4
+L:1/4
+Q:1/4=102
+K:G
+|: "G7"zD G_B | "G7"=B2 d2 | "G7"f2 =f2 | "G7"d_B G2 |
+"C7"c2 ec | "C7"_e=e g2 | "G7"d3 B | "G7"G2 zD |
+"D7"A2 dc | "C7"e2 cA | "G7"_B=B dB | "G7"G4 :|
+
+X:9
+T:Pluie sur tôle
+R:Blues
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:4/4
+L:1/4
+Q:1/4=92
+K:F
+|: "F7"A2 zF | "F7"_A=A c2 | "F7"_e2 cA | "F7"F2 C2 |
+"Bb7"B3 d | "Bb7"f2 dB | "F7"cA _A=G | "F7"F3 z |
+"C7"g2 ec | "Bb7"f2 dB | "F7"A2 GF | "F7"F4 :|
+
+X:10
+T:Moteur lent
+R:Blues
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:4/4
+L:1/4
+Q:1/4=106
+K:D
+|: "D7"D3 A | "D7"=c2 A2 | "D7"=F^F AD | "D7"z2 D2 |
+"G7"G2 BG | "G7"d2 =f2 | "D7"e2 dA | "D7"F3 D |
+"A7"A2 ce | "G7"dB G2 | "D7"=F^F A2 | "D7"D4 :|
+
+X:11
+T:Escalier de service
+R:Blues
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:4/4
+L:1/4
+Q:1/4=90
+K:A
+|: "A7"e2 =g2 | "A7"a=g e=c | "A7"^c2 A2 | "A7"E3 z |
+"D7"d2 fd | "D7"a2 =c'2 | "A7"b2 ae | "A7"=c^c A2 |
+"E7"B2 ge | "D7"f2 dB | "A7"cA E=G | "A7"A4 :|
+
+X:12
+T:Lanterne basse
+R:Blues
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:4/4
+L:1/4
+Q:1/4=100
+K:E
+|: "E7"E2 B,2 | "E7"=G^G B2 | "E7"=dB GE | "E7"E2 z2 |
+"A7"A2 c2 | "A7"e2 =g2 | "E7"f=e =dB | "E7"G2 E2 |
+"B7"B3 d | "A7"c2 BA | "E7"=G^G BE | "E7"E4 :|
+
+X:13
+T:Papier de soie
+R:Valse
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:3/4
+L:1/4
+Q:1/4=110
+K:C
+|: "C"E2 G | "C"c2 B | "F"AFA | "G7"G3 |
+"C"cde | "F"f2 d | "G7"B2 G | "C"c3 :|
+
+X:14
+T:Manège d’hiver
+R:Valse
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:3/4
+L:1/4
+Q:1/4=116
+K:Am
+|: "Am"A2 c | "Am"e3 | "Dm"fed | "E7"B^GE |
+"Am"Ace | "Dm"d2 F | "E7"E2 ^G | "Am"A3 :|
+
+X:15
+T:Trois fenêtres
+R:Valse
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:3/4
+L:1/4
+Q:1/4=106
+K:G
+|: "G"DGB | "G"d2 B | "C"ecG | "D7"F2 A |
+"G"Bdg | "C"e2 c | "D7"AdF | "G"G3 :|
+
+X:16
+T:Les rubans
+R:Valse
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:3/4
+L:1/4
+Q:1/4=120
+K:F
+|: "F"c2 A | "F"FGA | "Bb"BdB | "C7"c3 |
+"F"f2 e | "Bb"dBG | "C7"EGc | "F"F3 :|
+
+X:17
+T:Valse des pins
+R:Valse
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:3/4
+L:1/4
+Q:1/4=104
+K:Em
+|: "Em"BGE | "Em"F2 G | "Am"A2 c | "B7"B^dB |
+"Em"e3 | "Am"cBA | "B7"F^DB, | "Em"E3 :|
+
+X:18
+T:Petit vertige
+R:Valse
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:3/4
+L:1/4
+Q:1/4=114
+K:D
+|: "D"FAd | "D"f2 e | "G"dBG | "A7"Ace |
+"D"d2 A | "G"GBd | "A7"c2 E | "D"D3 :|
+
+X:19
+T:Grève claire
+R:Gigue
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:6/8
+L:1/8
+Q:3/8=74
+K:D
+|: "D"DFA dAF | "D"EFD A2F | "G"GAB dBG | "A7"Ace e2c |
+"D"dfa fed | "G"Bcd g2e | "A7"cBA AFE | "D"D3 D3 :|
+
+X:20
+T:Sabots mouillés
+R:Gigue
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:6/8
+L:1/8
+Q:3/8=80
+K:G
+|: "G"G2B d2B | "G"AGA BGD | "C"EGE c2e | "D7"d2c AFD |
+"G"GBd g2f | "C"ece gfe | "D7"dcB A2F | "G"G3 z3 :|
+
+X:21
+T:Saut de haie
+R:Gigue
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:6/8
+L:1/8
+Q:3/8=70
+K:Am
+|: "Am"A2E A2c | "Am"edc BAG | "Dm"FAd f2d | "E7"e2B ^G2E |
+"Am"cBA e2a | "Dm"fed dAF | "E7"E^GB edB | "Am"A3 A3 :|
+
+X:22
+T:Courant vif
+R:Gigue
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:6/8
+L:1/8
+Q:3/8=84
+K:C
+|: "C"GEG c2e | "C"dcB cGE | "F"F2A cAF | "G7"GBd dBG |
+"C"c2G e2g | "F"agf edc | "G7"Bcd G2B | "C"c3 z3 :|
+
+X:23
+T:Fête au moulin
+R:Gigue
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:6/8
+L:1/8
+Q:3/8=68
+K:Em
+|: "Em"EGB B2G | "Em"FGE B,2E | "Am"A2B cBA | "B7"B^de f2B |
+"Em"gfe BGE | "Am"Ace e2c | "B7"BAF ^D2B, | "Em"E3 E3 :|
+
+X:24
+T:Ronde des îles
+R:Gigue
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:6/8
+L:1/8
+Q:3/8=78
+K:F
+|: "F"F2A cAF | "F"GAc f2c | "Bb"dBd f2d | "C7"ecG c2B |
+"F"Acf agf | "Bb"gfd B2d | "C7"cBA G2E | "F"F3 z3 :|
+
+X:25
+T:Après la marée
+R:Ballade
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:4/4
+L:1/4
+Q:1/4=66
+K:Dm
+|: "Dm"A3 F | "Dm"E2 D2 | "Gm"G2 Bd | "A7"^c3 A |
+"Dm"d2 ef | "Gm"g3 B | "A7"A2 ^c2 | "Dm"d4 :|
+
+X:26
+T:Lettre sans timbre
+R:Ballade
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:4/4
+L:1/4
+Q:1/4=72
+K:C
+|: "C"G3 c | "C"e2 dc | "F"A3 F | "G7"D2 GB |
+"C"c3 E | "F"F2 Ac | "G7"B2 d2 | "C"c4 :|
+
+X:27
+T:Lueur d’octobre
+R:Ballade
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:4/4
+L:1/4
+Q:1/4=62
+K:Bb
+|: "Bb"F2 Bd | "Bb"c3 B | "Eb"G2 e2 | "F7"f3 c |
+"Bb"d2 BA | "Eb"G3 e | "F7"c2 FA | "Bb"B4 :|
+
+X:28
+T:Chambre calme
+R:Ballade
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:4/4
+L:1/4
+Q:1/4=76
+K:Em
+|: "Em"G3 F | "Em"E2 GB | "Am"c2 BA | "B7"F3 ^D |
+"Em"E2 Be | "Am"d3 c | "B7"B2 ^df | "Em"e4 :|
+
+X:29
+T:Le jardin clos
+R:Ballade
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:4/4
+L:1/4
+Q:1/4=60
+K:F
+|: "F"A2 GF | "F"c3 A | "Bb"B2 df | "C7"e2 c2 |
+"F"f3 c | "Bb"d2 BG | "C7"E3 G | "F"F4 :|
+
+X:30
+T:Retour au port
+R:Ballade
+S:Trente miniatures · tp-examples (AI-generated)
+N:CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+M:4/4
+L:1/4
+Q:1/4=70
+K:G
+|: "G"B3 d | "G"g2 fe | "C"c3 G | "D7"A2 FD |
+"G"G2 Bd | "C"e2 dc | "D7"A3 F | "G"G4 :|

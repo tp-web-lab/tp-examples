@@ -62,13 +62,13 @@ test('both published home pages preserve gallery filters and a valid geometry co
         assert.equal(buttons.length, 3);
         assert.ok(buttons.every(button => button.getAttribute('variant') === 'brand'));
         const cards = [...document.querySelectorAll('tp-grid[data-example-grid] > tp-card')];
-        assert.equal(cards.length, 10);
+        assert.equal(cards.length, 12);
         assert.equal(cards[4].querySelector('tp-button[href="https://tp-web-lab.github.io/tp-examples/jazz/"]').getAttribute('href'), 'https://tp-web-lab.github.io/tp-examples/jazz/');
         assert.equal(cards[3].querySelector('tp-button').getAttribute('href'), 'https://tp-web-lab.github.io/tp-examples/tcf/');
-        assert.deepEqual(cards.map(card => card.dataset.markup), ['markdown', 'markdown', 'markdown', 'asciidoc', 'markdown', 'latex', 'latex', 'markdown', 'asciidoc', 'latex']);
-        assert.deepEqual(cards.map(card => card.dataset.type), ['multi-pages', 'multi-pages', 'multi-pages', 'multi-pages', 'multi-pages', 'multi-pages', 'single-page', 'single-page', 'slideshow', 'multi-pages']);
+        assert.deepEqual(cards.map(card => card.dataset.markup), ['markdown', 'markdown', 'markdown', 'asciidoc', 'markdown', 'latex', 'latex', 'markdown', 'asciidoc', 'latex', 'restructuredtext', 'asciidoc']);
+        assert.deepEqual(cards.map(card => card.dataset.type), ['multi-pages', 'multi-pages', 'multi-pages', 'multi-pages', 'multi-pages', 'multi-pages', 'single-page', 'single-page', 'slideshow', 'multi-pages', 'multi-pages', 'multi-pages']);
         assert.equal(cards[7].querySelector('tp-button').getAttribute('href'), 'https://tp-web-lab.github.io/tp-examples/jt-vr/');
-        assert.deepEqual(cards.map(card => card.dataset.category), ['math plot physics', 'math', 'language', 'language', 'music', 'economics', 'programming', 'epistemology', 'epistemology', 'math']);
+        assert.deepEqual(cards.map(card => card.dataset.category), ['math plot physics', 'math', 'language', 'language', 'music', 'economics', 'programming', 'epistemology', 'epistemology', 'math', 'music', 'programming']);
         assert.equal(cards[8].querySelector('tp-button').getAttribute('href'), 'https://tp-web-lab.github.io/tp-examples/pint-of-science-rv/');
         assert.equal(cards[5].querySelector('tp-button').getAttribute('href'), 'https://tp-web-lab.github.io/tp-examples/dynamic-programming/');
         assert.equal(cards[6].querySelector('tp-button').getAttribute('href'), 'https://tp-web-lab.github.io/tp-examples/latex-paper/');

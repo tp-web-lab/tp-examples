@@ -282,6 +282,18 @@ footer
 ::::
 
 
+:::: tp-card { data-type="multi-pages" data-markup="restructuredtext" data-category="music" style="min-width:0;text-align:center;" }
+header
+: #### ABC tune books
+
+main
+: Play and edit miniatures, classical themes, waltzes, Irish jigs and lullabies from around the world.
+
+footer
+: :tp-button:Open the tune book{href="https://tp-web-lab.github.io/tp-examples/abc/" variant="brand" size="xxl"}
+::::
+
+
 :::: tp-card { data-type="multi-pages" data-markup="asciidoc" data-category="programming" style="min-width:0;text-align:center;" }
 header
 : #### Play with Prolog

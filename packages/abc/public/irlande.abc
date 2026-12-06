@@ -1,0 +1,481 @@
+% These tunes are from "The Dance Music of Ireland", published by Francis O'Neill in 1907.
+% They were originally transcribed in ABC format by Frank Nordberg (frnordbe@online.no) and
+% hosted at his site www.musicaviva.com
+% That site is down since July 2019, so the tunes were fetched from John Chambers' mirror
+% at http://trillian.mit.edu/~jc/music/book/oneills/1001/ where he had also corrected some errors.
+% Henrik Norbeck has then proofread the ABC format tunes against the original book and corrected
+% more errors. Henrik Norbeck has also made the following changes:
+% - removed all m: fields (non-standard ABC and is not in the original book)
+% - replaced "  ~"N by ~ to stick closer to the original book and the ABC standard.
+% - changed W to S (for Segno) to adhere to the ABC standard.
+% - removed two comments which were not part of the original book
+% - changed transcription comments using % to W: for consistency
+% - removed C:anon. which is true for most tunes, but not for others
+% - removed tempo, which is not in the book
+% - added accidentals for same note in different octaves. O'Neill's practice here is different
+%   from current practice.
+% The original also has titles in Irish, but these are not included here (though they should be).
+% The English titles should also be capitalised properly, but this remains to be done.
+%
+% This file contains double jigs #1 - #365
+% and was originally published at http://www.norbeck.nu/abc/book/
+% Last updated 2 December 2019
+
+X:1
+T:Shandon bells
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 1
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0001.abc
+M:6/8
+L:1/8
+K:D
+B|:AFD DFA|ded cBA|BGE EFA|B2A Bcd|\
+AFD DFA|ded cBA|Bcd ecA|[1d3 dcB:|[2 d3d2||
+g|f2 d- ded|faa afd|cAA eAA|cBc efg|f2 d- ded|faa afd|Bcd ecA|d3 d2:|
+
+X:2
+T:The piper's picnic
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 2
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0002.abc
+M:6/8
+L:1/8
+K:A
+E|AcA BGE|cde dBG|\
+AcA BGE|{F}EDE GAB|AcA BGE|cde dBG|{d}cBA BGE|EFG A2:|
+(A/B/)|ceA ceA|cee edc|(B/c/d)G (B/c/d)G|Bdd dcB|\
+cde dcB|{d}cBA Ggf|ecA GED|EFGA2:|
+
+X:3
+T:Hartigan's fancy
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 3
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0003.abc
+M:6/8
+L:1/8
+K:G
+D|B2B GBd|cBc ABc|B2B GBd|\
+cAG FGA|B2B GBd|cBc ABc|(d/e/f)(d c).A.F|AGGG2:|
+d|f2f fed|cAG FGA|g2g gfg|afd d2 (f/g/)|fag fed|\
+cAG FGA|(B/c/d)(B {d}c).A.F|AGG G2:|
+
+X:4
+T:The yellow flail
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 4
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0004.abc
+M:6/8
+L:1/8
+K:G
+d/c/|BAG GFG|D2E ({G}F)EF|GAG GAB|\
+{d}cAG FGA|BcB {c}BAG|ABA ABc|dcA {B}AGF|G3G2:|
+D|(GFG) BAG|GFG AFD|(GFG) BGB|({d}c2) A F2 A|\
+(GFG)BAG|FGA ABc|dcA {B}AGF|G3 G2:|
+D|G2AB2c|ded d2c|({c}B)AG FGA|cAG F2A|\
+BcB ({c}B)AG|ABA ABc|dcA ({B}A)GF|G3 G2:|
+
+X:5
+T:Kitty's rambles
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 5
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0005.abc
+M:6/8
+L:1/8
+K:D
+G|FED ({d}=c)BA|dcd efg|fed ({d}=c)AF|GAF GFE|\
+({G}F)ED =c2A|dcd efg|fed ({d}=c)AG|Adc d2:|
+A|dfa dfa|dfa afd|=ceg ceg|=ceg gfe|fef gfg|\
+afa gfe|fed ({d}=c)AG|Adc d2:|
+e|fgf efe|ded =cAG|FGF EFE|DED GED|\
+AGA =cAG|dcd efg|fed ({d}=c)AG|Adc d2:|
+f/g/|afd ({e}d)cd|dfa agf|ge=c ({d}c)Bc|\
+e=ce gfe|fdf ({a}g)eg|agf efg|fed ({d}=c)AG|Adc d2:|
+
+X:6
+T:Doctor O'Neill
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 6
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0006.abc
+M:6/8
+L:1/8
+K:D
+A|~d3 AFD|E2F G2 A|BGB Bcd|AGF EFA|~d3 AFD|\
+E2 F G2 A|BGB Bcd|AFD D2:|A|~d3 ceA|dfe dcB|
+AFA Bcd|AGF EFA|~d3 ceA|dfe dcB|AFA Bcd|AFD D2:|g|\
+{g}fef afd|ded fed|gbg faf|gee e2 g|
+{g}fef afd|ded fed|gbg fag|fdd d2:|g|\
+{g}fdf ece|{e}dcB AFA|AFd AFd|AGF E2 g|{g}fdf ece|dcB AFA|
+AFA Bcd|AFD D2::G|FAF GBG|FAG FED|FAF GBG|AGF E2G|\
+FAF GBG|FAG FED|BGB Bcd|AFD D2:|
+
+X:7
+T:Denis Delaney
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 7
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0007.abc
+M:6/8
+L:1/8
+K:G
+(d/c/)|BAG GBG|GBG A>Bc|BAG GBG|{d}cAF Adc|\
+BAG GBG|GBG A>Bc|BAG dBG|cAF G2:|
+c|Bcd def|gfe fed|dBG gdB|cAF Adc|Bcd def|gfe fed|dBG gdB| cAF G2:|
+(B/c/)|dBG dBG|dBG ABc|dBG dBG|cAF A2 d/c/|\
+Bcd def|gfe fed|dBG gdB|cAFG2:|
+
+X:8
+T:The walls of Liscarroll
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 8
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0008.abc
+M:6/8
+L:1/8
+K:D
+A|d>cA A>GE|G>EE D2E|G>EE c>EE|GAB =c2e|\
+d>cA A>GE|G>EE D2E|G>EE =c>EE|D>ED D2:|
+A|d>cd ecA|d>cd ecA|=c>dc cBA|G>AB =cGE|\
+A>de fed|{f}e>dc dcA|G>EE =c>EE|D>ED D2:|
+
+X:9
+T:The pipe on the hob
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 9
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0009.abc
+M:6/8
+L:1/8
+K:Am
+B|c3 edc|edc BAG|ABA {a}g z e|eaa ged|~c3 edc|edc deg|age dBe|ABAA2:|
+^f|g3 {a}gea|age edB|\
+ABA {a}g z e|aba eg^f|\
+g3 {a}gea|age e^fg|age dBe|ABA A2:|
+B|c2cd2d|ecA AGE|c2cd2d|ecA A2B|c2cd2d|e2e ^gab|a=ge dBe|ABAA2:|
+
+X:10
+T:Guiry's favorite
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 10
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0010.abc
+M:6/8
+L:1/8
+K:Ddor
+e/^f/|gea ged|cABc2d|eaa age|ed^c de^f|gea ged|cAB cde|fed ecA|GFED2:|
+A/B/|cBc A2G|E(cB) cde|(de)(d c)AG|(Ad)(c d)ed|\
+cBc A2G|EcB cde|fed ecA|GFED2:|
+
+X:11
+T:Malowney's wife
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 11
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0011.abc
+M:6/8
+L:1/8
+K:D
+(A/G/)|F2A AFA|AFA AFD|GBG FGA|\
+BGE E2 (A/G/)|F2A AFA|AFA d2A|Bcd AFd|AFD D2:|
+d|ecA Bcd|ecA AGF|GBG FGA|BGE E2d|\
+ecA Bcd|ecA d2A|Bcd AFd|AFD D2:|
+(f/g/)|afa gfe|fed cBA|BdB AFA|BGE E2 (f/g/)|\
+afa gfe|fed cBA|BdB AFd|AFD D2:|
+
+X:12
+T:The gold ring
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 12
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0012.abc
+M:6/8
+L:1/8
+K:G
+d|cAG GFG|cAG G2d|cAG GFG|cAGF2 d|cAG GFG|\
+cAG TA2 G|FGA (Mfed)|cAG G2:|d|cAd cAd|
+cAG G2d|cAd cAd|cAG F2d|cAd cAd|cAG TA2G|FGA (Mfed)|cAGG2:|(3d/e/f/|\
+gag gdc|BGGG2 d/e/|=fgf fc_B|
+A=FF F2d|gag gdc|BGG G2d|=fgf fed|cAG G2:|(3d/e/f/|\
+gdd fdd|gdd fdd|gdd fdd|cAG G2 (3d/e/f/|gdd fdd|
+gdd fdd|(f/g/a)g f2d|cAG G2:|D|Gdd Gdd|cAG G2A|TB2G TA2G|\
+cAG F2A|TB2G TA2G|TB2G TA2G|FGA (Mfed)|
+cAG G2 :| (G/A/)|BGB AFA|DED FED|Add fed|cAG FGA|\
+BGB AFA|DED FED|Add fed|cAGG2:|
+|:(G/A/)|BAB DED|AFA DED|Add fed|cAG FGA|BAB DED|\
+AFA DED|Add fed|cAGG2:|
+
+X:13
+T:The humors of Bantry
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 13
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0013.abc
+M:6/8
+L:1/8
+K:G
+d|gfg (e/f/g)e|dBG AGE|DEG AGA|BGB AGE|gfg (e/f/g)e|\
+dBG AGE|DEG AGA|BGGG2:|d|edd gdd|edd gdB|
+def {a}gfg|edB AGE|[1gfg (e/f/g)e|dBG AGE|DGG (A/B/c)A|\
+BGG G2:|[2 gfg aga|bge edB|GFG (A/B/c)A|BGG G2|]
+
+X:14
+T:Off to the hunt
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 14
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0014.abc
+M:6/8
+L:1/8
+K:Am
+E|ABA ABd|ege dBG|G^FG BAG|dBG BAG|A>BA ABd|e^de gba|edc Bcd|ecAA2:|
+^g|{b}a^ga ABA|{b}a^ga A2^f|g2G GAG|BAB GAB|\
+cBc d^cd|e^de gba|edc Bcd|ecAA2:|
+
+X:15
+T:The highway to Dublin
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 15
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0015.abc
+M:6/8
+L:1/8
+K:Amix
+g|fed cBA|ecA A2g|fed cBc|dBG G2g|f>ed c>BA|def efg|agf efd|cAA A2:|
+g|faf {a}g2f|ecA A2g|faf {a}g2e|\
+dBG G2g|faf geg|fdf efg|agf efd|cAAA2:|
+
+X:16
+T:When sick is it tea you want?
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 16
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0016.abc
+M:6/8
+L:1/8
+K:D
+Add dcB|ABA AFA|Add d2e|fdB B2A|Add dcB|ABA AFA|dfd ege|fdd d2 z :|
+afd dcd|BGG G2g|bge ede|cAA A2A|Add dcB|ABA AFA|dfd ege|fdd d2 z :|
+
+X:17
+T:The eavesdropper
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 17
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0017.abc
+M:6/8
+L:1/8
+K:G
+D|GBB BAG|Bdd dBG|cee dBG|BAA A2B|GBB BAG|Bdd dBG|cee dBA|BGG G2:|
+d|gfg afd|efg d2B|cee dBG|BAA Adf|gab afd|efg dBG|cee dBA|BGG G2:|
+
+X:18
+T:Saddle the pony
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 18
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0018.abc
+M:6/8
+L:1/8
+K:Amix
+g|:fed cAA|eAA cBA|fed cAA|BGB dBG|fed cAA|cAA efg|f<af gfe|dBG Bcd:|
+cee dff|cee ecA|cee dff|dBG Bcd|cee dff|cAA efg|(f<a)f gfe|dBG Bcd:|
+
+X:19
+T:Humors of Glendart
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 19
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0019.abc
+M:6/8
+L:1/8
+K:D
+A|BAF ADD|FEF DFA|BAF ADD|FEE EFA|BAF ADD|FEF DFA|dcB AFE|FDD D2:|
+A|def d2B|ABA AFD|def d2f|ede fdB|def edB|AFA ABc|dcB AFE|FDD D2:|
+
+X:20
+T:Have a drink with me
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 20
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0020.abc
+M:6/8
+L:1/8
+K:G
+d/c/|BAG EGE|EGD EGD|BAG EGD|EAA ABc|BAG EGD|EGD EGD|BAG EGD|EGG G2:|
+D|GBd Me2d|dgd MB2A|GBd Me2d|eaa aga|bag agf|gfe dBG|BAG EGD|EGG G2:|
+
+X:21
+T:The hag with the money
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 21
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0021.abc
+M:6/8
+L:1/8
+K:D
+Add AcA|GEF G2E|Ddd A/B/cA|GEF GED|AMdB c2A|GEF G2E|\
+DFA {d}=cBA|BGE GED:|
+AMdc d2 e|fec d2c|AMdc d2e|fdf ecA|\
+AMdc d2e|f/g/af ecA|AGE =cBA|BGE GED:|
+
+X:22
+T:I know what you like
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 22
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0022.abc
+M:6/8
+L:1/8
+K:G
+D|DGG GAG|FGA Tc2A|Bdg ecA|BGd AFD|DGG GAG|FGA cBA|Bdg ecA|BGGG2:|
+c|(B/c/d)(e/f/ g)dc|BGG GAG|FGA cAG|FDDD2c|\
+(B/c/d)(e/f/ g)dc|BGB cBA|Bdg ecA|BGGG2:|
+
+X:23
+T:The night cap
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 23
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0023.abc
+M:6/8
+L:1/8
+K:G
+G/A/|:Bcd d2c|Bcd dBG|cee e2d|cee ecA|Bdd d2c|Bdd dBG|\
+GBd e2d|gBG MA2G:|
+BGG dGG|BGB dcB|cAA eAA|cAe edc|BGG dGG|BGB dBG|GBd e2d|gBG MA2G:|
+
+X:24
+T:The maid at the well
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 24
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0024.abc
+M:6/8
+L:1/8
+K:G
+A|GED DED|GEG c2e|dcB AGA|BAG E2A|GED DED|GDG c2e|dcB AGA|BGG G2:|
+d|gdd edd|gdB c2e|dcB AGA|BAG E2d|gdd edd|gdB c2e|dcB AGA|BGG G2:|
+
+X:25
+T:Sergt. Early's jig
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 25
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0025.abc
+M:6/8
+L:1/8
+K:D
+A|FED DED|GEG =c2e|dcA (e<f)d|ecA A2G|FED EFG|AEG =c2e|dcA GEA|DEDD2:|
+d|cBA Bcd|efe e2d|dcd (e<f)d|ecA A2d|cBA Bcd|eag e2d|dcA GEA|DEDD2:|
+
+X:26
+T:Castle Donovan
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 26
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0026.abc
+M:6/8
+L:1/8
+K:G
+G/A/|MB3 ABA|GAG GBd|edd gdB|BAG Adc|BcB ABA|GAG GBd|edd gdB|cAF G2:|
+d|gfg efg|fag fed|gfg efg|afd d2c|BcB ABA|GAG GBd|edd gdB|cAF G2:|
+
+X:27
+T:Jackson's frieze coat
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 27
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0027.abc
+M:6/8
+L:1/8
+K:D
+(A/G/)|F2F FED|DED FED|F2F FED|E2F G2A|F2F FED|DED FED|(B/c/d)B cAG|E2FG2:|
+(3A/B/c/|dcd AFA|(B/c/d)B AFA|dcd efg|fed cBA|\
+dcd AFA|(B/c/d)B AFA|dcd efg|fdd d2:|
+(3A/B/c/|d2e f2g|afd ecA|Acd ecA|(A/B/c)d ecA|\
+d2e f2g|afd ecA|(A/B/c)d eag|fdd d2:|
+
+X:28
+T:Contentment is wealth
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 28
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0028.abc
+M:6/8
+L:1/8
+K:Am
+(A/B/)|c>BA (A<a)g|e>^de A2c|B>AG Gge|d>(cB/A/) G2 (a/b/)|\
+c'ba gba|edB g2e|dBG GAB|cAA A2:|
+(c/d/)|ecA Acd|e^de A2 B/c/|dBG GBc|d^cd G2 c/d/|ecA Acd|\
+eag e2d|edc Bcd|cAA A2:|
+(e/d/)|cea cea|cAA A2 (d/c/)|Bdg Bdg|BGG G2 e/d/|cBA a^ga|\
+bag a2d|edc Bcd|cAA A2:|
+
+X:29
+T:Cherish the ladies
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 29
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0029.abc
+M:6/8
+L:1/8
+K:D
+(3A/B/c/S|dFF AFF|DFA AGF|BEE GEE|GBA GFE|dFF AFF|\
+DFA AFA|Bcd efg|fdd d2 H :|(3A/B/c/|dfd cec|
+dfd AGF|BEE GEE|GBA GFE|dfd cec|dfd AGF|Bcd efg|\
+fdd d2:|A|dfd cec|dfd AGF|B z E G z E|
+(GBA) GFE|dGd cFc|dGd A2G|(A>Bc/d/) efg|\
+fdd d2:| B|Add fdd|add fdd|(A/B/c)d gfg|ece gfe|
+agf bge|afd cBA|(3f/g/a/ B2 AGF|GEF GFE:|f2f afd|\
+fed cde|g2g gfg|ece gfe|agf bge|afd cBA|
+fdB AGF|GEF GFE:|DFA dAF|DFA BGE|DFA dAF|\
+GEF GFE|DFA DGB|DFA d2e|fdB AGF|GEF GFES:|
+
+X:30
+T:Welcome to Cork
+O:Ireland
+B:Francis O'Neill: "The Dance Music of Ireland" (1907) no. 30
+R:Double jig
+Z:Transcribed by Frank Nordberg - http://www.musicaviva.com
+F:http://www.musicaviva.com/abc/tunes/ireland/oneill-1001/oneill-1001-0030.abc
+M:6/8
+L:1/8
+K:G
+B/c/|dBG dBG|efg dBG|cec BdB|cAG FED|dBG ecA|gag fed|fed cAF|AGG G2:|
+G|Ggf gag|=fde f3|=F=fe fgf|edc dcA|G{a}gf gag|=fde f3|cde =fcA|AGG G2:|
+W:
+W:added = for f in bar 11
