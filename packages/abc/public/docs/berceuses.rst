@@ -3,8 +3,16 @@ Berceuses du monde
 
 Choisissez une berceuse parmi trente mélodies d’Afrique, des Amériques, d’Asie, d’Europe et d’Océanie. Quatre d’entre elles se chantent avec les paroles sous la portée. Le curseur suit alors les syllabes pendant la lecture.
 
-.. abc-recueil::
-   :collection: berceuses
+.. tp-abc-music-viewer::
+   :src: ./berceuses.abc
+   :play:
+   :cursor:
+
+.. a::
+   :href: ./berceuses.abc
+   :download: berceuses.abc
+
+   Télécharger le recueil ABC
 
 Paroles et sources
 ------------------

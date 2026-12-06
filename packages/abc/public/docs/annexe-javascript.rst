@@ -1,48 +1,39 @@
 Annexe — Du recueil ABC à la partition
 ======================================
 
-Sur la page des berceuses, choisir un autre titre remplace la partition et son lecteur. Le fichier ABC est chargé une fois à l’ouverture de la page. Voici comment le JavaScript relie le document reStructuredText au viewer.
-
 Insérer un recueil dans une page
 --------------------------------
 
-La page ``berceuses.rst`` indique quel recueil afficher avec la directive de l’extension Web Components. Le nom de la directive désigne l’élément personnalisé et l’option ``collection`` devient son attribut HTML.
+Chaque page musicale utilise directement le viewer. La directive reStructuredText suivante charge le recueil des berceuses, active le lecteur audio et le curseur de suivi.
 
 .. code-block:: rst
 
-   .. abc-recueil::
-      :collection: berceuses
+   .. tp-abc-music-viewer::
+      :src: ./berceuses.abc
+      :play:
+      :cursor:
 
-L’élément personnalisé ``abc-recueil`` a été construit spécifiquement pour cet exemple. Le module ``main.js`` l’enregistre avec ``customElements.define``. Lorsque ``tp-restructuredtext-multi-pages`` affiche la page, le navigateur appelle la méthode ``connectedCallback()`` de l’élément.
+Le viewer charge le fichier une fois et ouvre son texte complet dans l’éditeur. Il transmet cette source à sa partition, un composant ``tp-abc-music``. Celui-ci utilise ``abcjs.TuneBook`` pour identifier les morceaux. Quand le fichier en contient plusieurs, un sélecteur affiche leurs références ``X:`` et leurs titres ``T:``. Les options sont regroupées par le champ ``G:`` (région dans les berceuses), puis à défaut par ``R:`` (style) ou ``C:`` (compositeur). Changer de morceau met à jour la partition et sa lecture.
 
-Lire le fichier et construire le menu
--------------------------------------
-
-L’attribut ``collection`` désigne l’un des cinq recueils déclarés dans ``main.js``. Par exemple, pour ``berceuses``, le composant charge ``berceuses.abc`` à la racine du site. Si l’on quitte la page pendant le chargement, ``disconnectedCallback()`` annule la requête avec un ``AbortController``.
-
-La fonction ``readBook()`` de ``book.js`` découpe le texte au début de chaque ligne ``X:``. Elle renvoie un objet par morceau. Le champ ABC ``X:`` donne la valeur de l’option du menu et ``T:`` son titre visible. Pour les berceuses, le pays d’origine fait partie du titre dans le fichier ABC. Le champ ``G:`` regroupe les titres par région. En son absence, le menu utilise le compositeur (``C:``) pour les classiques et le style (``R:``) pour les autres recueils.
-
-Chaque objet conserve le texte ABC du morceau dans ``source``, avec ses notes, ses voix et ses éventuelles lignes de paroles ``w:``.
-
-Afficher et jouer le morceau choisi
+Afficher la partition en JavaScript
 -----------------------------------
 
-À l’ouverture de la page, puis à chaque événement ``change`` du sélecteur, ``main.js`` retrouve le morceau par son identifiant et installe le viewer dans la zone de partition.
+Pour afficher un recueil sans éditeur, on peut créer directement un ``tp-abc-music``. Cet exemple charge le fichier depuis la racine du site ABC et sélectionne la deuxième berceuse.
 
 .. code-block:: javascript
 
-   const viewer = document.createElement("tp-abc-music-viewer");
-   viewer.setAttribute("value", tune.source);
-   viewer.setAttribute("play", "");
-   viewer.setAttribute("cursor", "");
-   stage.replaceChildren(viewer);
+   const partition = document.createElement("tp-abc-music");
+   partition.setAttribute("src", "./berceuses.abc");
+   partition.setAttribute("play", "");
+   partition.setAttribute("tune-id", "2");
+   document.body.append(partition);
 
-L’attribut ``play`` active les commandes de lecture et ``cursor`` le suivi des notes jouées. Changer de titre crée un nouveau viewer. Les modifications faites dans l’éditeur concernent la partition en cours. Le lien sous la partition télécharge le fichier ABC original du recueil complet.
+L’attribut ``tune-id`` fonctionne également sur le viewer. Il correspond à la référence ``X:`` du morceau, quel que soit son rang. Si on l’omet, la première partition s’affiche. Dans le viewer, **Maj + Entrée** applique les modifications apportées au texte du recueil. Le lien sous le viewer télécharge le fichier original.
 
 Ajouter un morceau
 ------------------
 
-Dans ``public/berceuses.abc``, ajouter une entrée avec un identifiant ``X:`` unique dans ce recueil, le titre et le pays dans ``T:``, puis la région dans ``G:``. Le menu est reconstruit à partir du fichier. Si le nombre de morceaux change, ajuster l’effectif attendu dans ``scripts/content.test.mjs``. Depuis ``tp-examples``, lancer les tests pour vérifier la lecture de chaque partition par abcjs.
+Ajouter une entrée au fichier ABC avec une référence ``X:`` unique et un titre ``T:``. Pour les berceuses, inclure le pays d’origine dans le titre. Le sélecteur est construit à partir du recueil. Si le nombre de morceaux change, ajuster l’effectif attendu dans ``scripts/content.test.mjs``, puis lancer les tests depuis ``tp-examples``.
 
 .. code-block:: sh
 
