@@ -36,6 +36,6 @@ Co-construction par couplages entre l’expérimentateur et l'environnement virt
 =====
 ====
 
-[tp-slide-note%show-text,src="notes/slide-02.txt",data-tp-source="./",lang="fr",legend="Notes — 2. Plan"]
+[tp-slide-note%show-text,src="docs/notes/slide-02.txt",data-tp-source="./",lang="fr",legend="Notes — 2. Plan"]
 --
 --

@@ -58,6 +58,6 @@ Connexionnisme
 ====
 
 
-[tp-slide-note%show-text,src="notes/slide-14.txt",data-tp-source="./",lang="fr",legend="Notes — 14. Métaconnaissance"]
+[tp-slide-note%show-text,src="docs/notes/slide-14.txt",data-tp-source="./",lang="fr",legend="Notes — 14. Métaconnaissance"]
 --
 --

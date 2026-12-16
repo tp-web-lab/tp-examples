@@ -4,7 +4,7 @@ import test from "node:test";
 import abcjs from "abcjs";
 
 const source = readFileSync(
-	new URL("../public/miniatures.abc", import.meta.url),
+	new URL("../public/docs/miniatures.abc", import.meta.url),
 	"utf8",
 );
 const tunes = new abcjs.TuneBook(source).tunes;
@@ -53,7 +53,7 @@ for (const [collection, count] of [
 ]) {
 	test(`${collection} contains ${count} playable tunes`, () => {
 		const source = readFileSync(
-			new URL(`../public/${collection}.abc`, import.meta.url),
+			new URL(`../public/docs/${collection}.abc`, import.meta.url),
 			"utf8",
 		);
 		const entries = new abcjs.TuneBook(source).tunes;

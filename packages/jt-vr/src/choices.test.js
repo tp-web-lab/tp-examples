@@ -28,6 +28,7 @@ test('actual Markdown declares the official player and all three destinations', 
   assert.equal(root.querySelector('jt-vr-player'),null);
   assert.equal(player.src,'https://www.youtube.com/watch?v=4n0M4YRAVjc');
   assert.equal(menu.hidden,true);
+  assert.equal(menu.querySelector("img").src, "https://example.test/jt-vr/docs/media/end-screen.jpg");
   player.dispatchEvent(new dom.window.CustomEvent('tp-video-player-ended'));
   assert.equal(player.hidden,true);
   assert.equal(menu.hidden,false);
@@ -36,6 +37,7 @@ test('actual Markdown declares the official player and all three destinations', 
     assert.equal(player.src,`https://www.youtube.com/watch?v=${id}`);
     assert.equal(player.hidden,false);
     assert.equal(menu.hidden,true);
+  assert.equal(menu.querySelector("img").src, "https://example.test/jt-vr/docs/media/end-screen.jpg");
     assert.equal(player.position,0);
     player.dispatchEvent(new dom.window.CustomEvent('tp-video-player-ended'));
     assert.equal(menu.hidden,true,'destination completion keeps the video controls visible');
@@ -56,6 +58,7 @@ test('return pauses and replay restarts even when the introduction is already se
   introduction.click();
   assert.equal(player.position,0);
   assert.equal(menu.hidden,true);
+  assert.equal(menu.querySelector("img").src, "https://example.test/jt-vr/docs/media/end-screen.jpg");
   assert.equal(player.played,1);
   disconnect();
   introduction.click();

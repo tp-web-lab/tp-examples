@@ -22,7 +22,7 @@ The player is implemented and documented in `tp-components/src/components/video-
 | jt-rv-02 | https://www.youtube.com/watch?v=GOVIUYhVTsg |
 | jt-rv-03 | https://www.youtube.com/watch?v=ZmsJsov2D7o |
 
-YouTube videos must remain public or unlisted with embedding enabled. No API key or committed MP4 is needed. `public/media/end-screen.jpg` is a still from the introduction. The separate image menu replaces the player at the introduction’s end, without covering YouTube controls.
+YouTube videos must remain public or unlisted with embedding enabled. No API key or committed MP4 is needed. `public/docs/media/end-screen.jpg` is a still from the introduction. The separate image menu replaces the player at the introduction’s end, without covering YouTube controls.
 
 Change button `data-video-src` values in the Markdown to change destinations. The same navigation also works with native video URLs. Keep hotspot percentages aligned with the final-frame image. Browser policies can require pressing Play again.
 

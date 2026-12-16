@@ -25,6 +25,6 @@ image::docs/fig/logo-labsticc.jpg[Lab-STICC]
 image::docs/fig/logo-enib.png[ENIB]
 =====
 
-[tp-slide-note%show-text,src="notes/slide-01.txt",data-tp-source="./",lang="fr",legend="Notes — 1. Réalité virtuelle"]
+[tp-slide-note%show-text,src="docs/notes/slide-01.txt",data-tp-source="./",lang="fr",legend="Notes — 1. Réalité virtuelle"]
 --
 --

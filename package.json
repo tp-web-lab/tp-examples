@@ -21,7 +21,9 @@
     "dev:dynamic-programming": "pnpm --filter @tp/example-dynamic-programming dev",
     "dev:latex-paper": "pnpm --filter @tp/example-latex-paper dev",
     "dev:math-openai": "pnpm --filter @tp/example-math-openai dev",
-    "dev:play-with-prolog": "pnpm --filter @tp/example-play-with-prolog dev"
+    "dev:play-with-prolog": "pnpm --filter @tp/example-play-with-prolog dev",
+    "dev:prose-editor": "pnpm --filter @tp/example-prose-editor dev",
+    "dev:markup-converter": "pnpm --filter @tp/example-markup-converter dev"
   },
   "devDependencies": {
     "@mathjax/src": "4.1.3",

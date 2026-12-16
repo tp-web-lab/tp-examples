@@ -9,7 +9,7 @@ Ces trente airs proviennent du `fichier des valses de la Nottingham Music Databa
    :cursor:
 
 .. a::
-   :href: ./valses.abc
+   :href: ./docs/valses.abc
    :download: valses.abc
 
    Télécharger le recueil ABC

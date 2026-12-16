@@ -72,7 +72,7 @@ export function registerPuzzleLabs(loadProgram, runtimeUrl) {
 	let yakazu;
 	function session(game) {
 		if (!sessions.has(game)) {
-			support ??= fetch(new URL("./prolog/puzzle-lab.pl", document.baseURI))
+			support ??= fetch(new URL("./docs/prolog/puzzle-lab.pl", document.baseURI))
 				.then((response) => {
 					if (!response.ok)
 						throw new Error("Could not load the puzzle evaluation rules.");

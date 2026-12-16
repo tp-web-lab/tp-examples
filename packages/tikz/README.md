@@ -2,7 +2,7 @@
 
 Galerie Web de 15 exemples : couverture, début, neuf chapitres, mot de la fin et trois annexes. Sources du livre de Gérard Tisseau et Jacques Duma : http://math.et.info.free.fr/TikZ/index.html ; annexes : http://math.et.info.free.fr/TikZ/autresExemples.html. Les adaptations et les sources originales sont accessibles dans la page.
 
-La page utilise `tp-latex`, `tp-tikz`, `tp-code-editor` et `tp-button`, chargés par `tp-loader.js`. Le moteur est fourni par `@tp/tp-latex` via la bibliothèque. Aucun import map LaTeX.js ni composant de prototype n'est nécessaire dans l'application.
+La galerie est une page `tp-html-single-page` qui charge `public/docs/index.html`. Elle utilise `tp-latex`, `tp-tikz`, `tp-code-editor` et `tp-button`, chargés par `tp-loader.js`. Le moteur est fourni par `@tp/tp-latex` via la bibliothèque. Aucun import map LaTeX.js ni composant de prototype n'est nécessaire dans l'application.
 
 Depuis `tp-examples` : `pnpm install`, puis `pnpm dev:tikz` (port 4325). Construire d'abord `@tp/tp-latex` et `@tp/tp-components` dans le workspace parent.
 

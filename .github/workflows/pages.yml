@@ -25,6 +25,18 @@ jobs:
           ref: ${{ steps.runtime.outputs.revision }}
           path: tp-components
           persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: tp-web-lab/tp-books
+          path: tp-books
+          sparse-checkout: packages/optique-geometrique/public
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: tp-web-lab/tp-docs
+          path: tp-docs
+          sparse-checkout: packages/home
+          persist-credentials: false
       - uses: pnpm/action-setup@v6
         with:
           version: 9.15.5
@@ -55,6 +67,14 @@ jobs:
           pnpm --filter @tp/example-abc test
           pnpm --filter @tp/example-jazz build
           pnpm --filter @tp/example-abc build
+          pnpm --filter @tp/example-prose-editor build
+          pnpm --filter @tp/example-prose-editor test
+          mkdir -p packages/home/.pages/prose-editor
+          cp -R packages/prose-editor/dist/. packages/home/.pages/prose-editor/
+          pnpm --filter @tp/example-markup-converter test
+          pnpm --filter @tp/example-markup-converter build
+          mkdir -p packages/home/.pages/markup-converter
+          cp -R packages/markup-converter/dist/. packages/home/.pages/markup-converter/
           pnpm --filter @tp/example-math-openai build
           mkdir -p packages/home/.pages/math-openai
           cp -R packages/math-openai/dist/. packages/home/.pages/math-openai/

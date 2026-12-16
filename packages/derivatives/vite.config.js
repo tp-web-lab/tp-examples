@@ -1,3 +1,4 @@
+import { documentArchive } from "@tp/tp-components/document-archive";
 import { existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { defineConfig } from "vite";
@@ -28,6 +29,7 @@ export default defineConfig(async ({ command, isPreview }) => {
 			? aiPlugins
 			: [
 					...aiPlugins,
+					documentArchive(),
 					viteStaticCopy({
 						targets: [
 							{

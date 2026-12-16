@@ -26,6 +26,6 @@ image::docs/fig/pinocchio-autonomie.jpg[Pinocchio — autonomie]
 ====
 ======
 
-[tp-slide-note%show-text,src="notes/slide-07.txt",data-tp-source="./",lang="fr",legend="Notes — 7. Métaphore de Pinocchio"]
+[tp-slide-note%show-text,src="docs/notes/slide-07.txt",data-tp-source="./",lang="fr",legend="Notes — 7. Métaphore de Pinocchio"]
 --
 --

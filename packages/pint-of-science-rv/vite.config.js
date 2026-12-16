@@ -1,3 +1,4 @@
+import { documentArchive } from "@tp/tp-components/document-archive";
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vite';
@@ -13,7 +14,7 @@ export default defineConfig(({ isPreview }) => {
     server: { host: '127.0.0.1', port, open },
     preview: { host: '127.0.0.1', port, open },
     build: { rollupOptions: { input: { main: fileURLToPath(new URL('./index.html', import.meta.url)), notes: fileURLToPath(new URL('./notes.html', import.meta.url)) } } },
-    plugins: !isPreview ? [viteStaticCopy({ targets: [{
+    plugins: !isPreview ? [documentArchive(), viteStaticCopy({ targets: [{
       src: 'node_modules/@tp/tp-components/dist/**/*', dest: '@tp/tp-components', rename: { stripBase: 4 },
     }] })] : [],
   };

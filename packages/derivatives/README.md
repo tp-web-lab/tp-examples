@@ -31,7 +31,7 @@ The introduction is `cover.md`; the other pages cover slope, flow, speed,
 applications and the conclusion. Add questions directly between paragraphs or at
 the commented insertion points. Use native TP Markdown component syntax.
 
-`public/derivatives.md` is the complete standalone transcription of the original
+`public/docs/derivatives.md` is the complete standalone transcription of the original
 four pages. It is an independent reference copy, not the source used to generate
 the live pages at runtime: changes to the split pages do not update it automatically.
 

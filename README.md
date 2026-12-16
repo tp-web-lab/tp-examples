@@ -3,6 +3,12 @@
 Independent examples of TP Components, organized as a dedicated pnpm workspace.
 Each package owns its content, entry page, Vite configuration and static build.
 
+## Document layout
+
+Keep the complete authoring tree under `public/docs/`. Store pages, translations, figures, data, styles and attachments together and use relative links. Keep the application entry point `index.html` at the package root.
+
+Add `documentArchive()` from `@tp/tp-components/document-archive` to the Vite plugins. The `zip` toolbar command can then include the entire `docs/` tree, including files that readers have not opened.
+
 ## Prerequisites
 
 Use Node.js 22.12 or later and pnpm 9.15.5. Keep `tp-examples` next to
@@ -163,3 +169,33 @@ See [its README](packages/dynamic-programming/README.md) for the original source
 Run `pnpm dev:latex-paper` (port 4334) for the [academic paper template](packages/latex-paper/README.md).
 
 Run `pnpm dev:math-openai` (port 4336) for the [complete OpenAI mathematics paper](packages/math-openai/README.md), including its conversion notes.
+
+## Markup converter · Geometrical optics
+
+Keep `tp-books` next to `tp-examples` and `tp-components`. Run
+`pnpm dev:markup-converter` to open http://127.0.0.1:4326/.
+The example reads the original French chapter from
+`tp-books/packages/optique-geometrique/public/docs/lois.html`.
+Vite prepares the chapter and its local resources in `public/docs/optique/`
+from the book sources before serving or building the example. The four translations are generated in the browser.
+The download keeps the original HTML. For conversion, Vite uses the book’s
+numbering rules to insert the figure and table labels into the captions and
+links of `lois-numbered.html`. This example starts at chapter 1. Book-wide
+glossary entries and navigation still depend on the full book.
+
+Run `pnpm --filter @tp/example-markup-converter test` to check the source,
+resources and conversions, or `pnpm --filter @tp/example-markup-converter build`
+to build the standalone example.
+
+## Prose editor
+
+Run `pnpm dev:prose-editor` to open http://127.0.0.1:4327/.
+Keep a checkout of `tp-docs` beside `tp-examples`. Starting Vite or building
+converts the English introduction and its eight examples into an HTML document
+for the rich-text editor. The original source in `tp-docs/packages/home` stays
+unchanged. Build the Markdown renderer with `pnpm build:renderers` in
+`tp-components` if it is missing.
+
+Click a heading or paragraph to edit it, select words to format them, or edit
+the instructions on a card. Reload to discard changes. Run
+`pnpm --filter @tp/example-prose-editor test` to check the example.

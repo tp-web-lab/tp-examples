@@ -16,6 +16,6 @@ The standard toolbar supplies navigation, notes, theme and clock display. Timing
 
 Five speaking tasks and three writing tasks complement the comprehension questions. Original exercises, scripts, models and SVG illustration are inspired by the task families in the official ETS sample documents linked in the introduction. No official question or audio is copied. This is not an ETS product or a validated predictor of TOEIC scores.
 
-Synthetic WAV recordings are bundled in `public/audio/`. To regenerate them on macOS, run `node scripts/generate-audio.mjs`; `scripts/content/tasks.js` supplies only audio-generation data, not application behavior. Learner recordings use MediaRecorder, require explicit microphone permission on localhost or HTTPS, and are never uploaded.
+Synthetic WAV recordings are bundled in `public/docs/audio/`. To regenerate them on macOS, run `node scripts/generate-audio.mjs`; `scripts/content/tasks.js` supplies only audio-generation data, not application behavior. Learner recordings use MediaRecorder, require explicit microphone permission on localhost or HTTPS, and are never uploaded.
 
 No GitHub publication is configured.

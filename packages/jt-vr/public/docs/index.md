@@ -20,7 +20,7 @@ Watch the introduction, then click one of the three previews on its final image 
 
 ::::::: div { data-video-menu hidden }
 :::::: tp-frame { aspect-ratio="16:9" }
-![Petite épistémologie de la réalité virtuelle — choose a video](../media/end-screen.jpg)
+![Petite épistémologie de la réalité virtuelle — choose a video](./docs/media/end-screen.jpg)
 
 :tp-button:1 — En deux mots{class="video-choice" data-video-src="https://www.youtube.com/watch?v=GIV4z-UOUb8" style="left:42.14%;top:2.5%;width:27.55%;height:30.65%;"}
 

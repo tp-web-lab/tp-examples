@@ -30,6 +30,6 @@ _An interview with Jaron Lanier_, Whole Earth Review, automne 1989.
 ======
 
 
-[tp-slide-note%show-text,src="notes/slide-03.txt",data-tp-source="./",lang="fr",legend="Notes — 3. Les mots pour le dire"]
+[tp-slide-note%show-text,src="docs/notes/slide-03.txt",data-tp-source="./",lang="fr",legend="Notes — 3. Les mots pour le dire"]
 --
 --

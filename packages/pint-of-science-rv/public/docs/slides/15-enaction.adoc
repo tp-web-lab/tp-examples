@@ -33,6 +33,6 @@ image::docs/fig/escher-gallery.jpg[Escher — Galerie d’estampes]
 --
 
 
-[tp-slide-note%show-text,src="notes/slide-15.txt",data-tp-source="./",lang="fr",legend="Notes — 15. Enaction"]
+[tp-slide-note%show-text,src="docs/notes/slide-15.txt",data-tp-source="./",lang="fr",legend="Notes — 15. Enaction"]
 --
 --

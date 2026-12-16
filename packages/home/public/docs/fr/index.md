@@ -281,4 +281,26 @@ footer
 : :tp-button:Jouer{href="https://tp-web-lab.github.io/tp-examples/play-with-prolog/" variant="brand" size="xxl"}
 ::::
 
+:::: tp-card { data-type="single-page" data-markup="markdown" data-category="programming" style="min-width:0;text-align:center;" }
+header
+: #### Modifier la page d’accueil de TP Documentation
+
+main
+: Modifiez directement le texte de la page d’accueil en anglais avec `tp-prose-editor` et testez ses huit exemples interactifs.
+
+footer
+: :tp-button:Ouvrir l’éditeur{href="https://tp-web-lab.github.io/tp-examples/prose-editor/" variant="brand" size="xxl"}
+::::
+
+:::: tp-card { data-type="single-page" data-markup="html" data-category="physics" style="min-width:0;text-align:center;" }
+header
+: #### Lois de l’optique géométrique
+
+main
+: Comparez le chapitre 1 du livre d’optique en HTML et ses traductions en AsciiDoc, LaTeX, Markdown et reStructuredText avec `tp-markup-converter`.
+
+footer
+: :tp-button:Comparer les formats{href="https://tp-web-lab.github.io/tp-examples/markup-converter/" variant="brand" size="xxl"}
+::::
+
 :::

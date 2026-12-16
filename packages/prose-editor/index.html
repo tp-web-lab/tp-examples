@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prose editor · TP Examples</title>
+  <link vite-ignore rel="stylesheet" href="./docs/intro.css">
+  <style>
+    body { margin: 0; }
+    .tp-markup-single-page-output { padding: clamp(.5rem, 2vw, 2rem); }
+    .editor-example { max-width: 82rem; margin-inline: auto; }
+    .editor-example > p { margin-block: 0 1rem; }
+    /* Keep a single text line with a caret even when the logo and label are removed. */
+    .editor-example .ProseMirror .tp-intro .intro-kicker > p {
+      --tp-prose-editor-icon-size: 2.6em;
+      display: block;
+      flex: 1 1 100%;
+      margin: 0;
+      font: inherit;
+      cursor: text;
+    }
+    .editor-example .ProseMirror .intro-kicker > p > tp-icon {
+      vertical-align: middle;
+      margin-inline-end: .75rem;
+    }
+  </style>
+  <script vite-ignore type="module" src="./docs/setup.js"></script>
+  <script vite-ignore type="module" src="./@tp/tp-components/tp-loader.js"></script>
+</head>
+<body>
+  <tp-markup-single-page src="./docs/editor.html" lang="en" langs="en" toolbar
+    label="Prose editor &lt;tp-prose-editor&gt;"
+    git="https://github.com/tp-web-lab/tp-examples/tree/main/packages/prose-editor"
+    logo="logo-tp" logo-href="https://tp-web-lab.github.io/tp-examples/">
+  </tp-markup-single-page>
+</body>
+</html>

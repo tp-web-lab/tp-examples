@@ -61,7 +61,7 @@ Title
 Prompt
 : Describe what you can see in the illustration (this original drawing replaces the photograph used in an actual test).
 
-  ![Two colleagues in a packing area](../../images/workplace.svg)
+  ![Two colleagues in a packing area](./docs/images/workplace.svg)
 
 Form
 :
@@ -94,7 +94,7 @@ Title
 Prompt
 : A workplace survey asks the following question. Listen, then give your answer.
 
-  :::: audio {controls preload="none" src="../../audio/speaking-question.wav" aria-label="Respond to a question recording"}
+  :::: audio {controls preload="none" src="./docs/audio/speaking-question.wav" aria-label="Respond to a question recording"}
   ::::
 
 Form
@@ -137,7 +137,7 @@ Prompt
   > 15:00: Leading remote meetings — £25  
   > No package discount is offered.
 
-  :::: audio {controls preload="none" src="../audio/speaking-info.wav" aria-label="Use information provided recording"}
+  :::: audio {controls preload="none" src="./docs/audio/speaking-info.wav" aria-label="Use information provided recording"}
   ::::
 
   :::: tp-audio-recorder {transcript="#use_information_provided"}

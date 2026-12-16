@@ -29,6 +29,6 @@ Passer de la troisième à la première personne : *empathie numérique*.
 ====
 
 
-[tp-slide-note%show-text,src="notes/slide-16.txt",data-tp-source="./",lang="fr",legend="Notes — 16. Histoires de couplages structurels"]
+[tp-slide-note%show-text,src="docs/notes/slide-16.txt",data-tp-source="./",lang="fr",legend="Notes — 16. Histoires de couplages structurels"]
 --
 --

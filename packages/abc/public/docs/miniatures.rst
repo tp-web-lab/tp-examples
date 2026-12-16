@@ -9,7 +9,7 @@ Ces trente pièces originales, créées avec une IA pour cet exemple, sont propo
    :cursor:
 
 .. a::
-   :href: ./miniatures.abc
+   :href: ./docs/miniatures.abc
    :download: miniatures.abc
 
    Télécharger le recueil ABC

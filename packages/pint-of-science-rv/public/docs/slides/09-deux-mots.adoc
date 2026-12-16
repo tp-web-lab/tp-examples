@@ -30,6 +30,6 @@ link:10-enjeu.adoc[Oui, continuons] · link:17-action.adoc[Non, allons au résum
 --
 
 
-[tp-slide-note%show-text,src="notes/slide-09.txt",data-tp-source="./",lang="fr",legend="Notes — 9. La réalité virtuelle… en deux mots"]
+[tp-slide-note%show-text,src="docs/notes/slide-09.txt",data-tp-source="./",lang="fr",legend="Notes — 9. La réalité virtuelle… en deux mots"]
 --
 --

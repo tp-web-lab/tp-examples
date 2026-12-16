@@ -23,7 +23,7 @@ Pour afficher un recueil sans éditeur, on peut créer directement un ``tp-abc-m
 .. code-block:: javascript
 
    const partition = document.createElement("tp-abc-music");
-   partition.setAttribute("src", "./berceuses.abc");
+   partition.setAttribute("src", "./docs/berceuses.abc");
    partition.setAttribute("play", "");
    partition.setAttribute("tune-id", "2");
    document.body.append(partition);

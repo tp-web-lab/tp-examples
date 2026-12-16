@@ -9,7 +9,7 @@ Ces transcriptions pédagogiques présentent de courts thèmes ou motifs adapté
    :cursor:
 
 .. a::
-   :href: ./classiques.abc
+   :href: ./docs/classiques.abc
    :download: classiques.abc
 
    Télécharger le recueil ABC

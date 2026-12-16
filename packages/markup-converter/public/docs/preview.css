@@ -1,0 +1,26 @@
+@import "./optique/book.css";
+
+/* Docutils can wrap the heading and pin together in a section. */
+.history-heading > section {
+  display: contents;
+}
+
+.history-heading tp-post-it:not([data-post-it-floating]) {
+  margin-inline-start: auto;
+}
+
+/* The timeline reserves the tallest slide, including images still loading. */
+tp-timeline[interactive] [data-stage] tp-sidebar > figure {
+  margin: 0;
+  min-inline-size: 0;
+}
+
+tp-timeline[interactive] [data-stage] tp-sidebar > figure img {
+  display: block;
+  margin-inline: auto;
+  max-inline-size: 100%;
+  max-block-size: 10rem;
+  inline-size: auto;
+  block-size: auto;
+  object-fit: contain;
+}

@@ -39,6 +39,6 @@ link:14-metaconnaissance.adoc[Oui, continuons] · link:17-action.adoc[Non, allon
 --
 
 
-[tp-slide-note%show-text,src="notes/slide-13.txt",data-tp-source="./",lang="fr",legend="Notes — 13. L'expérimentation in virtuo"]
+[tp-slide-note%show-text,src="docs/notes/slide-13.txt",data-tp-source="./",lang="fr",legend="Notes — 13. L'expérimentation in virtuo"]
 --
 --

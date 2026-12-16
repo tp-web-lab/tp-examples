@@ -32,6 +32,6 @@ _Le Traité de la réalité virtuelle_, Presses de l’École des mines, 2003–
 --
 
 
-[tp-slide-note%show-text,src="notes/slide-05.txt",data-tp-source="./",lang="fr",legend="Notes — 5. Une définition consensuelle"]
+[tp-slide-note%show-text,src="docs/notes/slide-05.txt",data-tp-source="./",lang="fr",legend="Notes — 5. Une définition consensuelle"]
 --
 --

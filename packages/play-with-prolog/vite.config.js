@@ -1,3 +1,4 @@
+import { documentArchive } from "@tp/tp-components/document-archive";
 import { existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { defineConfig } from "vite";
@@ -21,6 +22,7 @@ export default defineConfig(({ isPreview }) => {
 		preview: { host: "127.0.0.1", port, open },
 		plugins: !isPreview
 			? [
+					documentArchive(),
 					viteStaticCopy({
 						targets: [
 							{

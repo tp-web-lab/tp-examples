@@ -3,3 +3,9 @@ dist/
 .DS_Store
 
 .pages/
+
+/packages/markup-converter/public/docs/optique/
+/packages/prose-editor/public/docs/*
+!/packages/prose-editor/public/docs/editor.html
+!/packages/prose-editor/public/docs/navbar.html
+!/packages/prose-editor/public/docs/setup.js

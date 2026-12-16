@@ -12,7 +12,7 @@ for (const task of tasks.filter((t) => t.audio)) {
 		"--data-format=LEI16@22050",
 		"-o",
 		fileURLToPath(
-			new URL(`../public/audio/${task.audio}.wav`, import.meta.url),
+			new URL(`../public/docs/audio/${task.audio}.wav`, import.meta.url),
 		),
 		task.script,
 	]);

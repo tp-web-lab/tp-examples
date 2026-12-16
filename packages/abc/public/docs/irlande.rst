@@ -9,7 +9,7 @@ Ces trente double jigs ouvrent *The Dance Music of Ireland* de Francis O’Neill
    :cursor:
 
 .. a::
-   :href: ./irlande.abc
+   :href: ./docs/irlande.abc
    :download: irlande.abc
 
    Télécharger le recueil ABC

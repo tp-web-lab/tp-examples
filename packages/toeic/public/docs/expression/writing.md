@@ -12,7 +12,7 @@ Title
 Prompt
 : Write one sentence about the picture using both “box” and “while”.
 
-  ![Two colleagues in a packing area](../../images/workplace.svg)
+  ![Two colleagues in a packing area](./docs/images/workplace.svg)
 
   Several answers are possible.
 

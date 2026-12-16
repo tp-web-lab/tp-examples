@@ -39,6 +39,6 @@ image::docs/fig/pinocchio_cerv-blanc.png[Pinocchio au CERV]
 ======
 
 
-[tp-slide-note%show-text,src="notes/slide-17.txt",data-tp-source="./",lang="fr",legend="Notes — 17. L'énaction en action"]
+[tp-slide-note%show-text,src="docs/notes/slide-17.txt",data-tp-source="./",lang="fr",legend="Notes — 17. L'énaction en action"]
 --
 --

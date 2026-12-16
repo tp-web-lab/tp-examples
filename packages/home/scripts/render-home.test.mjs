@@ -1,3 +1,4 @@
+import { existsSync, readdirSync } from "node:fs";
 import assert from 'node:assert/strict';
 import { mkdtemp, mkdir, readFile, rm, symlink, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
@@ -62,13 +63,14 @@ test('both published home pages preserve gallery filters and a valid geometry co
         assert.equal(buttons.length, 3);
         assert.ok(buttons.every(button => button.getAttribute('variant') === 'brand'));
         const cards = [...document.querySelectorAll('tp-grid[data-example-grid] > tp-card')];
-        assert.equal(cards.length, 12);
+        assert.equal(cards.length, 14);
+        assert.ok(cards[12].querySelector('tp-button[href="https://tp-web-lab.github.io/tp-examples/prose-editor/"]'));
         assert.equal(cards[4].querySelector('tp-button[href="https://tp-web-lab.github.io/tp-examples/jazz/"]').getAttribute('href'), 'https://tp-web-lab.github.io/tp-examples/jazz/');
         assert.equal(cards[3].querySelector('tp-button').getAttribute('href'), 'https://tp-web-lab.github.io/tp-examples/tcf/');
-        assert.deepEqual(cards.map(card => card.dataset.markup), ['markdown', 'markdown', 'markdown', 'asciidoc', 'markdown', 'latex', 'latex', 'markdown', 'asciidoc', 'latex', 'restructuredtext', 'asciidoc']);
-        assert.deepEqual(cards.map(card => card.dataset.type), ['multi-pages', 'multi-pages', 'multi-pages', 'multi-pages', 'multi-pages', 'multi-pages', 'single-page', 'single-page', 'slideshow', 'multi-pages', 'multi-pages', 'multi-pages']);
+        assert.deepEqual(cards.map(card => card.dataset.markup), ['markdown', 'markdown', 'markdown', 'asciidoc', 'markdown', 'latex', 'latex', 'markdown', 'asciidoc', 'latex', 'restructuredtext', 'asciidoc', 'markdown', 'html']);
+        assert.deepEqual(cards.map(card => card.dataset.type), ['multi-pages', 'multi-pages', 'multi-pages', 'multi-pages', 'multi-pages', 'multi-pages', 'single-page', 'single-page', 'slideshow', 'multi-pages', 'multi-pages', 'multi-pages', 'single-page', 'single-page']);
         assert.equal(cards[7].querySelector('tp-button').getAttribute('href'), 'https://tp-web-lab.github.io/tp-examples/jt-vr/');
-        assert.deepEqual(cards.map(card => card.dataset.category), ['math plot physics', 'math', 'language', 'language', 'music', 'economics', 'programming', 'epistemology', 'epistemology', 'math', 'music', 'programming']);
+        assert.deepEqual(cards.map(card => card.dataset.category), ['math plot physics', 'math', 'language', 'language', 'music', 'economics', 'programming', 'epistemology', 'epistemology', 'math', 'music', 'programming', 'programming', 'physics']);
         assert.equal(cards[8].querySelector('tp-button').getAttribute('href'), 'https://tp-web-lab.github.io/tp-examples/pint-of-science-rv/');
         assert.equal(cards[5].querySelector('tp-button').getAttribute('href'), 'https://tp-web-lab.github.io/tp-examples/dynamic-programming/');
         assert.equal(cards[6].querySelector('tp-button').getAttribute('href'), 'https://tp-web-lab.github.io/tp-examples/latex-paper/');
@@ -88,5 +90,33 @@ test('both published home pages preserve gallery filters and a valid geometry co
     }
   } finally {
     await rm(output, { recursive: true, force: true });
+  }
+});
+
+test("all packages keep their public content under docs", () => {
+	const packages = new URL("../../", import.meta.url);
+	for (const entry of readdirSync(packages, { withFileTypes: true })) {
+		if (!entry.isDirectory()) continue;
+		const pkg = new URL(entry.name + "/", packages);
+		if (!existsSync(new URL("package.json", pkg))) continue;
+		const files = readdirSync(new URL("public/", pkg)).filter(file => !file.startsWith("."));
+		assert.deepEqual(files, ["docs"], entry.name);
+	}
+});
+
+test('every example toolbar links the TP logo to the collection home', async () => {
+  const packages = new URL('../../', import.meta.url);
+  const home = 'https://tp-web-lab.github.io/tp-examples/';
+  for (const name of readdirSync(packages)) {
+    const pkg = new URL(name + '/', packages);
+    if (!existsSync(new URL('package.json', pkg))) continue;
+    const files = readdirSync(pkg).filter(file => file.endsWith('.html'));
+    if (name === 'toeic') files.push('public/docs/microphone-test.html');
+    for (const file of files) {
+      const doc = JSDOM.fragment(await readFile(new URL(file, pkg), 'utf8'));
+      const page = doc.querySelector('[logo="logo-tp"]');
+      assert.match(page?.localName ?? '', /^tp-[a-z]+-(single-page|multi-pages|multi-slides)$/, name + '/' + file);
+      assert.equal(page?.getAttribute('logo-href'), home, name + '/' + file);
+    }
   }
 });

@@ -18,7 +18,7 @@ Title
 Prompt
 : Listen once and select the statement that matches the scene.
 
-  ![Two colleagues in a packing area](../images/workplace.svg)
+  ![Two colleagues in a packing area](./docs/images/workplace.svg)
 
   :::: tp-text-to-speech {lang="en-GB" voice=Daniel pause-between-lines="800" legend="Photograph"}
     ::::: script {type="tp/txt"}

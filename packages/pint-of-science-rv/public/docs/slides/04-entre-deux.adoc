@@ -44,6 +44,6 @@ Pierre Lévy, _Qu’est-ce que le virtuel ?_, 1995.
 ======
 
 
-[tp-slide-note%show-text,src="notes/slide-04.txt",data-tp-source="./",lang="fr",legend="Notes — 4. Entre deux"]
+[tp-slide-note%show-text,src="docs/notes/slide-04.txt",data-tp-source="./",lang="fr",legend="Notes — 4. Entre deux"]
 --
 --

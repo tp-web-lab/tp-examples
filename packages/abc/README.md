@@ -2,7 +2,7 @@
 
 L’exemple utilise `tp-restructuredtext-multi-pages`. Les sept pages et le sommaire sont dans `public/docs/`. Chaque page musicale propose un sélecteur, un viewer pour le morceau choisi et le téléchargement du recueil complet.
 
-| Fichier dans public/ | Contenu |
+| Fichier dans public/docs/ | Contenu |
 | --- | --- |
 | miniatures.abc | 30 créations pour cet exemple, en cinq styles, sous CC0 1.0 |
 | classiques.abc | 6 réductions pédagogiques de thèmes classiques |

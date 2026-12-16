@@ -128,6 +128,19 @@ importers:
         specifier: 4.1.1
         version: 4.1.1(vite@8.1.5)
 
+  packages/markup-converter:
+    dependencies:
+      '@tp/tp-components':
+        specifier: link:../../../tp-components
+        version: link:../../../tp-components
+    devDependencies:
+      vite:
+        specifier: 8.1.5
+        version: 8.1.5
+      vite-plugin-static-copy:
+        specifier: 4.1.1
+        version: 4.1.1(vite@8.1.5)
+
   packages/math-openai:
     dependencies:
       '@tp/tp-components':
@@ -155,6 +168,19 @@ importers:
         version: 4.1.1(vite@8.1.5)
 
   packages/play-with-prolog:
+    dependencies:
+      '@tp/tp-components':
+        specifier: link:../../../tp-components
+        version: link:../../../tp-components
+    devDependencies:
+      vite:
+        specifier: 8.1.5
+        version: 8.1.5
+      vite-plugin-static-copy:
+        specifier: 4.1.1
+        version: 4.1.1(vite@8.1.5)
+
+  packages/prose-editor:
     dependencies:
       '@tp/tp-components':
         specifier: link:../../../tp-components

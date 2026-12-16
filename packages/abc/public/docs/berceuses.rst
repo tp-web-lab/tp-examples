@@ -9,7 +9,7 @@ Choisissez une berceuse parmi trente mélodies d’Afrique, des Amériques, d’
    :cursor:
 
 .. a::
-   :href: ./berceuses.abc
+   :href: ./docs/berceuses.abc
    :download: berceuses.abc
 
    Télécharger le recueil ABC

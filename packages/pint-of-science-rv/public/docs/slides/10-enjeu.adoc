@@ -25,6 +25,6 @@ Simulation → *Instrumentation adaptée*
 --
 
 
-[tp-slide-note%show-text,src="notes/slide-10.txt",data-tp-source="./",lang="fr",legend="Notes — 10. L'enjeu"]
+[tp-slide-note%show-text,src="docs/notes/slide-10.txt",data-tp-source="./",lang="fr",legend="Notes — 10. L'enjeu"]
 --
 --
