@@ -10,6 +10,14 @@
     .tp-markup-single-page-output { padding: clamp(.5rem, 2vw, 2rem); }
     .editor-example { max-width: 82rem; margin-inline: auto; }
     .editor-example > p { margin-block: 0 1rem; }
+    .editor-example > nav { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-block-end: .75rem; }
+    .editor-example > nav [aria-current] { font-weight: bold; text-decoration: none; }
+    .editor-example .intro-lab a:has(> tp-icon) { display: inline-flex; gap: .35em; align-items: center; }
+    .editor-example .goal { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin-block-end: 1rem; }
+    .editor-example .goal p { margin: 0; }
+    #reference > [data-tp-drawer-content] { display: flex; flex-direction: column; padding: 0; }
+    #reference a { align-self: flex-start; margin: .5rem 1rem; }
+    #reference iframe { width: 100%; flex: 1; min-height: 0; border: 0; }
     /* Keep a single text line with a caret even when the logo and label are removed. */
     .editor-example .ProseMirror .tp-intro .intro-kicker > p {
       --tp-prose-editor-icon-size: 2.6em;
@@ -29,9 +37,13 @@
 </head>
 <body>
   <tp-markup-single-page src="./docs/editor.html" lang="en" langs="en" toolbar
-    label="Prose editor &lt;tp-prose-editor&gt;"
+    label="Prose editor"
     git="https://github.com/tp-web-lab/tp-examples/tree/main/packages/prose-editor"
     logo="logo-tp" logo-href="https://tp-web-lab.github.io/tp-examples/">
   </tp-markup-single-page>
+  <tp-drawer id="reference" label="tp-docs · English introduction" placement="end" width="min(60rem, 90vw)">
+    <a href="./reference.html?lang=en" target="_blank" rel="noopener">Open tp-docs in a new tab</a>
+    <iframe title="English introduction to tp-docs"></iframe>
+  </tp-drawer>
 </body>
 </html>

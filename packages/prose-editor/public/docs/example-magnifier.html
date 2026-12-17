@@ -1,0 +1,27 @@
+<tp-stack>
+  <p><strong>Where should you place the object to use the lens as a magnifying glass?</strong></p>
+  <div dir="ltr">
+    <p><em>x</em> = 0 → 200 → 240 &nbsp; (<em>y</em> = 0)</p>
+  </div>
+  <tp-graph-geometric-optics grid="" grid-size="20" dir="ltr">
+    <script type="tp/graph">
+{
+  "version": 1,
+  "data": { "axisY": 240, "xRange": [0, 600] },
+  "nodes": [
+    { "id": "object", "type": "optics-source", "x": 0, "y": 240, "label": "AB", "data": { "height": 20, "direction": "up", "rayCount": 3, "moveAxis": "x" } },
+    { "id": "lens", "type": "optics-converging-lens", "x": 300, "y": 240, "label": "L", "data": { "focalLength": 100, "locked": true } }
+  ],
+  "edges": []
+}
+</script>
+  </tp-graph-geometric-optics>
+  <p><a href="https://tp-web-lab.github.io/tp-docs/components/#/components/graph-geometric-optics/index.md"><tp-icon library="components" name="graph-geometric-optics" size="1.25em" aria-hidden="true"></tp-icon> <code>&lt;tp-graph-geometric-optics&gt;</code></a></p>
+  <details>
+    <summary>Solution</summary>
+    <div dir="ltr">
+      <p>200 &lt; <em>x</em> &lt; 300</p>
+      <p><em>x</em> = 240 → <em>γ</em> = +2.5 → A′B′ = 50</p>
+    </div>
+  </details>
+</tp-stack>

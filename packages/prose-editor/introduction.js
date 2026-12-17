@@ -1,4 +1,4 @@
-import { copyFile, readFile, writeFile } from 'node:fs/promises';
+import { copyFile, cp, readFile, writeFile } from 'node:fs/promises';
 
 const home = new URL('../../../tp-docs/packages/home/', import.meta.url);
 const target = new URL('./public/docs/', import.meta.url);
@@ -13,18 +13,13 @@ async function editableIntroduction(source) {
     for (const name of globals) Object.defineProperty(globalThis, name, { value: window[name], configurable: true });
     const module = new URL('./node_modules/@tp/tp-components/dist/renderers/markdown.js', import.meta.url);
     const { renderMarkdownToHtml } = await import(module.href);
-    let markdown = await readFile(new URL('intro.md', source), 'utf8');
-    for (const [line, indent, path] of markdown.matchAll(/^( +)::include\{\.\/(examples\/[\w-]+\.md)\}$/gm)) {
-      const fragment = await readFile(new URL(path, source), 'utf8');
-      markdown = markdown.replace(line, () => fragment.trimEnd().replace(/^./gm, char => indent + char));
-    }
+    const markdown = (await readFile(new URL('intro.md', source), 'utf8'))
+      .replace(/::include\{\.\/examples\/([\w-]+)\.md\}/g, '<tp-include src="./example-$1.html"></tp-include>');
     const html = await renderMarkdownToHtml(markdown, window.location.pathname);
     const template = window.document.createElement('template');
     template.innerHTML = html;
     for (const link of template.content.querySelectorAll('[data-doc-site][href]'))
       link.setAttribute('href', new URL(link.getAttribute('href'), window.location.href).href);
-    // The map populates the solution dynamically. Keep it outside the editable prose.
-    template.content.querySelector('.eu-countries')?.setAttribute('contenteditable', 'false');
     return template.innerHTML;
   } finally {
     for (const [name, descriptor] of previous) {
@@ -37,9 +32,36 @@ async function editableIntroduction(source) {
 
 export async function prepareIntroduction() {
   const source = new URL('public/docs/', home);
-  await writeFile(new URL('intro.html', target), await editableIntroduction(source));
+  // Keep the editable resources with the page, including when it leaves this host.
+  const css = await readFile(new URL('intro.css', source), 'utf8');
+  const documentHTML = (title, body, classes = '') => `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${title}</title>
+<style>${css}</style>
+<script type="module">
+import { setupEuropeMap } from './eu-map.js';
+setupEuropeMap(document);
+</script>
+</head>
+<body${classes ? ` class="${classes}"` : ''}>
+${body}
+</body>
+</html>
+`;
+  await writeFile(new URL('intro.html', target), documentHTML('TP Web Ecosystem', await editableIntroduction(source)));
+  // The included fragment stays free of page-level scripts and styles.
+  const europe = await readFile(new URL('example-europe.html', target), 'utf8');
+  await writeFile(new URL('europe.html', target), documentHTML('Europe', europe, 'tp-intro intro-lab'));
+  // Keep the original Markdown examples independent of the editable HTML files.
+  const reference = new URL('reference/', target);
+  await cp(new URL('examples/', source), new URL('examples/', reference), { recursive: true });
+  await copyFile(new URL('intro.md', source), new URL('intro.md', reference));
   for (const path of ['intro.css', 'frere-jacques.mid', 'capitals.json', 'shuffle.test.ts']) {
     await copyFile(new URL(path, source), new URL(path, target));
+    if (path !== 'intro.css') await copyFile(new URL(path, source), new URL(path, reference));
   }
   await copyFile(new URL('src/eu-map.js', home), new URL('eu-map.js', target));
   const { capitals } = await import(new URL('src/eu-capitals.js', home).href);

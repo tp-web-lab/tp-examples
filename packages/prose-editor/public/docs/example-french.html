@@ -1,0 +1,40 @@
+<tp-stack>
+  <p><strong>Do you understand French?</strong></p>
+  <tp-text-to-speech lang="fr-FR" legend="Écoute" dir="ltr">
+    <script type="tp/txt">
+La ville va expérimenter la gratuité des bus le samedi pendant trois mois. L’objectif est de faciliter l’accès aux commerces du centre. Les élus compareront ensuite la fréquentation des bus et celle des parkings avant de décider s’ils prolongent cette mesure.
+</script>
+  </tp-text-to-speech>
+  <tp-single-choice-question answer="4" lang="fr" open="input" dir="ltr">
+    <dl>
+      <dt>Title</dt>
+      <dd>Une décision municipale</dd>
+      <dt>Prompt</dt>
+      <dd>Que prévoit la ville après les trois mois ?</dd>
+      <dt>Form</dt>
+      <dd>
+        <ul>
+          <li>Supprimer tous les parkings.</li>
+          <li>Rendre les bus gratuits tous les jours.</li>
+          <li>Fermer les commerces du centre.</li>
+          <li>Évaluer les résultats de l’expérience.</li>
+        </ul>
+      </dd>
+      <dt>Feedback</dt>
+      <dd>
+        <ul>
+          <li>Aucune suppression des parkings n’est annoncée.</li>
+          <li>Une extension à tous les jours n’est pas annoncée.</li>
+          <li>La mesure vise au contraire à faciliter l’accès aux commerces.</li>
+          <li>Oui : les fréquentations seront comparées avant une décision.</li>
+        </ul>
+      </dd>
+      <dt>Solution</dt>
+      <dd>
+        <strong>Réponse : Évaluer les résultats de l’expérience.</strong>
+        <p>Transcription : La ville va expérimenter la gratuité des bus le samedi pendant trois mois. L’objectif est de faciliter l’accès aux commerces du centre. Les élus compareront ensuite la fréquentation des bus et celle des parkings avant de décider s’ils prolongent cette mesure.</p>
+      </dd>
+    </dl>
+  </tp-single-choice-question>
+  <p><a href="https://tp-web-lab.github.io/tp-docs/components/#/components/text-to-speech/index.md"><tp-icon library="components" name="text-to-speech" size="1.25em" aria-hidden="true"></tp-icon> <code>&lt;tp-text-to-speech&gt;</code></a> · <a href="https://tp-web-lab.github.io/tp-docs/components/#/components/single-choice-question/index.md"><tp-icon library="components" name="single-choice-question" size="1.25em" aria-hidden="true"></tp-icon> <code>&lt;tp-single-choice-question&gt;</code></a></p>
+</tp-stack>

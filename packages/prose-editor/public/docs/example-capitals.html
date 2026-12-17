@@ -1,0 +1,17 @@
+<tp-stack>
+  <p><strong>Do you know the European Union?</strong></p>
+  <p>Write an SQL query to sort the countries alphabetically.</p>
+  <p><code>capitals(country, city)</code></p>
+  <tp-sql-viewer mode="simple" query-first="" src="./capitals.json" dir="ltr"></tp-sql-viewer>
+  <p><a href="https://tp-web-lab.github.io/tp-docs/components/#/components/sql-viewer/index.md"><tp-icon library="components" name="sql-viewer" size="1.25em" aria-hidden="true"></tp-icon> <code>&lt;tp-sql-viewer&gt;</code></a></p>
+  <details>
+    <summary>Solution</summary>
+    <tp-code-editor readonly="" language="sql" dir="ltr">
+      <script type="tp/sql">
+SELECT country, city
+FROM capitals
+ORDER BY country;
+</script>
+    </tp-code-editor>
+  </details>
+</tp-stack>

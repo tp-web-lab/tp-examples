@@ -1,0 +1,30 @@
+<tp-stack>
+  <p><strong>Can you draw a regular polygon with <em>n</em> sides?</strong></p>
+  <p><tp-icon-button name="play" label="Run" size="s" inert=""></tp-icon-button> · <kbd>Shift</kbd>+<kbd>Enter</kbd></p>
+  <tp-turtle-viewer lite="" show-code="" width="420" height="210" dir="ltr">
+    <script type="tp/turtle">
+repeat(3) {
+  forward 100
+  right 120
+}
+</script>
+  </tp-turtle-viewer>
+  <p><a href="https://tp-web-lab.github.io/tp-docs/components/#/components/turtle-viewer/index.md"><tp-icon library="components" name="turtle-viewer" size="1.25em" aria-hidden="true"></tp-icon> <code>&lt;tp-turtle-viewer&gt;</code></a></p>
+  <details>
+    <summary>Solution</summary>
+    <div dir="ltr">
+      <p><em>n</em> × (360° ÷ <em>n</em>) = 360°</p>
+      <tp-code-editor readonly="" language="tp-turtle" dir="ltr">
+        <script type="tp/tp-turtle">
+define polygon(n) {
+  repeat(n) {
+    forward 100
+    right 360 / n
+  }
+}
+call polygon(5)
+</script>
+      </tp-code-editor>
+    </div>
+  </details>
+</tp-stack>

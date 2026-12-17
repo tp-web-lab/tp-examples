@@ -1,0 +1,32 @@
+<main class="editor-example" data-tp-source="./docs/blank.html">
+  <header class="goal">
+    <p>Use <strong>tp-prose-editor</strong> to recreate the English introduction page of <strong>tp-docs</strong>.</p>
+    <tp-button variant="brand" outlined data-reference aria-controls="reference">View original page</tp-button>
+  </header>
+  <p id="edit-examples">You can edit each of the eight examples separately. Choose a link below to open the example in its own <strong>tp-prose-editor</strong> in a new tab.</p>
+  <nav aria-labelledby="edit-examples">
+    <a href="../?example=triangle">Triangle</a>
+    <a href="../?example=frere-jacques">Frère Jacques</a>
+    <a href="../?example=polygon">Polygon</a>
+    <a href="../?example=magnifier">Magnifying glass</a>
+    <a href="../?example=french">French</a>
+    <a href="../?example=shuffle">TypeScript</a>
+    <a href="../?example=capitals">SQL</a>
+    <a href="../?example=europe">Europe</a>
+  </nav>
+  <details open>
+    <summary>Build the English introduction</summary>
+    <ol>
+      <li>Click the empty paragraph. Use <strong>Types → Layout</strong> three times, wrapping it in <code>article</code> (CSS class <code>tp-intro</code>), <code>section</code> (<code>intro-hero</code>), then <code>header</code> (no class).</li>
+      <li>Choose <strong>TP components → Layout → tp-cluster</strong>. Set <code>class</code> to <code>intro-kicker</code> and click <strong>Apply</strong>.</li>
+      <li>Use <strong>Icon</strong> to insert <code>logo-tp</code>. Type “ TP Web Ecosystem”.</li>
+      <li>Use <strong>TP components → Edit component</strong> on the cluster, then choose <strong>Paragraph after</strong>. Use <strong>TP components → Buttons and icons → tp-button</strong> to add “Explore the components →” with the brand variant and size L.</li>
+      <li>Prepare each example in its own <a href="../?blank" target="_blank" rel="noopener">blank editor</a>. Use <strong>TP components → Layout → tp-stack</strong>, add text and widgets, then choose <strong>Files → Export as</strong>. Save each file alongside the introduction as HTML (.html), Markdown (.md), LaTeX (.tex), AsciiDoc (.adoc) or reStructuredText (.rst).</li>
+      <li>To revise an example, open a blank editor and select the file’s format under <strong>Files → Import</strong>. For a full HTML page, the editor uses the body content. The other formats need no HTML wrapper.</li>
+      <li>Place the cursor after the header. Choose <strong>TP components → Content → tp-flip-card</strong> and set <code>class</code> to <code>intro-lab</code>.</li>
+      <li>In the flip card, replace the sample content with an ordered list. Each item points to one file, for example <code>&lt;ol&gt;&lt;li&gt;&lt;tp-include src="./example-triangle.html"&gt;&lt;/tp-include&gt;&lt;/li&gt;&lt;/ol&gt;</code>.</li>
+      <li>With <strong>Content → tp-prose-editor</strong>, use <strong>List → Add list item</strong> and <strong>TP components → Content → tp-include</strong> to add another file. Set <code>src</code> to the saved filename, including its extension (for example, <code>./example-polygon.md</code>), then click <strong>Apply</strong>.</li>
+    </ol>
+  </details>
+  <tp-prose-editor></tp-prose-editor>
+</main>
