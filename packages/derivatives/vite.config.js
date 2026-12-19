@@ -11,7 +11,7 @@ const runtime = fileURLToPath(
 export default defineConfig(async ({ command, isPreview }) => {
 	// The AI bridge is server-only; published static runtimes do not include it.
 	const aiPlugins = command === "serve"
-		? [(await import("@tp/tp-components/vite-ai")).questionAiPlugin()]
+		? [(await import(import.meta.resolve("@tp/tp-components/vite-ai"))).questionAiPlugin()]
 		: [];
 	if (!isPreview && !existsSync(`${runtime}/tp-loader.js`)) {
 		throw new Error(

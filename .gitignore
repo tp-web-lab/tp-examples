@@ -11,3 +11,4 @@ dist/
 !/packages/prose-editor/public/docs/navbar.html
 !/packages/prose-editor/public/docs/setup.js
 !/packages/prose-editor/public/docs/example-*.html
+!/packages/prose-editor/public/docs/reference.html

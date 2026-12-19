@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
-import { copyFile, mkdir, mkdtemp, rm, symlink, writeFile } from 'node:fs/promises';
+import { copyFile, mkdir, mkdtemp, readFile, rm, symlink, writeFile } from 'node:fs/promises';
+import { createRequire } from 'node:module';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { pathToFileURL } from 'node:url';
 import test from 'node:test';
 
 for (const name of ['derivatives', 'toeic']) {
@@ -12,7 +12,15 @@ for (const name of ['derivatives', 'toeic']) {
       const source = new URL(`../packages/${name}/`, import.meta.url);
       const runtime = join(fixture, 'node_modules/@tp/tp-components');
       await mkdir(join(runtime, 'dist'), { recursive: true });
-      await writeFile(join(runtime, 'package.json'), JSON.stringify({ name: '@tp/tp-components', type: 'module' }));
+      const published = new URL('node_modules/@tp/tp-components/', source);
+      const manifest = JSON.parse(await readFile(new URL('package.json', published), 'utf8'));
+      const archive = manifest.exports['./document-archive'];
+      assert.equal(archive, './scripts/document-archive.mjs');
+      await mkdir(join(runtime, 'scripts'));
+      await copyFile(new URL(archive, published), join(runtime, archive));
+      await writeFile(join(runtime, 'package.json'), JSON.stringify({
+        name: manifest.name, type: manifest.type, exports: { './document-archive': archive },
+      }));
       await writeFile(join(runtime, 'dist/tp-loader.js'), '');
       await writeFile(join(fixture, 'package.json'), '{"type":"module"}');
       for (const dependency of ['vite', 'vite-plugin-static-copy']) {
@@ -20,8 +28,11 @@ for (const name of ['derivatives', 'toeic']) {
       }
       const configPath = join(fixture, 'vite.config.js');
       await copyFile(new URL('vite.config.js', source), configPath);
-      const { default: config } = await import(pathToFileURL(configPath).href);
-      const result = await config({ command: 'build', mode: 'production', isPreview: false });
+      const { loadConfigFromFile } = await import(createRequire(new URL('package.json', source)).resolve('vite'));
+      const { config: result } = await loadConfigFromFile(
+        { command: 'build', mode: 'production', isPreview: false }, configPath, fixture,
+      );
+      assert.ok(result.plugins.flat().some(plugin => plugin.name === 'tp-document-archive'));
       assert.ok(result.plugins.flat().some(plugin => plugin.name.startsWith('vite-plugin-static-copy')));
       assert.ok(!result.plugins.flat().some(plugin => plugin.name.includes('question-ai')));
     } finally {
