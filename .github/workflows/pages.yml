@@ -94,6 +94,9 @@ jobs:
           cp -R packages/pint-of-science-rv/dist/. packages/home/.pages/pint-of-science-rv/
           mkdir -p packages/home/.pages/jt-vr
           cp -R packages/jt-vr/dist/. packages/home/.pages/jt-vr/
+      - name: Version JavaScript in the three assembled Pages sites
+        working-directory: tp-examples
+        run: node ../tp-components/scripts/version-pages.mjs packages/{home,derivatives,geometry}/.pages
       - uses: actions/upload-pages-artifact@v4
         with:
           path: tp-examples/packages/home/.pages
