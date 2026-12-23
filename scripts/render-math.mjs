@@ -44,6 +44,8 @@ export async function renderMath(root) {
       image.setAttribute('aria-label', label.trim() || value);
       image.removeAttribute('aria-hidden');
       image.removeAttribute('aria-labelledby');
+      // Keep the expression readable when a question serializes only author markup.
+      if (!element.getAttribute('data-source')) element.setAttribute('data-source', element.outerHTML);
       element.replaceChildren(output);
       count++;
     }

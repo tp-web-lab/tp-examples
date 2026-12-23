@@ -18,8 +18,8 @@ Form
   - On descend de 50 mètres sur une distance de 1000 mètres
 
 Feedback
-: - :tp-math:`\frac{50}{1000} = 0.5 = 5\%`{}
-  - :tp-math:`\frac{5}{100} = 0.5 = 5\%`{}
+: - :tp-math:`\frac{50}{1000} = 0.05 = 5\%`{}
+  - :tp-math:`\frac{5}{100} = 0.05 = 5\%`{}
   - On cherche une pente _positive_ de +5%.
   - On cherche une pente _positive_ de +5%.
 
